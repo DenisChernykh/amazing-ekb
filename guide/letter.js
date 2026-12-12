@@ -1,7 +1,37 @@
 import {el,btn,icon,copy} from '../assets/core.js';
 import {details,artwork,compose} from './postcard.js';
 
+// The editing tab may be a local prototype. Only public place and post IDs
+// should travel to another device. The public catalogue has no paragraph text.
+function recipient(guest){
+ const url=new URL(guest);
+ if(url.protocol==='https:'&&!['127.0.0.1','localhost','[::1]'].includes(url.hostname))return url.href;
+ const live=new URL('https://denischernykh.github.io/amazing-ekb/guide/');
+ live.hash=url.hash.replace(/(telegram-\d+)\.\d+/g,'$1');
+ return live.href;
+}
+
+function telegramDraft(link,text,data,closing){
+ const encode=message=>'https://t.me/share/url?'+new URLSearchParams({url:link,text:message}).toString().replace(/\+/g,'%20');
+ const full=encode(text);
+ // Do not truncate a signature or cut a percent-encoded character mid-URL.
+ if(full.length<=1900)return full;
+ return encode([data.ask,...data.items.map(item=>item.label),'',closing].join('\n'));
+}
+
+function shareable(blob,text){
+ if(typeof navigator.share!=='function'||typeof navigator.canShare!=='function')return null;
+ try{
+  const files=[new File([blob],'Amazing-EKB.png',{type:'image/png'})];
+  const payload={files,text};
+  return navigator.canShare({files})&&navigator.canShare(payload)?payload:null;
+ }catch{return null}
+}
+
+const actionLabel=(symbol,title,note)=>`<span>${icon(symbol,18)}${title}</span><small>${note}</small>`;
+
 export function delivery(sheet,guest){
+ const link=recipient(guest);
  const page=el('.sheet-page',sheet),foot=el('.sheet-foot',sheet),data=details(guest);
  const body=el('#share-text',page).value.slice(0,-guest.length).trimEnd();
  const intro=body.slice(0,body.lastIndexOf('\n')).trimEnd();
@@ -21,17 +51,61 @@ export function delivery(sheet,guest){
  <div class="delivery-text" hidden><label class="sheet-label">Текст для чата<textarea id="share-text" readonly rows="8"></textarea></label></div>
  <label class="sign-card">${icon('PencilLine',19)}<input id="sign" aria-label="Своя фраза на открытке и в сообщении" type="text" autocomplete="off" maxlength="56" placeholder="Добавить свою фразу" enterkeyhint="done">
  ${btn('unsign',icon('X',17),'mini','aria-label="Убрать свою фразу" hidden')}</label>
- <p class="art-caption">PNG · 1080 × 1350 · Без заметок и ссылок</p>
- <div class="letter-link" hidden><p>Друг сможет выбрать место по ссылке. Личная подпись останется в тексте и на открытке.</p>${btn('copy-url',icon('Link',17)+'Ссылка','paper-link')}</div>
+ <p class="art-caption"></p>
+ <div class="letter-link" hidden><p>В ссылке только места и обзоры.</p>${btn('copy-url',icon('Link',17)+'Только ссылка','paper-link')}</div>
  <span id="copy-result" role="status"></span>`;
- foot.innerHTML=`<a class="primary art-save" aria-disabled="true" download="Amazing-EKB.png">Сохранить открытку ${icon('ArrowDown',19)}</a>${btn('copy-plain',icon('Copy',17)+'Скопировать текст','primary','hidden')}`;
+ foot.innerHTML=`
+  <a class="primary to-telegram" target="_blank" rel="noopener noreferrer" data-native>${actionLabel('Send','В Telegram','Текст и ссылка')}</a>
+  ${btn('share-card',actionLabel('Share','Поделиться','Открытка и ссылка'),'secondary','hidden disabled')}
+  <a class="secondary art-save" aria-disabled="true" download="Amazing-EKB.png">${actionLabel('ArrowDown','Сохранить','Открытка PNG')}</a>
+  ${btn('copy-plain',actionLabel('Copy','Скопировать','Текст и ссылка'),'secondary','hidden')}`;
  const find=s=>el(s,sheet),act=n=>find('[data-act="'+n+'"]');
  const paper=find('.paper-art'),canvas=find('canvas'),hint=find('.art-frame p'),save=find('.art-save');
  const sign=find('#sign'),field=find('#share-text'),status=find('#copy-result');
  const message=act('as-message'),print=act('as-print'),simple=act('copy-plain');
  const zoom=act('enlarge');
  const caption=find('.art-caption');
- const fullSize=caption.textContent;
+ const telegram=find('.to-telegram'),share=act('share-card');
+ let payload=null,sending=false,url='',revision=0,timer,assets;
+ const current=rev=>rev===revision&&sheet.open&&canvas.isConnected;
+ function showActions(){
+  share.hidden=paper.hidden||!payload;
+  share.disabled=sending||!payload||!url;
+  save.hidden=paper.hidden;
+  // On phones with file sharing, keep the original PNG download in the header.
+  if(payload&&!save.classList.contains('mini')){
+   save.className='mini art-save';
+   save.innerHTML=icon('ArrowDown',21);
+   save.title='Сохранить открытку PNG';
+   save.setAttribute('aria-label',save.title);
+   zoom.before(save);
+  }else if(!payload&&save.classList.contains('mini')){
+   save.className='secondary art-save';
+   save.innerHTML=actionLabel('ArrowDown','Сохранить','Открытка PNG');
+   save.removeAttribute('aria-label');save.removeAttribute('title');simple.before(save);
+  }
+ }
+ function feedback(text){
+  status.textContent=text;
+  if(text)status.scrollIntoView({block:'nearest',behavior:'instant'});
+ }
+ // Capture the File before the tap. iOS needs share() in the user gesture itself.
+ share.onclick=async()=>{
+  if(!payload||sending||paper.hidden||!url||!sheet.open)return;
+  const rev=revision;
+  sending=share.disabled=true;
+  status.textContent='';
+  try{
+   await navigator.share(payload);
+  }catch(error){
+   if(!current(rev)||error?.name==='AbortError')return;
+   payload=null;
+   feedback('Не удалось открыть меню. Сохрани открытку или отправь текст со ссылкой в Telegram.');
+  }finally{
+   sending=false;
+   if(sheet.open&&canvas.isConnected)showActions();
+  }
+ };
  function expand(open){
   sheet.classList.toggle('proof',open);
   zoom.setAttribute('aria-expanded',String(open));
@@ -56,11 +130,9 @@ export function delivery(sheet,guest){
  el('.paper-form',sheet).onkeydown=e=>{
   if(e.key==='Escape'&&sheet.classList.contains('proof')){e.preventDefault();expand(false)}
  };
- let url='',revision=0,timer,assets;
  const revoke=()=>{if(url)URL.revokeObjectURL(url);url=''};
  function free(){++revision;clearTimeout(timer);revoke()}
- sheet.addEventListener('close',free,{once:true});
- const current=rev=>rev===revision&&sheet.open&&canvas.isConnected;
+ sheet.addEventListener('close',()=>{free();payload=null;telegram.removeAttribute('href')},{once:true});
  async function render(rev){
   if(!current(rev))return;
   try{
@@ -69,22 +141,29 @@ export function delivery(sheet,guest){
    const blob=await compose(canvas,data,atlas,sign.value.trim());
    if(!current(rev))return;
    url=URL.createObjectURL(blob);
+   payload=shareable(blob,(sign.value.trim()||data.ask)+'\n'+link);
+   showActions();
    save.href=url;save.removeAttribute('aria-disabled');
    hint.hidden=true;canvas.hidden=false;paper.dataset.ready='true';
    zoom.disabled=false;
-   caption.textContent=canvas.dataset.short==='true'?'В PNG цитата сокращена. Полный текст есть в сообщении.':fullSize;
+   caption.textContent=canvas.dataset.short==='true'?'На открытке цитата сокращена. Полный текст есть в сообщении.':'';
   }catch{
    if(!current(rev))return;
-   assets=null;
+   assets=payload=null;showActions();save.hidden=true;
    hint.hidden=false;canvas.hidden=true;
-   hint.textContent='Не удалось собрать открытку. Можно скопировать сообщение или попробовать ещё раз.';
+   hint.textContent='Не удалось собрать открытку. Текст и ссылка готовы для Telegram.';
   }finally{if(current(rev))paper.removeAttribute('aria-busy')}
  }
  function update(delay=0){
   free();
   const rev=revision;
   status.textContent='';
-  field.value=intro+'\n\n'+(sign.value.trim()||data.question);
+  const closing=sign.value.trim()||data.question;
+  const text=intro+'\n\n'+closing;
+  telegram.href=telegramDraft(link,text,data,closing);
+  field.value=text+'\n\n'+link;
+  share.disabled=true;
+  zoom.disabled=true;
   act('unsign').hidden=!sign.value;
   paper.setAttribute('aria-busy','true');delete paper.dataset.ready;
   save.removeAttribute('href');save.setAttribute('aria-disabled','true');
@@ -92,7 +171,8 @@ export function delivery(sheet,guest){
  }
  function activate(on){
   print.setAttribute('aria-pressed',String(on));message.setAttribute('aria-pressed',String(!on));
-  paper.hidden=save.hidden=caption.hidden=zoom.hidden=!on;
+  paper.hidden=caption.hidden=zoom.hidden=!on;
+  showActions();
   find('.letter-link').hidden=find('.delivery-text').hidden=simple.hidden=on;
   page.scrollTop=0;
   status.textContent='';
@@ -106,14 +186,14 @@ export function delivery(sheet,guest){
   const ok=await copy(field.value);
   if(!field.isConnected)return;
   if(!ok){field.focus();field.select()}
-  status.textContent=ok?'Текст скопирован':'Текст выделен. Скопируй его вручную.';
+  feedback(ok?'Текст и ссылка скопированы':'Текст выделен. Скопируй его вручную.');
  };
  // A failed clipboard request must let users select exactly the requested link.
  act('copy-url').onclick=async e=>{
   e.stopPropagation();
-  const ok=await copy(guest);
+  const ok=await copy(link);
   if(!field.isConnected)return;
-  status.textContent=ok?'Ссылка скопирована':'Выдели ссылку и скопируй её вручную.';
+  feedback(ok?'Ссылка скопирована':'Скопируй выделенную ссылку вручную.');
   if(!ok){
    let fallback=find('#manual-url');
    if(!fallback){
@@ -121,7 +201,7 @@ export function delivery(sheet,guest){
     fallback.setAttribute('aria-label','Ссылка на приглашение');
     find('.letter-link').append(fallback);
    }
-   fallback.value=guest;fallback.focus();fallback.select();
+   fallback.value=link;fallback.focus();fallback.select();
   }
  };
  update();
