@@ -1,7 +1,7 @@
 import {sizes} from './frames.js';
 import {el,els,url,icon,esc,btn,label,two,gestures} from './core.js';
 
-const nav=[['research','Исследование'],['references','Референсы'],['concepts','5 концепций'],['design-system','Дизайн-система'],['gallery','Экраны'],['verification','Проверка']];
+const nav=[['research','Исследование'],['references','Референсы'],['editions','Пять гидов'],['design-system','Дизайн-система'],['gallery','Экраны'],['verification','Проверка']];
 const main=el('#main'),dialog=el('#viewer');
 export const at=(path,text,cls='',attrs='')=>`<a class="${cls}" href="${url(path)}" ${attrs}>${text}</a>`;
 export const more=(path,text,cls='')=>at(path,esc(text)+' '+icon('ArrowUpRight',20),'doc-link '+cls);
@@ -16,10 +16,10 @@ export const toggle=(key,options,value,cls='',aria='Режим')=>`<div class="t
 export function mast(active){
  const entries=nav.map(([k,v])=>at(k+'/',v,'',active===k?'aria-current="page"':'')).join('');
  el('#masthead').innerHTML=`${at('','amazing ekb','d-logo',label('Обзор проекта'))}
-  <nav aria-label="Материалы">${entries}</nav>${active?at('final/','Открыть гид '+icon('ArrowUpRight',18),'d-cta'):at('#start','С чего начать '+icon('ArrowDown',18),'d-cta')}
+  <nav aria-label="Материалы">${entries}</nav>${active?at('editions/?step=invite','Приглашения '+icon('ArrowUpRight',18),'d-cta'):at('#start','С чего начать '+icon('ArrowDown',18),'d-cta')}
   ${btn('d-menu',icon('Menu'),'d-menu',label('Меню')+' aria-controls="mobileMenu" aria-expanded="false"')}
   <nav id="mobileMenu" hidden aria-label="Мобильное меню">${at('','Обзор проекта')}${entries}</nav>`;
- el('#footer').innerHTML=`<div>${at('','amazing ekb','d-logo')}<p>Екатеринбург · Декабрь 2026</p></div><nav aria-label="Все материалы">${entries}${at('final/','Открыть гид '+icon('ArrowUpRight',18))}</nav>${btn('d-up',icon('ArrowUp',20),'d-menu',label('К началу'))}`;
+ el('#footer').innerHTML=`<div>${at('','amazing ekb','d-logo')}<p>Екатеринбург · Декабрь 2026</p></div><nav aria-label="Все материалы">${entries}${at('final/','Первый журнал '+icon('ArrowUpRight',18))}</nav>${btn('d-up',icon('ArrowUp',20),'d-menu',label('К началу'))}`;
  const menu=el('#mobileMenu'),button=el('[data-act=d-menu]');
  function display(show){
    menu.hidden=!show;button.setAttribute('aria-expanded',show);button.innerHTML=icon(show?'X':'Menu');
@@ -31,6 +31,10 @@ export function mast(active){
 }
 export function mount(active,html){
  mast(active);main.innerHTML=html;
+ if(['verification','design-system','gallery'].includes(active)){
+  const see=active==='verification'?['editions/report.html','Проверки пяти гидов']:active==='gallery'?['editions/','Все экраны пяти гидов']:['editions/report.html#styles','Пять визуальных систем'];
+  el('.d-lead',main)?.insertAdjacentHTML('beforeend','<div class="d-actions">'+more(...see)+'</div>');
+ }
  if(location.hash)requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());
 }
 export function fail(e){

@@ -1,5 +1,5 @@
 import {esc,el,btn,icon,date,nums,place,pubFor,highlight,fragment,terms,contains,texts,clip,listFrom} from '../assets/core.js';
-import {lib,parseRef,invitation,lines,flush} from './state.js';
+import {lib,parseRef,invitation,lines,flush,adoptInvite,inviteFields} from './state.js';
 import {small} from './ui.js';
 
 // Preview is a portable snapshot. Changing a quote on a different preview
@@ -10,19 +10,20 @@ export function previewPlan(r){
   const ref=refs.find(key=>parseRef(place[s],key));
   return ref?[[s,ref]]:[];
  }));
- const same=ids.join(',')===lib.plan.join(',')&&ids.every(s=>keys[s]===lib.planRefs[s]);
+ const same=ids.join(',')===lib.plan.join(',')&&ids.every(s=>keys[s]===lib.planRefs[s])
+  &&inviteFields(ids,r,'link').toString()===inviteFields(ids,r,'plan').toString();
  return {ids,keys,same};
 }
 export function adoptPlan(r){
  const {ids,keys}=previewPlan(r);
  if(!ids.length||r.page!=='invite'||r.params.get('preview')!=='1')return;
- lib.plan=ids;lib.planRefs=keys;flush();
+ lib.plan=ids;lib.planRefs=keys;adoptInvite(r,ids);flush();
 }
 export function withQuote(r,slug,ref){
  const {ids,keys,same}=previewPlan(r);
  if(r.page!=='invite'||r.params.get('preview')!=='1'||!ids.includes(slug)||!parseRef(place[slug],ref))return;
  keys[slug]=ref;
- if(same||!lib.plan.length){lib.plan=ids;lib.planRefs={...keys};flush()}
+ if(same||!lib.plan.length){lib.plan=ids;lib.planRefs={...keys};adoptInvite(r,ids);flush()}
  return invitation(ids,Object.values(keys),true);
 }
 

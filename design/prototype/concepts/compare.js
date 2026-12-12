@@ -7,7 +7,7 @@ const params=new URLSearchParams(location.search);
 let screen=titles[params.get('page')]?params.get('page'):'home',size=params.get('w')==='1440'?1440:390,gray=params.get('mono')==='1',current=Math.max(0,Math.min((Number(params.get('v'))||1)-1,4));
 const linkFor=(d,i)=>'concepts/'+two(i+1)+'/'+(screen==='home'?'':'#'+(screen==='place'?'place/sanduny-ural':d.to));
 const shots=()=>directions.map((d,i)=>({src:'screenshots/concepts/'+two(i+1)+'-'+screen+'-'+size+'.jpg',title:d.name+' · '+titles[screen]+' · '+size+' px',link:linkFor(d,i),gray}));
-mount('concepts',`<div class="compare-title">${head('Лаборатория Amazing EKB','Пять взглядов <em>на город</em>')}<p>Один каталог, пять разных способов начать. Открой экраны рядом или проверь любую идею в действии.</p></div>
+mount('concepts',`<div class="compare-title">${head('Этап 1 · Первые прототипы','Пять ранних <em>эскизов</em>')}<p>Здесь сохранены первые экраны. Все пять идей уже выросли в самостоятельные гиды.<br>${more('editions/','Сравнить полные версии')}</p></div>
  <div class="d-toolbar">${toggle('screen',Object.entries(titles),screen,'','Какой экран')}
  <div class="d-actions">${toggle('size',[[390,icon('Smartphone',17)+' Мобильный'],[1440,icon('Monitor',19)+' Десктоп']],size,'','Размер окна')}${btn('gray','<i></i> Ч/Б','achro','aria-pressed="'+gray+'" '+label('Чёрно-белый режим'))}</div></div>
  <div id="wall"></div>
@@ -16,7 +16,7 @@ mount('concepts',`<div class="compare-title">${head('Лаборатория Amaz
  <div class="d-toolbar">${toggle('current',directions.map((d,i)=>[i,two(i+1)+'<span>'+d.name+'</span>']),current,'which','Концепция')}
  ${btn('reload',icon('RefreshCw',18)+' Сначала','d-action')}</div>
  <div id="trial"></div></section>
- <section id="verdict">${verdict()}</section>`);
+ <section id="verdict"><p class="d-note">Это разбор ранних эскизов. С тех пор появились пять полных гидов. ${more(`editions/`,`Сравнить их сейчас`)}</p>${verdict()}</section>`);
 function wall(){
  el('#wall').className=size===390?'phones':'desks';
  el('#wall').innerHTML=directions.map((d,i)=>`<article><div class="wall-label"><span>${two(i+1)}</span><h2>${esc(d.name)}</h2></div>

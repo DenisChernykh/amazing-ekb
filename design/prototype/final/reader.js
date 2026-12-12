@@ -1,5 +1,5 @@
 import {el,els,esc,icon,btn,link,label,place,cat,setBy,post,owner,texts,paired,related,pubFor,latest,imageAt,pictures,distinct,photo,asset,clip,highlight,fragment,hrefFor,locationOf,two,date,norm,terms,contains,pubCount,nums,external} from '../assets/core.js';
-import {lib,objects,activePost,lines,pinpoint,parseRef,been,saved,inLists,selected} from './state.js';
+import {lib,objects,activePost,featuredLine,lines,pinpoint,parseRef,been,saved,inLists,selected} from './state.js';
 import {markCity,avatar,author,cover,coverCrops,placeImage,setArt,placeURL,postURL,goBack,textLink,primary,control,small,saveButton,sharePlace,raw,mapLink,meta,uncaptioned,eyebrow,heading,articleLine,card,compactPlace,empty} from './ui.js';
 import {getQuery} from './library.js';
 
@@ -29,6 +29,8 @@ function asideText(p,a,q,precise){
 export function excerpt(a,q){
  const body=texts[a.id];if(!body)return '';
  if(q&&terms(q).some(w=>contains(body,w)))return fragment(body,q,225);
+ const curated=!q&&featuredLine(a,body);
+ if(curated)return curated;
  const lines=body.split(/\n/).map(s=>s.trim()).filter(s=>s.length>36&&s.length<206&&!s.includes('₽')&&!s.includes('http')&&!a.title.includes(s)&&!s.startsWith(a.title.slice(0,23)));
  const special={'telegram-270':'Теперь дома пахнет пихтой','telegram-320':'Хочется наслаждаться жизнью','telegram-809':'Зато малиновый чай','telegram-791':'Отдельно отмечу упаковку','telegram-440':'Я давно мечтала'};
  const line=lines.find(s=>s.includes(special[a.id]||'\u0001'))||lines.find(s=>/ (мне|я|себя|люблю|мы|очень|мой) /iu.test(' '+s+' ')&&!s.match(/[0-9]{3}/u))||lines[0];

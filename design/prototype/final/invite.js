@@ -1,5 +1,5 @@
 import {esc,el,els,btn,link,icon,label,asset,place,places,search,count,pubFor,type,listFrom,two,distinct,texts,clip,toast,locationOf} from '../assets/core.js';
-import {lib,objects,invitation,selected,flush,propose,parseRef,pinpoint} from './state.js';
+import {lib,objects,edition,invitation,selected,flush,propose,parseRef,pinpoint} from './state.js';
 import {eyebrow,small,primary,textLink,placeImage,empty,meta,control,placeURL,postURL} from './ui.js';
 import {getQuery,shell,patchLink} from './library.js';
 import {excerpt,paragraphLink} from './reader.js';
@@ -53,7 +53,7 @@ function choice(p,i,chosen,preview,refs){
   <div class="reply-buttons">${textLink(path,texts[a.id]?'Обзор':a.type==='видео'?'Видео':'Публикация','BookOpen')+(preview?quoteAction:choose)}</div>
   ${chosen?`<div class="answer-box"><span>${icon('Check',18)} ${esc(p.title)}</span>${control('answer','Мой ответ','MessageCircle','primary',`data-slug="${p.slug}"`)}</div>`:''}
   <p>${esc(p.description)}</p>
-  ${quote?link(path,`<blockquote>«${esc(ref?.quote?quote:clip(quote,160))}»</blockquote><span>Таня Стрельчук · ${meta(a,false)}${/₽|руб/iu.test(quote)?' · Цены на дату обзора':''}</span>`,'mini-review',label('К обзору · '+a.title)):''}
+  ${quote?link(path,`<blockquote>«${esc(ref?.quote?quote:clip(quote,160))}»</blockquote><span>Таня Стрельчук · ${meta(a,false)}${!edition&&/₽|руб/iu.test(quote)?' · Цены на дату обзора':''}</span>`,'mini-review',label('К обзору · '+a.title)):''}
  </article>`;
 }
 export function invitationPage(r){
@@ -62,18 +62,19 @@ export function invitationPage(r){
  const refs=(r.params.get('refs')||'').split(',').filter(id=>ids.some(s=>parseRef(place[s],id)));
  const preview=r.params.get('preview')==='1',answer=!preview&&ids.includes(r.params.get('pick'))?place[r.params.get('pick')]:null;
  const sharable=invitation(ids,refs);
- const separate=preview&&ids.length===1&&lib.plan.length&&!previewPlan(r).same;
+ const separate=preview&&lib.plan.length&&!previewPlan(r).same;
  const slug=ids[0],already=lib.plan.includes(slug);
  const mergeLabel=already?'Обновить в плане':lib.plan.length===3?'Заменить одно место':'Добавить к плану';
- const merge=separate?`<aside class="aside-plan"><div><b>Отдельное приглашение</b><p>В твоём плане — ${objects(lib.plan).map(p=>esc(p.title)).join(', ')}.</p></div>
+ const reminder=edition&&separate&&ids.length>1?`<aside class="aside-plan distinct-plan"><div><b>Отдельное приглашение</b><p>Твой текущий план остаётся без изменений.</p></div>${textLink('plan','К моему плану','ArrowRight')}</aside>`:'';
+ const merge=separate&&ids.length===1?`<aside class="aside-plan"><div><b>Отдельное приглашение</b><p>В твоём плане — ${objects(lib.plan).map(p=>esc(p.title)).join(', ')}.</p></div>
   ${control('merge-quote',mergeLabel,already?'RefreshCw':'Plus','paper-link',`data-slug="${esc(slug)}" data-origin="invite" data-ref="${esc(refs[0]||'')}"`)}</aside>`:'';
  const solo=ids.length===1;
- const hint=preview?(solo?'Проверь приглашение и скопируй его для чата.':'Проверь места и цитаты Тани. Скопируй приглашение для чата.'):
+ const hint=edition&&preview?'Проверь места и цитаты. Для чата можно выбрать текст или открытку.':preview?(solo?'Проверь приглашение и скопируй его для чата.':'Проверь места и цитаты Тани. Скопируй приглашение для чата.'):
   solo?'Загляни в обзор Тани. Если место нравится, подготовь ответ.':'Выбери одно место и скопируй ответ для чата.';
  return shell(`<div class="letter-title${solo?' solo':''}"><div>${eyebrow(preview?'Твоё приглашение':'Приглашение на встречу')}<h1>${solo?'Пойдём <em>вместе?</em>':'Куда <em>пойдём?</em>'}</h1>
  <p>${hint}</p></div>
- ${cups()}<div class="letter-buttons">${preview?control('share-invite','Скопировать','Share','primary',`data-slugs="${esc(ids.join(','))}" data-refs="${esc(refs.join(','))}"`)+control('edit-plan','Изменить места','PenLine','paper-link'):''}</div></div>
- ${merge}<section class="choices x${ids.length}" aria-label="Предложения">${objects(ids).map((p,i)=>choice(p,i,answer===p,preview,refs)).join('')}</section>
+ ${cups()}<div class="letter-buttons">${preview?control('share-invite',edition?'Поделиться':'Скопировать','Share','primary',`data-slugs="${esc(ids.join(','))}" data-refs="${esc(refs.join(','))}"`)+control('edit-plan','Изменить места','PenLine','paper-link'):''}</div></div>
+ ${reminder}${merge}<section class="choices x${ids.length}" aria-label="Предложения">${objects(ids).map((p,i)=>choice(p,i,answer===p,preview,refs)).join('')}</section>
  <div class="letter-end">${preview?textLink(sharable,'Посмотреть глазами получателя','Eye'):textLink('plan','Собрать своё приглашение','Plus')}</div>`,'invite-page');
 }
 export function planInput(value,route){
@@ -121,7 +122,7 @@ export function planAction(name,b,{route,refresh}){
  if(name==='merge-quote'&&place[s]){
   if(lib.plan.length===3&&!lib.plan.includes(s)){layerAction('replace',b);return}
   propose(s,b.dataset.ref);flush();
-  route.update(invitation(lib.plan,undefined,true));refresh('[data-act=share-invite]');
+  route.update(invitation(lib.plan,undefined,true,'plan'));refresh('[data-act=share-invite]');
   el('.letter-title')?.scrollIntoView({block:'start',behavior:'instant'});
   toast('Приглашение обновлено');
  }

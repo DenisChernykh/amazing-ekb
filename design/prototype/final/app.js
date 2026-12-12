@@ -1,5 +1,5 @@
 import {load,place,cat,norm,post,sets,places,texts,owner,esc,two,el,els,link,btn,label,icon,router,locationOf,hrefFor,toast,dismissToast,gestures} from '../assets/core.js';
-import {restore,example,lib,flush,temporary,memory,toggle,saved,bookmarkCount,been,selected,list} from './state.js';
+import {setEdition,edition,restore,example,lib,flush,temporary,memory,toggle,saved,bookmarkCount,been,selected,list} from './state.js';
 import {mast,nav,footer,groupFor,goBack,empty,textLink} from './ui.js';
 import {hostBack,bindHost} from './telegram.js';
 import {home,collections,issue,featureIndex,ideaPage,ideaState} from './journal.js';
@@ -17,6 +17,9 @@ import {town,mapAction} from './map.js';
 let pageKey='',undoSave;
 const shell=el('#app');
 let route;
+let version={},editionContext={};
+const context={get route(){return route},refresh,revise,cycleFrame,nextIssue,moveIdea,mark,layerAction,renderBase:screen,draw};
+const editionUpdate=()=>version.updated?.(locationOf(),context);
 const fallback=r=>({place:'catalog',category:'catalog',collection:'collections',post:'archive',list:'my/lists',shared:'my/lists',invite:'plan',plan:'my',quiz:'about',ideas:'collections',map:'catalog'})[r.page]||'home';
 function screen(r){
  switch(r.page){
@@ -70,12 +73,17 @@ function draw(r,kind,state){
  if(kind==='forward'&&r.page==='invite'&&state?.from?.split('?')[0]==='my/quotes'&&!lib.plan.length)adoptPlan(r);
  if(r.page==='place'&&place[r.id])memory(r.id,getQuery(r));
  if(r.page==='post'&&post[r.id])memory(owner[r.id]?.slug,getQuery(r));
- const main=screen(r),current=groupFor(r.page),back=fallback(r);
+ const main=version.screen?.(r,screen,context)??screen(r),current=groupFor(r.page),back=fallback(r);
  const top=!['home','search'].includes(r.page)?`<div class="overline">${goBack(back)}</div>`:'';
  const app=main??empty('Такой страницы нет','Возможно, ссылка устарела.',textLink('home','Вернуться в журнал'),'Compass').replace('<h2>','<h1>').replace('</h2>','</h1>');
- shell.innerHTML=mast(r.page,current,back)+`<main id="content" tabindex="-1" data-draw="${kind}">${top}${app}</main>`+nav(current,true)+footer();
+ const parts={current,back,top,header:mast(r.page,current,back),bottom:nav(current,true),footer:edition?footer().replace('О прототипе','Сравнить версии'):footer()};
+ const chrome={...parts,...version.chrome?.(r,parts,context)};
+ shell.innerHTML=chrome.header+`<main id="content" tabindex="-1" data-draw="${kind}">${chrome.top}${app}</main>`+chrome.bottom+chrome.footer;
  shell.dataset.page=r.page;
  document.title=(r.page==='home'?'Гид Тани Стрельчук':el('main h1')?.innerText?.replace(/\n/g,' ')||'Городской гид')+' · Amazing EKB';
+ if(version.title)document.title=version.title(r,document.title);
+ version.mounted?.(r,kind,context);
+ editionContext.afterPaint?.(r);
  if(kind==='back')restoreFocus(state);else if(kind!=='reload'&&kind!=='same')el('#content').focus({preventScroll:true});
  if(r.page==='place'&&el('.spot-gallery'))gestures(el('.spot-gallery'),cycleFrame);
  if(r.page==='post'){
@@ -88,8 +96,8 @@ function draw(r,kind,state){
   }
  }
  if(r.page==='search'&&kind==='forward'&&!getQuery(r))el('#query').focus({preventScroll:true});
- if(r.page==='home')gestures(el('#issue'),nextIssue);
- if(r.page==='ideas')gestures(el('#idea-stage'),moveIdea);
+ if(r.page==='home'&&el('#issue'))gestures(el('#issue'),nextIssue);
+ if(r.page==='ideas'&&el('#idea-stage'))gestures(el('#idea-stage'),moveIdea);
  statusLine();hostBack();
 }
 function refresh(focus){
@@ -98,8 +106,9 @@ function refresh(focus){
 function nextIssue(d){
  const index=(featureIndex(locationOf().params)+d+sets.length)%sets.length;
  route.update(hrefFor('home',{issue:index?sets[index].slug:''}));
+ if(!el('#issue'))return;
  const panel=el('#issue'),act=document.activeElement?.dataset.act,idx=els('a',panel).indexOf(document.activeElement);
- panel.innerHTML=issue(index);panel.dataset.turn=d>0?'next':'prev';
+ panel.innerHTML=issue(index);panel.dataset.turn=d>0?'next':'prev';editionUpdate();
  if(act)el('[data-act="'+act+'"]',panel)?.focus({preventScroll:true});
  else if(idx>=0)els('a',panel)[idx]?.focus({preventScroll:true});
 }
@@ -129,7 +138,8 @@ function revise(patch={},focus='',preserve=false,typing=false){
  els('[data-act=format]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.value===(next.params.get('format')||'')));
  const region=el('#dynamic');
  if(!region)return;
- region.innerHTML=renderQuery(next);
+ region.innerHTML=version.query?.(next,renderQuery,context)??renderQuery(next);
+ editionUpdate();
  if(focus)el(focus)?.focus({preventScroll:true});
  const newFirst=anchor&&el('#dynamic [data-place="'+anchor.s+'"]');
  if(newFirst&&y>90)window.scrollBy({top:newFirst.getBoundingClientRect().top-anchor.y,behavior:'instant'});
@@ -148,7 +158,7 @@ function queryAction(act,b){
  if(act==='format')revise({format:v,take:''});
  if(act==='more'){
   route.update(patchLink(r,{take:b.dataset.count}));
-  const node=appendPage(locationOf(),b);
+  const node=appendPage(locationOf(),b);editionUpdate();
   if(node){node.focus({preventScroll:true});node.scrollIntoView({block:'nearest',behavior:'instant'})}
  }
  if(act==='reset-all')revise({q:'',take:'',part:'',sort:'',f:'',format:'',source:''},'#query');
@@ -187,7 +197,7 @@ function readingAction(act,b){
  }
  if(act==='underline'){
   const a=post[b.dataset.id],n=Number(b.dataset.num);
-  const added=toggle(lib.clips,clipKey(a,n));flush();
+  const added=toggle(lib.clips,clipKey(a,n));flush();editionContext.updateAnchor?.(r);
   const row=b.closest('[data-line]'),anchor=keepLine();
   row.outerHTML=paragraph(a,lines(a)[n],n,getQuery(r),r.params.get('pen')==='1');
   const target=el('[data-line="'+n+'"]');
@@ -222,7 +232,7 @@ function mark(slug,undo=false){
    x.classList.toggle('stowing',added);
   });
  }
- statusLine();
+ statusLine();editionUpdate();
  undoSave=added?null:{slug,index:pos};
  toast(temporary?'Изменение до перезагрузки':added?'Сохранено в «Мои»':'Убрано из сохранённых',added?'open-saved':'undo-save',added?'Открыть':'Вернуть');
 }
@@ -230,14 +240,17 @@ function statusLine(){
  const total=bookmarkCount();
  els('.saved-count').forEach(x=>{x.hidden=!total;x.textContent=total});
  const offline=!navigator.onLine;
- const n=el('#status-line');n.hidden=!offline&&!temporary&&!example;
- n.innerHTML=(example?'<div class="example-hint"><span>Пример · Изменения до перезагрузки</span><a href="../gallery/">К экранам</a><a href="./">Мой гид</a></div>':'')+(offline?'<span>'+icon('WifiOff',17)+' Нет сети. Внешние ссылки и новые фотографии могут быть недоступны.</span>':'')+(temporary?'<span>'+icon('CloudOff',17)+' Хранилище недоступно. Изменения останутся до перезагрузки.</span>':'');
+ const n=el('#status-line');
+ const showExample=example&&!(edition&&window!==window.top&&new URLSearchParams(location.search).get('inside')==='1');
+ n.hidden=!offline&&!temporary&&!showExample;
+ n.innerHTML=(showExample?'<div class="example-hint"><span>Пример · Изменения до перезагрузки</span><a href="'+(edition?'../':'../gallery/')+'">К экранам</a><a href="./">Мой гид</a></div>':'')+(offline?'<span>'+icon('WifiOff',17)+' Нет сети. Внешние ссылки и новые фотографии могут быть недоступны.</span>':'')+(temporary?'<span>'+icon('CloudOff',17)+' Хранилище недоступно. Изменения останутся до перезагрузки.</span>':'');
 }
 function action(act,b){
- if(b.closest('#sheet')||layerAction(act,b))return;
+ if(b.closest('#sheet')||version.action?.(act,b,context)||layerAction(act,b))return;
  mapAction(act,b,route);
  authorAction(act,b,{route,refresh});
  planAction(act,b,{route,refresh});
+ if(['propose','from','clear-plan','clear-lookup','ticket-peek','merge-quote'].includes(act))editionUpdate();
  myAction(act,b,{route,refresh});
  queryAction(act,b);readingAction(act,b);
  const {slug}=b.dataset;
@@ -251,7 +264,8 @@ function action(act,b){
  if(act==='open-saved')route.go('my');
 }
 function input(node){
- if(node.id==='lookup')planInput(node.value,route);
+ if(node.closest?.('#sheet')||version.input?.(node,context))return;
+ if(node.id==='lookup'){planInput(node.value,route);editionUpdate()}
  if(node.id==='remember')rememberChange(node,refresh);
  if(node.id==='query')revise({q:node.value,take:'',part:''},'',false,true);
  if(node.id==='source')revise({source:node.value,take:''});
@@ -259,7 +273,7 @@ function input(node){
  if(node.id==='fresh')ideaUpdate({fresh:node.checked?'1':'',p:''},'#fresh');
 }
 function keydown(e){
- if(el('#sheet').open)return;
+ if(el('#sheet').open||version.keydown?.(e,context))return;
  if((e.ctrlKey||e.metaKey)&&e.code==='KeyK'){e.preventDefault();if(locationOf().page!=='search')route.go('search');el('#query')?.focus();return}
  if(e.target.id==='query'){
   if(e.key==='Escape'){e.preventDefault();if(e.target.value)revise({q:'',part:'',take:''},'#query');else route.back()}
@@ -279,7 +293,7 @@ function keydown(e){
  if(dir&&locationOf().page==='ideas'&&within('#idea-stage')){e.preventDefault();moveIdea(dir)}
 }
 async function start(){
- try{await load();await restore()}catch(e){el('#content').innerHTML=`<div class="boot"><h1>Журнал не открылся</h1><p>Проверь подключение и локальный сервер.</p>${btn('retry','Попробовать снова','primary')}</div>`;el('[data-act=retry]').onclick=()=>location.reload();return}
+ try{await load();await restore();if(edition)[version,editionContext]=await Promise.all([import('../editions/'+edition+'/view.js'),import('../editions/context.js')])}catch(e){el('#content').innerHTML=`<div class="boot"><h1>${edition?'Гид':'Журнал'} не открылся</h1><p>Проверь подключение и локальный сервер.</p>${btn('retry','Попробовать снова','primary')}</div>`;el('[data-act=retry]').onclick=()=>location.reload();return}
  const first=!history.state?.guide;
  // A modal consumes its own history entry first. Chromium can otherwise
  // redraw the underlying page on Escape and undo the focus scroll.
@@ -289,13 +303,17 @@ async function start(){
  document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b&&!b.disabled)action(b.dataset.act,b)});
  document.addEventListener('input',e=>input(e.target));
  document.addEventListener('keydown',keydown);
+ setEdition(version,editionContext);
+ await version.setup?.(context);
  bindHost(route,()=>route.back(fallback(locationOf())));
  watchReading();route.start();resumeLayer();
  if(first&&example){
-  const open=new URLSearchParams(location.search).get('show');
+  const show=new URLSearchParams(location.search).get('show');
+  const art=!!edition&&show==='postcard';
+  const open=art?'share-invite':show;
   if(['filters','gallery','memo','share-quote','add-places','share-invite','answer','choose-quote','reading'].includes(open)){
    const button=el('main [data-act="'+open+'"]');
-   if(button&&!button.disabled)layerAction(open,button);
+   if(button&&!button.disabled)layerAction(open,button,art?{art:true}:{});
   }
  }
 }

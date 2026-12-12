@@ -1,6 +1,6 @@
 import {btn,date,el,els,label,esc,icon,locationOf,photo,place,post,places,setBy,search,distinct,listFrom,count,nums,type,two,copy,link,toast,dismissToast,gestures} from '../assets/core.js';
 import {small,control,placeImage,empty,placeURL} from './ui.js';
-import {lib,list,inLists,addList,toggle,objects,publicLink,invitation,propose,parseRef,pinpoint,temporary,flush} from './state.js';
+import {lib,list,inLists,addList,toggle,objects,publicLink,invitation,invitationText,formatInvite,propose,parseRef,pinpoint,temporary,flush} from './state.js';
 import {entries,sortOptions,patchLink,getQuery,popFilters,candidates,cleanSort} from './library.js';
 import {album,mediaOf,lines,paragraphLink} from './reader.js';
 import {selectText,expandQuote,foldQuote,displayQuotes,withQuote,adoptPlan} from './quotations.js';
@@ -161,6 +161,7 @@ function handoff(d){
  if(d.name==='answer'){
   title='Мой ответ';intro='Давай в «'+p.title+'»!';explain='Скопируй ответ и отправь его в свой чат самостоятельно.';
  }
+ if(d.name==='share-invite'||d.name==='answer')intro=invitationText(d,intro);
  shareText=path?publicLink(path):intro;
  const message=path?intro+'\n'+shareText:intro;
  return frame(title,`<label class="sheet-label">${path?'Предпросмотр':'Текст ответа'}<textarea id="share-text" rows="${d.name==='share-invite'||d.name==='share-quote'?6:3}" readonly>${esc(message)}</textarea></label>`+(explain?aside(explain):'')+
@@ -226,6 +227,7 @@ function present(data,target,push){
   project(Number(data.no)||0);gestures(el('.projection'),turn);
  }
  if(current.name==='filters')tally();
+ if(current.name==='share-invite')formatInvite(sheet,shareText,current.art);
  if(current.name==='memo')memoState();
  if(current.name==='add-places')pickRows();
  if(current.name==='choose-quote')displayQuotes(current);

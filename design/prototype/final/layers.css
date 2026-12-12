@@ -38,7 +38,8 @@ html:has(#sheet[open]){overflow:hidden}
 .pick-tools{gap:5px;margin-bottom:12px}
 .pick-tools .input-row{flex:1}
 .pick-tools .input-row input{width:100%}
-.pick-options{overflow:auto;max-height:57dvh;overscroll-behavior:contain;scroll-padding-block:14px}
+/* The translucent WebKit scrollbar also captures clicks while the list settles. */
+.pick-options{overflow:auto;max-height:57dvh;overscroll-behavior:contain;scroll-padding-block:14px;padding-inline-end:16px}
 .pick-options :focus-visible{outline-offset:-1px}
 
 #sheet.lightbox{width:100%;height:100dvh;margin:0;color:#fffaf2;background:#151210;--focus:#fadd84;animation:fade var(--turn)}

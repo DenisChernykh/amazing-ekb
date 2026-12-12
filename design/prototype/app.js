@@ -1,6 +1,6 @@
 import {el,els,btn,two,icon,label,esc} from './assets/core.js';
-import {at,mount,more,picture,section,view} from './assets/studio.js';
-import {directions} from './concepts/directions.js';
+import {at,mount,more,fail,picture,section,view} from './assets/studio.js';
+
 
 const scenes=[
  ['home','Выпуск','Открыть журнал',''],
@@ -12,37 +12,56 @@ const scenes=[
 const urlOf=([id,,,path])=>'final/'+(id==='lists'?'?example=diary':'')+(path?'#'+path:'');
 const shots=scene=>[1440,390].map(w=>({title:scenes[scene][1]+' · '+w+' px',src:'screenshots/final/'+scenes[scene][0]+'-'+w+'.jpg',link:urlOf(scenes[scene])}));
 const guides=[
- ['research/','Как изменился гид','Путь к месту в прежней и новой версиях, состав архива, 22 продукта и 12 ситуаций выбора.'],
+ ['editions/report.html','Как сравнивать гиды','Общие возможности, различия и результаты проверок пяти версий.'],
+ ['research/','Как изменился гид','Путь к месту, состав архива, 22 продукта и 12 ситуаций выбора.'],
  ['references/','Визуальные ориентиры','Городская фотография, печатные издания и кириллица. Десять разборов и пять набросков.'],
- ['concepts/#verdict','Почему журнал','Сильные стороны пяти вариантов, разбор по 16 критериям и решение после независимой оценки.'],
- ['design-system/','Дизайн-система','Типографика, сетки, живые компоненты, состояния и токены для переноса.'],
- ['gallery/','Галерея экранов','Телефон и десктоп в 50 состояниях. Списки и отложенные обзоры можно попробовать на примерах.'],
- ['verification/','Проверка и правки','Снимки до и после, результаты Playwright, замечания по доступности и ограничения прототипа.']
+ ['concepts/','Ранние эскизы','Пять коротких прототипов. Из них выросли самостоятельные гиды.'],
+ ['design-system/','Дизайн-система журнала','Шрифты, сетки, живые компоненты и состояния первой сборки.'],
+ ['gallery/','Экраны журнала','Телефон и компьютер в 50 состояниях. Списки и отложенные обзоры можно попробовать на примерах.'],
+ ['verification/','Проверки первой сборки','Снимки до и после, результаты Playwright и ограничения первого журнала.']
 ];
 let n=0;
-mount('',`<section class="opening" aria-label="Финальный прототип"><div class="intro">
- <span class="d-code">Amazing EKB · Городской гид</span>
- <h1>Екатеринбург <em>глазами Тани</em></h1>
- <p>Журнал по публикациям Тани Стрельчук. Найди место по одной детали из обзора, сохрани её и позови друзей.</p>
- <div class="launches">${at('final/','Открыть журнал '+icon('ArrowUpRight'),'launch')+more('concepts/','Сравнить пять концепций')}</div>
+async function start(){
+const result=await fetch('./editions/steps.json');
+if(!result.ok)throw Error('Каталог версий');
+const {versions}=await result.json();
+mount('',`<section id="five" aria-label="Пять самостоятельных версий">
+ <div class="issue-lead">
+ <div class="intro">
+  <span class="d-code">Amazing EKB · Пять версий гида</span>
+  <h1>Екатеринбург <em>глазами Тани</em></h1>
+ </div>
+ <div class="invitation-lead">
+  <p>В каждом гиде 58 мест и 244 публикации Тани Стрельчук. Выбери место, сохрани цитату и позови друзей.</p>
+  <div class="launches">${at('editions/','Сравнить пять гидов '+icon('ArrowUpRight',20),'launch')+more('editions/?step=invite','Как выглядят приглашения')}</div>
+ </div>
+ </div>
+ <div class="shelf">${versions.map(v=>at('editions/'+v.id+'/',`<div class="concept-name"><span>${v.id}</span>${esc(v.name)}${icon('ArrowUpRight',19)}</div>
+  <div class="top-shot">${picture('editions/frames/'+v.id+'-home-390.jpg','','width="390" height="844"')}</div>
+  <p>${esc(v.body)}</p>`,'visit',label('Открыть гид · '+v.name))).join('')}</div>
+ </section>
+ <section id="start" class="runs">${section('С чего начать','Из обзора <em>на встречу</em>','Сравни пять вариантов на одном примере. В режиме «Рядом» можно проверить одну и ту же задачу в любых двух гидах.')}
+ <div class="walk">${[
+ ['editions/?step=remember','Вспомнить по слову','Открой результаты по слову «пихта». Посмотри, как каждый гид находит баню и фразу из обзора.'],
+ ['editions/?step=phrase','Подобрать цитату','К приглашению можно приложить тот самый абзац. Попробуй найти деталь, по которой было бы легко выбрать место.'],
+ ['editions/?step=invite&mode=pair&left=01&right=05&fit=1','Выбрать вместе','Открой два приглашения глазами гостя. Выбери место и составь ответ. Отправлять ничего не нужно.']
+ ].map(([p,t,d],i)=>at(p,`<span>${two(i+1)} ${icon('ArrowUpRight',22)}</span><h3>${t}</h3><p>${d}</p>`)).join('')}</div>
+ </section>
+ <section class="opening" id="journal" aria-label="Первая сборка журнала"><div class="intro">
+ <span class="d-code">История проекта · Первая сборка</span>
+ <h2>Городской <em>журнал</em></h2>
+ <p>Журнал стал первым полным прототипом. Здесь можно посмотреть, с чего он начинался. В обновлённом журнале появились выпуски и редактор своего номера.</p>
+ <div class="launches">${more('final/','Первая сборка')+at('editions/01/','Новый журнал '+icon('ArrowUpRight',18),'launch')}</div>
  </div><div class="showcase">
  <div id="preview"></div><div class="captions">
  <div class="scene-list" role="group" aria-label="Экраны журнала">${scenes.map(([s,t],i)=>btn('sample',t,'',`data-n="${i}" aria-pressed="${!i}"`)).join('')}</div>
  <span id="counter" aria-live="polite"></span></div></div></section>
- <section id="five"><div class="heading"><h2>Пять <em>концепций</em></h2>${more('concepts/#live','Сравнить в действии')}</div>
- <div class="shelf">${directions.map((d,i)=>at('concepts/'+two(i+1)+'/',`<div class="concept-name"><span>${two(i+1)}</span>${esc(d.name)}${icon('ArrowUpRight',19)}</div>
- <div class="top-shot">${picture('screenshots/concepts/'+two(i+1)+'-home-390.jpg','')}</div><p>${esc(d.headline)}</p>`)).join('')}</div></section>
- <section id="start" class="runs">${section('Попробуй','От одной фразы <em>до встречи</em>','В этих трёх шагах можно проверить главное отличие журнала от ленты. Ссылки работают здесь, на компьютере с запущенным прототипом.')}
- <div class="walk">${[
- ['search?q=пармезан+вафли','Пармезан и вафли','В выдаче найдётся отзыв, в котором Таня рассказывает о доставке из Engels.'],
- ['post/telegram-791?line=2&pen=1','Тот самый абзац','Нажми на плюс рядом с блюдом. Позже запись можно будет открыть из «Мои → Цитаты».'],
- ['invite/engels,sky,gussi?refs=telegram-791.2','Позвать друзей','Открой приглашение глазами друга. Проверь, что в нём сохранилась нужная деталь, и выбери место.']
- ].map(([p,t,d],i)=>at('final/#'+p,`<span>${two(i+1)} ${icon('ArrowUpRight',22)}</span><h3>${t}</h3><p>${d}</p>`)).join('')}</div>
- </section>
  <section id="material">${section('Содержание','От исследования <em>до разработки</em>')}
  <div class="index">${guides.map(([path,name,summary],i)=>at(path,`<span class="d-code">${two(i+1)}</span><h3>${name}</h3><p>${summary}</p>${icon('ArrowUpRight',24)}`)).join('')}</div>
  <div class="d-actions">${more('research/#build','План внедрения')+more('README.md','Запуск и файлы')}</div></section>
  <p class="d-note footnote">Локальная версия на данных каталога от 23 октября 2026 года. Время публикации и актуальность условий могут различаться. Личные записи сохраняются в этом браузере. Карта с вымышленными точками вынесена в отдельную демонстрацию.</p>`);
+render();
+}
 function render(){
  const scene=scenes[n],items=shots(n);
  el('#preview').className='frame scene-'+scene[0];
@@ -56,4 +75,4 @@ el('#main').addEventListener('click',e=>{
  if(d?.act==='sample'){n=Number(d.n);render()}
  if(d?.act==='zoom')view(shots(n),Number(d.n));
 });
-render();
+start().catch(fail);

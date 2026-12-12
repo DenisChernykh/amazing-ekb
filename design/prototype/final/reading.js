@@ -1,6 +1,6 @@
 // Typography controls and navigation within the verified local body of an article.
 import {el,els,esc,icon,post,clip,terms,contains} from '../assets/core.js';
-import {lib,flush,lines,readingPrefs} from './state.js';
+import {lib,flush,lines,readingPrefs,edition} from './state.js';
 
 const radio=(key,val,html,selected)=>`<label>
  <input type="radio" class="sr" name="${key}" value="${val}" ${selected===val?'checked':''}>
@@ -119,6 +119,11 @@ export function jumpToText(r){
  if(!bar||!button)return;
  const pin=r.params.get('line'),q=r.params.get('q')||'';
  let node=pin!==null&&el('[data-line="'+CSS.escape(pin)+'"]'),target=node;
+ // A paragraph can be taller than the entire screen. Bring the hit into view.
+ if(edition&&node&&q){
+  target=el('mark',node)||node;
+  if(target!==node)target.classList.add('current-hit');
+ }
  if(!node&&q){
   const words=terms(q);
   const score=n=>words.filter(t=>contains(el('span',n).textContent,t)).length;

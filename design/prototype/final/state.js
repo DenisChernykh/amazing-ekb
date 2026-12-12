@@ -1,11 +1,14 @@
-import {read,write,listFrom,place,post,distinct,texts,terms,contains} from '../assets/core.js';
+import {read,write,locationOf,listFrom,place,post,distinct,texts,terms,contains} from '../assets/core.js';
 
-export const key='amazing-ekb.journal.v1';
+// A concept is a standalone app. Never migrate or modify data from a different version.
+const id=document.body.dataset.edition;
+export const edition=/^0[1-5]$/.test(id)?id:'';
+export const key=edition?'amazing-ekb.edition.'+edition+'.v1':'amazing-ekb.journal.v1';
 export const readingPrefs=p=>({
  face:p?.face==='book'?'book':'plain',
  size:['larger','large'].includes(p?.size)?p.size:'normal'
 });
-const empty=()=>({reading:readingPrefs(),saved:[],later:[],clips:[],been:[],recent:[],lists:[],notes:{},plan:[],planRefs:{},queries:[],remember:true});
+const empty=()=>({...(edition?{extra:{}}:{}),reading:readingPrefs(),saved:[],later:[],clips:[],been:[],recent:[],lists:[],notes:{},plan:[],planRefs:{},queries:[],remember:true});
 export const lib=empty();
 export let temporary=false;
 const text=(v,max)=>typeof v==='string'?v.trim().slice(0,max):'';
@@ -21,6 +24,7 @@ export async function restore(){
   if(scene==='invite'){value.plan=['engels','sky','gussi'];value.planRefs={engels:'telegram-791'}}
  }
  if(!value||typeof value!=='object'){Object.assign(lib,empty());return}
+ if(edition)lib.extra=value.extra&&typeof value.extra==='object'&&!Array.isArray(value.extra)?value.extra:{};
  lib.later=distinct([].concat(value.later).filter(id=>typeof id==='string'&&Object.hasOwn(post,id)));
  lib.clips=distinct([].concat(value.clips).filter(k=>typeof k==='string'&&/^telegram-\d+\/\d{1,4}$/.test(k)&&lines(post[k.split('/')[0]])[Number(k.split('/')[1])]));
  lib.saved=listFrom(value.saved);lib.been=listFrom(value.been);lib.plan=listFrom(value.plan,3);
@@ -61,7 +65,7 @@ export function addList(name,slugs=[]){
  const l={id:'l-'+crypto.getRandomValues(new Uint32Array(2)).join('-'),name:name.trim().slice(0,52),slugs:listFrom(slugs)};
  lib.lists.unshift(l);flush();return l;
 }
-export const publicLink=(route)=>new URL('index.html#'+route,new URL('./',import.meta.url)).href.replace('/index.html#','/#');
+export const publicLink=(route)=>new URL('./#'+route,edition?location.href:import.meta.url).href;
 export function lines(a){
  const body=texts[a?.id]||'';
  const clean=body.startsWith(a?.title)?body.slice(a.title.length).trim():body;
@@ -89,12 +93,36 @@ export function pinpoint(a,q,number){
  const i=words.length?paragraphs.findIndex(s=>words.every(w=>contains(s,w))):-1;
  return i>=0?a.id+'.'+i:a.id;
 }
-export function invitation(ids,reviewIds=Object.values(lib.planRefs),preview=false){
+// Editions may add an explicitly whitelisted visual choice or time to a public
+// invitation. When forwarding an existing link, use that link's choices alone.
+let extension={},editionContext={};
+export function setEdition(api,context){extension=api;editionContext=context}
+export const featuredLine=(a,body)=>editionContext.passage?.(a,body);
+export function inviteFields(ids,r,origin){
+ const query=new URLSearchParams();
+ const options=extension.inviteParams?.(ids,r,origin)||{};
+ const allowed={'04':['photos'],'05':['occasion','when','paper']}[edition]||[];
+ for(const field of allowed){
+  const value=options[field];
+  if(typeof value==='string'&&value.length>0&&value.length<=240&&/^[a-z0-9.,:_-]+$/.test(value))query.set(field,value);
+ }
+ return query;
+}
+export const adoptInvite=(r,ids)=>extension.adoptInvite?.(r,ids);
+export const formatInvite=(sheet,guest,art)=>editionContext.delivery?.(sheet,guest,extension,art);
+export const invitationText=(d,text)=>extension.outgoing?.(d,text,locationOf())??text;
+export function invitation(ids,reviewIds=Object.values(lib.planRefs),preview=false,source){
  const selected=listFrom(ids,3);
  const refs=selected.map(s=>reviewIds.find(id=>parseRef(place[s],id))).filter(Boolean);
  const query=new URLSearchParams();
  if(preview)query.set('preview','1');
  if(refs.length)query.set('refs',refs.join(','));
+ if(extension.inviteParams){
+  const r=locationOf(),match=selected.join(',');
+  const origin=source||(r.page==='invite'&&listFrom(r.id,3).join(',')===match?'link':
+   lib.plan.join(',')===match?'plan':'other');
+  for(const [key,value] of inviteFields(selected,r,origin))query.set(key,value);
+ }
  return 'invite/'+selected.join(',')+(query.size?'?'+query:'');
 }
 export function propose(slug,ref,old){

@@ -1,0 +1,516 @@
+{
+  "versions": [
+    {
+      "id": "01",
+      "name": "Городской журнал",
+      "short": "Журнал",
+      "idea": "Читать город как журнал",
+      "body": "Листай выпуски, отмечай абзацы Тани и собирай из них собственный номер.",
+      "color": "#922419",
+      "tone": "#fff8eb",
+      "features": [
+        [
+          "Листать выпуск",
+          "issue/utro-bez-speshki"
+        ],
+        [
+          "Собрать свой журнал",
+          "desk",
+          "diary"
+        ],
+        [
+          "Читательский выпуск",
+          "issue/read/telegram-270.0,telegram-791.4?cover=sunday"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Указатель",
+      "short": "Указатель",
+      "idea": "Сравнивать по деталям",
+      "body": "Выбери важные условия и проверь каждое по фрагменту из обзора.",
+      "color": "#1b39bb",
+      "tone": "#f9f6f0",
+      "features": [
+        [
+          "Условия выбора",
+          "pick?tags=pool,steam"
+        ],
+        [
+          "Сравнение мест",
+          "compare/sky,sanduny-ural,ramada?tags=pool,steam"
+        ],
+        [
+          "От А до Я",
+          "alpha"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Ещё идея",
+      "short": "Ещё идея",
+      "idea": "Принимать решение в движении",
+      "body": "Смешай темы, выбирай из двух мест и проверь, совпали ли желания у вас обоих.",
+      "color": "#d6ff34",
+      "tone": "#0e1a17",
+      "features": [
+        [
+          "Смешать темы",
+          "mix?theme=den-dlya-sebya,utro-bez-speshki"
+        ],
+        [
+          "Что ближе?",
+          "duel"
+        ],
+        [
+          "Выбрать вдвоём",
+          "invite/engels,sky,gussi?two=1"
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Помню, там…",
+      "short": "Помню, там…",
+      "idea": "Узнавать место по кадру",
+      "body": "Вспомни цвет или деталь, найди фотографию и приложи именно её к приглашению.",
+      "color": "#764bc9",
+      "tone": "#f0e8fe",
+      "features": [
+        [
+          "Жёлтые кресла",
+          "home?q=жёлтые+кресла"
+        ],
+        [
+          "Внутри кадра",
+          "frame/pankoff-bakery/0"
+        ],
+        [
+          "Приглашение с фото",
+          "invite/engels,sky,gussi?preview=1&photos=sky.2,gussi.3",
+          "invite"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Куда пойдём?",
+      "short": "Куда пойдём?",
+      "idea": "Начать со встречи",
+      "body": "Подбери места, предложи время и оформи билет. Гость сможет сохранить встречу в календарь.",
+      "color": "#c52c17",
+      "tone": "#ffe88e",
+      "features": [
+        [
+          "Повод и время",
+          "when",
+          "invite"
+        ],
+        [
+          "Мои встречи",
+          "meetings",
+          "invite"
+        ],
+        [
+          "Ответ с датой",
+          "invite/engels,sky,gussi?occasion=friends&paper=blue&when={sat}-1300,{sun}-1900&time={sat}-1300&pick=engels"
+        ]
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": "Выбрать место",
+      "help": "Открой категорию или подборку. Найди место, в которое захочется вернуться."
+    },
+    {
+      "id": "find",
+      "title": "Найти по детали",
+      "help": "Попробуй вспомнить баню по слову «пихта» или найти обзор о доставке вафель."
+    },
+    {
+      "id": "know",
+      "title": "Прочитать обзор",
+      "help": "Посмотри фотографии и открой текст. Проверь, легко ли вернуться к месту и к карте."
+    },
+    {
+      "id": "invite",
+      "title": "Позвать друзей",
+      "help": "У трёх мест общая ссылка. Приложи фразу Тани, посмотри билет глазами гостя и выбери ответ."
+    },
+    {
+      "id": "saved",
+      "title": "Сохранить на потом",
+      "help": "Открой пример личного блокнота. Собери список, измени его порядок и найди свою цитату."
+    },
+    {
+      "id": "city",
+      "title": "Узнать город",
+      "help": "Познакомься с автором, проверь себя и посмотри прототип карты на вымышленных точках."
+    },
+    {
+      "id": "unique",
+      "title": "Только в этой версии",
+      "help": "У каждой версии здесь своя задача. Это особые возможности каждого гида."
+    }
+  ],
+  "steps": [
+    {
+      "group": "start",
+      "id": "home",
+      "title": "Главная",
+      "path": "home"
+    },
+    {
+      "group": "start",
+      "id": "catalog",
+      "title": "Каталог",
+      "path": "catalog"
+    },
+    {
+      "id": "all",
+      "path": "catalog/all",
+      "group": "start",
+      "title": "Все 58 мест"
+    },
+    {
+      "group": "start",
+      "id": "baths",
+      "title": "Бани и термы",
+      "path": "category/baths"
+    },
+    {
+      "group": "start",
+      "id": "photos",
+      "title": "Сетка фотографий",
+      "path": "catalog/all?view=frames&sort=newest"
+    },
+    {
+      "group": "start",
+      "id": "filters",
+      "title": "Выбор фильтров",
+      "path": "catalog/all?f=map,text&sort=many",
+      "example": "empty",
+      "show": "filters"
+    },
+    {
+      "group": "start",
+      "id": "collections",
+      "title": "Подборки",
+      "path": "collections"
+    },
+    {
+      "group": "start",
+      "id": "morning",
+      "title": "Утро без спешки",
+      "path": "collection/utro-bez-speshki"
+    },
+    {
+      "group": "start",
+      "id": "ideas",
+      "title": "Идея наугад",
+      "path": "ideas?theme=za-gorod"
+    },
+    {
+      "group": "find",
+      "id": "remember",
+      "title": "Поиск «пихта»",
+      "path": "search?q=пихта"
+    },
+    {
+      "group": "find",
+      "id": "waffles",
+      "title": "Доставка вафель",
+      "path": "search?q=доставка+вафель&part=posts"
+    },
+    {
+      "group": "find",
+      "id": "miss",
+      "title": "Нет совпадений",
+      "path": "search?q=пряничная+башня"
+    },
+    {
+      "group": "find",
+      "id": "archive",
+      "title": "Архив Тани",
+      "path": "archive"
+    },
+    {
+      "group": "find",
+      "id": "video",
+      "title": "Публикации с видео",
+      "path": "archive?format=video"
+    },
+    {
+      "group": "know",
+      "id": "place",
+      "title": "Сандуны Урал",
+      "path": "place/sanduny-ural"
+    },
+    {
+      "group": "know",
+      "id": "lightbox",
+      "title": "Галерея места",
+      "path": "place/sanduny-ural?frame=3",
+      "example": "empty",
+      "show": "gallery"
+    },
+    {
+      "group": "know",
+      "id": "story",
+      "title": "Обзор «Сандунов»",
+      "path": "post/telegram-270"
+    },
+    {
+      "group": "know",
+      "id": "reading",
+      "title": "Размер и шрифт",
+      "path": "post/telegram-270",
+      "example": "empty",
+      "show": "reading"
+    },
+    {
+      "group": "know",
+      "id": "pen",
+      "title": "Сохранить абзац",
+      "path": "post/telegram-791?pen=1&line=1"
+    },
+    {
+      "group": "know",
+      "id": "engels",
+      "title": "Место без карты",
+      "path": "place/engels"
+    },
+    {
+      "group": "know",
+      "id": "donna",
+      "title": "Место без фотографии",
+      "path": "place/donna-olivia"
+    },
+    {
+      "group": "know",
+      "id": "standalone",
+      "title": "Видео без подписи",
+      "path": "post/telegram-823"
+    },
+    {
+      "group": "know",
+      "id": "elsewhere",
+      "title": "Статья на Дзене",
+      "path": "post/dzen-aSm65JjKb2jWhxpF"
+    },
+    {
+      "group": "invite",
+      "id": "plan",
+      "title": "Собрать приглашение",
+      "path": "plan",
+      "example": "diary"
+    },
+    {
+      "group": "invite",
+      "id": "compose",
+      "title": "Предпросмотр",
+      "path": "invite/engels,sky,gussi?preview=1&refs=telegram-791",
+      "example": "invite"
+    },
+    {
+      "group": "invite",
+      "id": "phrase",
+      "title": "Выбрать цитату",
+      "path": "invite/engels,sky,gussi?preview=1&refs=telegram-791",
+      "example": "invite",
+      "show": "choose-quote"
+    },
+    {
+      "group": "invite",
+      "id": "picked-phrase",
+      "title": "С выбранной цитатой",
+      "path": "invite/engels?refs=telegram-791.2"
+    },
+    {
+      "group": "invite",
+      "id": "invite",
+      "title": "Глазами гостя",
+      "path": "invite/engels,sky,gussi?refs=telegram-791"
+    },
+    {
+      "group": "invite",
+      "id": "answer",
+      "title": "Ответ гостя",
+      "path": "invite/engels,sky,gussi?refs=telegram-791&pick=sky",
+      "example": "empty",
+      "show": "answer"
+    },
+    {
+      "group": "invite",
+      "id": "message",
+      "title": "Текст для друзей",
+      "show": "share-invite",
+      "path": "invite/engels,sky,gussi?preview=1&refs=telegram-791.2",
+      "example": "invite"
+    },
+    {
+      "group": "invite",
+      "id": "card",
+      "title": "Открытка с тремя местами",
+      "show": "postcard",
+      "path": "invite/engels,sky,gussi?preview=1&refs=telegram-791",
+      "example": "invite"
+    },
+    {
+      "group": "invite",
+      "id": "solo-art",
+      "title": "Открытка с одним местом",
+      "show": "postcard",
+      "path": "invite/sanduny-ural?preview=1&refs=telegram-270.9",
+      "example": "invite"
+    },
+    {
+      "group": "invite",
+      "id": "merge",
+      "title": "Два разных плана",
+      "path": "invite/sanduny-ural?preview=1&refs=telegram-270.9",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "clean",
+      "title": "Первая закладка",
+      "path": "my",
+      "example": "empty"
+    },
+    {
+      "group": "saved",
+      "id": "my",
+      "title": "Мои места",
+      "path": "my",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "later",
+      "title": "Отложенные публикации",
+      "path": "archive?format=later",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "lists",
+      "title": "Личные списки",
+      "path": "my/lists",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "list",
+      "title": "Субботний завтрак",
+      "path": "list/ex-slow",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "order",
+      "title": "Порядок мест",
+      "path": "list/ex-slow?edit=1",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "edit",
+      "title": "Состав списка",
+      "path": "list/ex-slow",
+      "example": "diary",
+      "show": "add-places"
+    },
+    {
+      "group": "saved",
+      "id": "quotes",
+      "title": "Мои цитаты",
+      "path": "my/quotes",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "notes",
+      "title": "Личные заметки",
+      "path": "my/notes",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "memo",
+      "title": "Запись о месте",
+      "path": "place/engels",
+      "example": "diary",
+      "show": "memo"
+    },
+    {
+      "group": "saved",
+      "id": "been",
+      "title": "Посещённые места",
+      "path": "my/been",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "recent",
+      "title": "История",
+      "path": "my/recent",
+      "example": "diary"
+    },
+    {
+      "group": "saved",
+      "id": "shared",
+      "title": "Полученный список",
+      "path": "shared/sky,engels,gussi"
+    },
+    {
+      "group": "city",
+      "id": "about",
+      "title": "Об авторе",
+      "path": "about"
+    },
+    {
+      "group": "city",
+      "id": "quiz",
+      "title": "Викторина",
+      "path": "quiz?a=1&reveal=1"
+    },
+    {
+      "group": "city",
+      "id": "map",
+      "title": "Макет карты",
+      "path": "map?point=t3"
+    },
+    {
+      "group": "city",
+      "id": "nogeo",
+      "title": "Геопозиция выключена",
+      "path": "map?point=t5&geo=off"
+    },
+    {
+      "id": "focus",
+      "path": "",
+      "group": "unique",
+      "title": "Отличительная идея",
+      "feature": 0
+    },
+    {
+      "id": "second",
+      "path": "",
+      "group": "unique",
+      "title": "Как это работает",
+      "feature": 1
+    },
+    {
+      "id": "third",
+      "path": "",
+      "group": "unique",
+      "title": "Ещё одна возможность",
+      "feature": 2
+    }
+  ]
+}

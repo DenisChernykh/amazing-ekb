@@ -44,7 +44,7 @@ async function start(){
  all=await json('gallery/items.json');
  const match=all.find(x=>x.id===location.hash.slice(1));
  if(match&&group!=='all')group=match.group;
- mount('gallery',head('05 / Галерея','Экраны <em>гида</em>',`${nums(all.length,'состояние','состояния','состояний')} в двух размерах. Увеличь любой кадр или открой тот же экран в работающем журнале.`)+
+ mount('gallery',head('Первая сборка · Галерея','Экраны <em>журнала</em>',`${nums(all.length,'состояние','состояния','состояний')} в двух размерах. Увеличь любой кадр или открой тот же экран в работающем журнале.`)+
  `<div class="d-toolbar" id="bar">${toggle('mode',modes,mode,'','Сравнить размеры')}<div class="choose-frames"><span id="amount" aria-live="polite"></span><label><select id="set" aria-label="Раздел">${tabs.map(([v,t])=>`<option value="${v}" ${v===group?'selected':''}>${t}</option>`).join('')}</select>${icon('ChevronDown',18)}</label></div></div>
  <div class="d-note explain"><p>Chromium · 390 × 844 и 1440 × 960. Листай увеличенные снимки стрелками или свайпом.</p><p>«В примере» открывает отдельную копию в памяти вкладки. Изменения исчезнут при перезагрузке. Твои записи останутся в обычном гиде.</p></div>
  <div id="sets"></div><p class="d-note">На длинных снимках браузер показывает закреплённую навигацию один раз. Поведение при прокрутке удобнее смотреть в самом гиде.</p>
