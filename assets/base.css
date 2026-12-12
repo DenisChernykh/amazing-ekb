@@ -1,0 +1,48 @@
+@font-face{font-family:Onest;src:url(fonts/Onest.ttf) format('truetype');font-weight:100 900;font-display:swap}
+@font-face{font-family:Playfair;src:url(fonts/Playfair.ttf);font-weight:400 900;font-display:swap}
+@font-face{font-family:Playfair;src:url(fonts/Playfair-Italic.ttf);font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:Caveat;src:url(fonts/Caveat.ttf);font-weight:400 700;font-display:swap}
+:root{--safeT:max(env(safe-area-inset-top,0px),var(--tg-safe-area-inset-top,0px));--safeB:max(env(safe-area-inset-bottom,0px),var(--tg-safe-area-inset-bottom,0px));--safeX:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--paper:#fff;--ink:#161619;--accent:#131313;--focus:#0976e9;--ease:cubic-bezier(.22,.7,.22,1);--pad:clamp(18px,4.5vw,76px)}
+*,*::after,*::before{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font-family:Onest,Arial,sans-serif;line-height:1.45;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:80px;scroll-padding-bottom:calc(100px + var(--safeB))}
+body,h1,h2,h3,h4,h5,p,figure,blockquote,ol,ul,dl,dd,fieldset{margin:0;padding:0}
+body{min-width:0;overflow-wrap:anywhere}
+body:has(dialog[open]){overflow:hidden}
+h1,h2,h3,h4{font-weight:600;line-height:1.12;text-wrap:balance}
+fieldset{border:none;min-width:0}
+img,picture{display:block;max-width:100%}
+img{height:auto}
+.photo{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.no-photo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;height:100%;background:#e9e5dc;color:#57514b;font:500 13px/1.2 Onest;text-align:center;letter-spacing:0}
+a,button,input,textarea,select,summary{color:inherit;font:inherit;letter-spacing:inherit;-webkit-tap-highlight-color:transparent}
+a,button,summary,select{cursor:pointer;touch-action:manipulation}
+a{text-decoration:none}
+button,input,textarea,select{border:0;padding:0;background:none;min-width:0;border-radius:0}
+button{line-height:1.25;text-align:inherit}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:active:not(:disabled),.press:active{transform:scale(.975)}
+a,button{transition:color .15s,background-color .15s,transform .15s var(--ease),border-color .18s}
+button svg,a svg{pointer-events:none}
+input[type=search]{appearance:none;-webkit-appearance:none}
+input[type=search]::-webkit-search-cancel-button{display:none}
+input::placeholder,textarea::placeholder{color:currentColor;opacity:.68}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+:focus:not(:focus-visible),[tabindex="-1"]:focus{outline:none}
+.ico{display:inline-block;flex:none;vertical-align:middle}
+.sr{position:absolute;overflow:hidden;white-space:nowrap;clip-path:inset(50%);width:1px;height:1px;margin:-1px}
+.skip{position:fixed;z-index:150;left:12px;top:-99px;padding:12px 18px;background:white;color:black}
+.skip:focus{top:10px}
+[hidden]{display:none!important}
+::selection{background:#f6da98;color:#201a10}
+mark{background:#ffe297;color:#342717;border-radius:2px}
+#toast{position:fixed;pointer-events:none;z-index:100;inset:auto auto calc(var(--safeB) + var(--toast-y,92px)) 50%;width:max-content;max-width:calc(100% - 32px);font:500 14px/1.3 Onest,sans-serif;display:flex;align-items:center;gap:16px;background:#201f22;color:white;padding:13px 18px;border-radius:14px;opacity:0;transform:translate(-50%,15px);transition:opacity .16s,transform .2s var(--ease);box-shadow:0 5px 22px #0002}
+#toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+#toast button{color:#ffe9a4;min-height:44px;flex:none;margin-block:-12px}
+.boot{min-height:56svh;padding:40px;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center}
+.boot button{padding:12px 20px;background:var(--ink);color:var(--paper)}
+.boot:has([role=status])::before{content:'';width:26px;height:26px;border:2px solid currentColor;border-right-color:transparent;border-radius:100%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important;scroll-behavior:auto!important;animation-iteration-count:1!important}}
+@media(forced-colors:active){:focus-visible{outline:3px solid Highlight}button{border:1px solid ButtonText}}

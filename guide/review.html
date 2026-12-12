@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+ <meta charset="utf-8">
+ <meta name="robots" content="noindex,nofollow,noarchive">
+ <meta name="referrer" content="no-referrer">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://raw.githubusercontent.com/DenisChernykh/amazing-ekb/; object-src 'none'; frame-src 'self'; base-uri 'none'; form-action 'self'; connect-src 'self' https://raw.githubusercontent.com/DenisChernykh/amazing-ekb/">
+ <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#fffdf8">
+ <title>Гид в действии · Amazing EKB</title>
+ <link rel="icon" href="emblem.svg">
+ <link rel="stylesheet" href="../assets/base.css">
+ <link rel="stylesheet" href="review.css">
+ <script type="module" src="review.js"></script>
+</head>
+<body>
+ <a class="skip" href="#workbench">К примерам</a>
+ <header class="top">
+  <a href="./" class="logo"><img src="emblem.svg" width="30" height="30" alt="">Amazing EKB</a>
+  <nav aria-label="О проекте"><a href="#why">Задача гида</a><a href="#styles">Дизайн</a><a href="#scope">Материалы</a></nav>
+  <a class="go" href="./">Открыть гид <span aria-hidden="true">↗</span></a>
+ </header>
+ <main>
+  <section id="workbench" aria-labelledby="all-scenes" tabindex="-1">
+   <aside>
+    <div class="index-heading"><h1 id="all-scenes">Экраны гида</h1><span id="amount"></span></div>
+    <nav id="state-list" aria-label="Сценарии"></nav>
+   </aside>
+   <div id="area">
+    <div class="toolbar">
+     <div id="nav"></div>
+     <div id="modes" role="group" aria-label="Размер просмотра"></div>
+     <div id="actions"></div>
+    </div>
+    <div id="stage"><p role="status">Открываем примеры…</p></div>
+    <div class="legend"><p>Можно нажимать и листать. В каждом окне свой пример. Изменения видны до перезагрузки.</p><a href="#why">Идея и дизайн ↓</a></div>
+    <noscript>Для примеров включите JavaScript.</noscript>
+   </div>
+  </section>
+  <article class="details">
+   <section id="why">
+    <div class="spread">
+     <div class="opening"><p class="chapter">01 &nbsp; / &nbsp; Задача гида</p>
+      <h2>Из обзора<br><em>на встречу</em></h2>
+      <p>Amazing EKB помогает решить, куда сходить в Екатеринбурге и окрестностях. В основе гида — личный опыт Тани Стрельчук. По её словам и фотографиям можно понять, хочется ли туда самому и кого позвать.</p>
+     </div>
+     <figure class="paint"><img src="street.webp" width="1536" height="1024" alt="Красный трамвай у дома Севастьянова, зимняя иллюстрация" loading="lazy"></figure>
+    </div>
+    <div class="situations">
+     <div><h3>«Куда пойдём?»</h3><p>Четыре декабрьские подборки дают повод встретиться. Для каждого места указаны конкретный обзор и дата. Короткие подписи к подборкам написаны для гида.</p><a href="#warm">Где согреться ↗</a></div>
+     <div><h3>«Там была пихта…»</h3><p>Не обязательно помнить название. Введите «пихта», и подсказка приведёт к обзору бани с пихтовой лапой.</p><a href="#suggestions">Поиск по детали ↗</a></div>
+     <div><h3>«Давай в субботу?»</h3><p>В карточке места можно сразу подписать открытку. Если ещё выбираете, соберите до трёх вариантов. Гид добавит фото и цитату, если они есть в архиве.</p><a href="#signature">Подписать открытку ↗</a></div>
+    </div>
+   </section>
+   <section id="styles">
+    <p class="chapter">02 &nbsp; / &nbsp; Дизайн-система</p>
+    <h2>Зимний <em>Екатеринбург</em></h2>
+    <p>Одна иллюстрация связывает обложку и приглашение. Для телефона город перерисован в другой композиции. Внутри гида посетитель видит реальные фотографии мест.</p>
+    <div class="inks" role="group" aria-label="Основные цвета">
+     <button type="button" aria-label="Чернила #112E49 · Скопировать код"><strong>Чернила</strong><code>#112E49</code></button>
+     <button type="button" aria-label="Трамвай #C9331D · Скопировать код"><strong>Трамвай</strong><code>#C9331D</code></button>
+     <button type="button" aria-label="Снег #E5F1F7 · Скопировать код"><strong>Снег</strong><code>#E5F1F7</code></button>
+     <button type="button" aria-label="Бумага #FBF4E8 · Скопировать код"><strong>Бумага</strong><code>#FBF4E8</code></button>
+    </div>
+    <p id="ink-feedback" role="status">Нажмите на цвет, чтобы скопировать код.</p>
+    <div class="type-pair">
+     <div><h3>Куда сходить?</h3><p>Onest. Заголовки, управление, поиск и основной текст. На телефоне основной кегль 17–18 пикселей, у кнопок есть место для касания.</p><a href="#suggestions">Попробовать поиск ↗</a></div>
+     <div><h3>«Свидание в гончарной мастерской»</h3><p>Playfair. Курсив отмечает слова Тани и названия разделов. Цитата ведёт к публикации с датой и ссылкой на источник.</p><a href="#fir">Открыть место с цитатой ↗</a></div>
+     <div><h3>Маш, давай в субботу в 11?</h3><p>Caveat. Только для личной строки внизу открытки, чтобы друга можно было сразу отличить от автора обзора.</p><a href="#signature">Изменить подпись ↗</a></div>
+    </div>
+    <div class="principles">
+     <div><h3>Размер и движение</h3><p>На узком экране разделы остаются под большим пальцем. На широком обзор и фото занимают соседние колонки. Снег останавливается сам. При сокращении движения анимации отключаются.</p></div>
+     <div><h3>Контент и состояния</h3><p>Шаблоны учитывают длинные названия, отсутствие снимка или карты и повторные визиты. На лимите в три места предложение можно заменить или оставить как есть.</p></div>
+    </div>
+    <div class="example-links"><a href="#instant">Создать открытку</a><a href="#donna">Место без фото</a><a href="#miss">Пустая выдача</a><a href="#story">Обзор</a><a href="#longnames">Длинные названия</a><a href="#my">Мои места</a></div>
+   </section>
+   <section id="scope">
+    <p class="chapter">03 &nbsp; / &nbsp; Материалы и ограничения</p>
+    <div class="principles">
+     <div><h3>Что есть в архиве</h3><p>Срез каталога на 23 октября 2026 года. Всего 58 мест и 244 публикации. Тексты и видео открываются по ссылке на оригинал. Ссылки на Яндекс Карты есть у 15 мест. Отдельный макет карты использует вымышленные точки.</p></div>
+     <div><h3>Закладки и приглашения</h3><p>Настоящие закладки и списки хранятся в браузере при входе через «Открыть гид». В чат можно забрать PNG или текст. По ссылке друг сможет открыть приглашение. Отправка и сбор ответов на сервере не подключены.</p></div>
+    </div>
+    <div class="example-links"><a href="./">Открыть гид ↗</a><a href="#workbench">Наверх ↑</a></div>
+   </section>
+  </article>
+ </main>
+</body>
+</html>
