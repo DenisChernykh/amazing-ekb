@@ -1,0 +1,71 @@
+{
+  "saved": [
+    "engels",
+    "gussi",
+    "sky",
+    "sanduny-ural",
+    "pankoff-bakery",
+    "privet-livan",
+    "leto-na-zavode"
+  ],
+  "clips": [
+    "telegram-270/9",
+    "telegram-791/4"
+  ],
+  "notes": {
+    "sky": "Спросить про вечерние сеансы и полотенца.",
+    "engels": "Уточнить, до которого часа готовят завтраки."
+  },
+  "been": [
+    "gussi",
+    "sanduny-ural"
+  ],
+  "plan": [
+    "engels",
+    "pankoff-bakery"
+  ],
+  "lists": [
+    {
+      "id": "ex-slow",
+      "name": "Субботний завтрак",
+      "slugs": [
+        "engels",
+        "gussi",
+        "pankoff-bakery",
+        "muru"
+      ]
+    },
+    {
+      "id": "ex-quiet",
+      "name": "Вечер для двоих",
+      "slugs": [
+        "sky",
+        "sanduny-ural"
+      ]
+    },
+    {
+      "id": "ex-new",
+      "name": "Один день за городом",
+      "slugs": [
+        "leto-na-zavode"
+      ]
+    }
+  ],
+  "recent": [
+    "sky",
+    "engels",
+    "sanduny-ural",
+    "pankoff-bakery"
+  ],
+  "queries": [
+    "доставка вафель",
+    "пихта"
+  ],
+  "remember": true,
+  "later": [
+    "telegram-823",
+    "telegram-791",
+    "dzen-69b713010013571238862453",
+    "telegram-270"
+  ]
+}

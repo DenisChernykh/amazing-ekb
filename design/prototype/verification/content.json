@@ -1,0 +1,23 @@
+{
+ "snapshot": "2026-10-23",
+ "algorithm": "SHA-256",
+ "dataFiles": 8,
+ "originalImages": 166,
+ "webpCopies": 332,
+ "textsCompared": 66,
+ "missing": [],
+ "checked": {
+  "places": 58,
+  "categories": 22,
+  "collections": 5,
+  "publications": 244,
+  "linked": 119,
+  "unlinked": 125,
+  "bodyCount": 66,
+  "photos": 166,
+  "mapped": 15,
+  "dated": 132,
+  "placesWithBody": 57
+ },
+ "complete": true
+}

@@ -1,0 +1,1889 @@
+{
+ "engine": "156.0.8078.4",
+ "data": [
+  {
+   "width": 320,
+   "height": 568,
+   "results": [
+    {
+     "route": "final/#home?issue=utro-bez-speshki",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Завтрак в GUSSi",
+     "min": 4.5,
+     "pixels": 405,
+     "contrast": 3.58,
+     "pass": false
+    },
+    {
+     "route": "final/#home?issue=den-dlya-sebya",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Sky Infinity Pool",
+     "min": 4.5,
+     "pixels": 401,
+     "contrast": 10.01,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=vecher-vdvoem",
+     "selector": ".folio-pic figcaption a",
+     "sample": "За столиком в Breadway",
+     "min": 4.5,
+     "pixels": 543,
+     "contrast": 4.28,
+     "pass": false
+    },
+    {
+     "route": "final/#home?issue=za-gorod",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Бани в Седельниках",
+     "min": 4.5,
+     "pixels": 494,
+     "contrast": 4.69,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=poprobovat-novoe",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Мастерская «Огни»",
+     "min": 4.5,
+     "pixels": 427,
+     "contrast": 4.43,
+     "pass": false
+    },
+    {
+     "route": "final/#place/sanduny-ural",
+     "selector": ".zoom-label span",
+     "sample": "1 / 10",
+     "min": 4.5,
+     "pixels": 114,
+     "contrast": 13.29,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/",
+     "selector": ".main-shot span",
+     "sample": "Фото · GUSSi",
+     "min": 4.5,
+     "pixels": 274,
+     "contrast": 5.61,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 12.18,
+     "pass": true
+    },
+    {
+     "route": "concepts/02/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 13.21,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 13.21,
+     "pass": true
+    },
+    {
+     "route": "concepts/04/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 13.25,
+     "pass": true
+    },
+    {
+     "route": "concepts/05/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 13.07,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Сандуны Урал",
+     "min": 3,
+     "pixels": 4519,
+     "contrast": 8.51,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c p",
+     "sample": "Банный отдых в центре Екатеринбурга.",
+     "min": 4.5,
+     "pixels": 1539,
+     "contrast": 13.93,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".theme a",
+     "sample": "Бани и термы",
+     "min": 4.5,
+     "pixels": 906,
+     "contrast": 5.21,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 606,
+     "contrast": 4.52,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".key-descriptor",
+     "sample": "БАНИ И ТЕРМЫ",
+     "min": 4.5,
+     "pixels": 422,
+     "contrast": 4.61,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 2949,
+     "contrast": 12.02,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Engels",
+     "min": 3,
+     "pixels": 2368,
+     "contrast": 14.96,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c p",
+     "sample": "Кофе, вафли и время за любимым столиком.",
+     "min": 4.5,
+     "pixels": 1649,
+     "contrast": 12.56,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1125,
+     "contrast": 3.96,
+     "pass": false
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 608,
+     "contrast": 3.29,
+     "pass": false
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 525,
+     "contrast": 4.98,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 2930,
+     "contrast": 6.87,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c h1 a",
+     "sample": "DÜO",
+     "min": 3,
+     "pixels": 1678,
+     "contrast": 11.53,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c p",
+     "sample": "Кофе, десерты и коллекции напитков.",
+     "min": 4.5,
+     "pixels": 1403,
+     "contrast": 13.34,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1173,
+     "contrast": 10.05,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 605,
+     "contrast": 4.06,
+     "pass": false
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 522,
+     "contrast": 7.05,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 2948,
+     "contrast": 13.5,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c h1 a",
+     "sample": "Кофейня Ü",
+     "min": 3,
+     "pixels": 3685,
+     "contrast": 11.07,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c p",
+     "sample": "Кофе и необычные сезонные напитки.",
+     "min": 4.5,
+     "pixels": 1398,
+     "contrast": 14.95,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1145,
+     "contrast": 4.69,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 607,
+     "contrast": 6.36,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 525,
+     "contrast": 8.95,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 2935,
+     "contrast": 6.91,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c h1 a",
+     "sample": "GUSSi",
+     "min": 3,
+     "pixels": 2234,
+     "contrast": 10.93,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c p",
+     "sample": "Кофейня на Академика Сахарова, 83.",
+     "min": 4.5,
+     "pixels": 1474,
+     "contrast": 13.18,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1114,
+     "contrast": 4.47,
+     "pass": false
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 607,
+     "contrast": 5.37,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 525,
+     "contrast": 7.95,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 2953,
+     "contrast": 10.48,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "results": [
+    {
+     "route": "final/#home?issue=utro-bez-speshki",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Завтрак в GUSSi",
+     "min": 4.5,
+     "pixels": 409,
+     "contrast": 4.29,
+     "pass": false
+    },
+    {
+     "route": "final/#home?issue=den-dlya-sebya",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Sky Infinity Pool",
+     "min": 4.5,
+     "pixels": 383,
+     "contrast": 10.28,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=vecher-vdvoem",
+     "selector": ".folio-pic figcaption a",
+     "sample": "За столиком в Breadway",
+     "min": 4.5,
+     "pixels": 571,
+     "contrast": 4.67,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=za-gorod",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Бани в Седельниках",
+     "min": 4.5,
+     "pixels": 502,
+     "contrast": 4.81,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=poprobovat-novoe",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Мастерская «Огни»",
+     "min": 4.5,
+     "pixels": 432,
+     "contrast": 4.12,
+     "pass": false
+    },
+    {
+     "route": "final/#place/sanduny-ural",
+     "selector": ".zoom-label span",
+     "sample": "1 / 10",
+     "min": 4.5,
+     "pixels": 115,
+     "contrast": 14.27,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/",
+     "selector": ".main-shot span",
+     "sample": "Фото · GUSSi",
+     "min": 4.5,
+     "pixels": 277,
+     "contrast": 10.62,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 14.98,
+     "pass": true
+    },
+    {
+     "route": "concepts/02/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 15.37,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 14.95,
+     "pass": true
+    },
+    {
+     "route": "concepts/04/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 12.29,
+     "pass": true
+    },
+    {
+     "route": "concepts/05/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 15.38,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Сандуны Урал",
+     "min": 3,
+     "pixels": 7010,
+     "contrast": 11.96,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c p",
+     "sample": "Банный отдых в центре Екатеринбурга.",
+     "min": 4.5,
+     "pixels": 1805,
+     "contrast": 16.2,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".theme a",
+     "sample": "Бани и термы",
+     "min": 4.5,
+     "pixels": 1028,
+     "contrast": 11.37,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 614,
+     "contrast": 9.17,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".key-descriptor",
+     "sample": "БАНИ И ТЕРМЫ",
+     "min": 4.5,
+     "pixels": 424,
+     "contrast": 10.78,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 3558,
+     "contrast": 12.36,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Engels",
+     "min": 3,
+     "pixels": 3601,
+     "contrast": 12.37,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c p",
+     "sample": "Кофе, вафли и время за любимым столиком.",
+     "min": 4.5,
+     "pixels": 1986,
+     "contrast": 14.35,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1280,
+     "contrast": 4.72,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 615,
+     "contrast": 6.86,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 526,
+     "contrast": 13.93,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 3542,
+     "contrast": 7.26,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c h1 a",
+     "sample": "DÜO",
+     "min": 3,
+     "pixels": 2532,
+     "contrast": 12.08,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c p",
+     "sample": "Кофе, десерты и коллекции напитков.",
+     "min": 4.5,
+     "pixels": 1671,
+     "contrast": 13.88,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1295,
+     "contrast": 13.99,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 610,
+     "contrast": 8.83,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 525,
+     "contrast": 11.63,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 3556,
+     "contrast": 13.47,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c h1 a",
+     "sample": "Кофейня Ü",
+     "min": 3,
+     "pixels": 5613,
+     "contrast": 14.33,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c p",
+     "sample": "Кофе и необычные сезонные напитки.",
+     "min": 4.5,
+     "pixels": 1692,
+     "contrast": 16.02,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1288,
+     "contrast": 5.58,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 616,
+     "contrast": 10.87,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 526,
+     "contrast": 13.19,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 3552,
+     "contrast": 7.09,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c h1 a",
+     "sample": "GUSSi",
+     "min": 3,
+     "pixels": 3401,
+     "contrast": 11.68,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c p",
+     "sample": "Кофейня на Академика Сахарова, 83.",
+     "min": 4.5,
+     "pixels": 1759,
+     "contrast": 14.3,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1285,
+     "contrast": 7.45,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 613,
+     "contrast": 8.83,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 527,
+     "contrast": 10.41,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 3560,
+     "contrast": 11.24,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "results": [
+    {
+     "route": "final/#home?issue=utro-bez-speshki",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Завтрак в GUSSi",
+     "min": 4.5,
+     "pixels": 422,
+     "contrast": 11.11,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=den-dlya-sebya",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Sky Infinity Pool",
+     "min": 4.5,
+     "pixels": 422,
+     "contrast": 10.47,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=vecher-vdvoem",
+     "selector": ".folio-pic figcaption a",
+     "sample": "За столиком в Breadway",
+     "min": 4.5,
+     "pixels": 582,
+     "contrast": 5.05,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=za-gorod",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Бани в Седельниках",
+     "min": 4.5,
+     "pixels": 470,
+     "contrast": 10.58,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=poprobovat-novoe",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Мастерская «Огни»",
+     "min": 4.5,
+     "pixels": 418,
+     "contrast": 4.51,
+     "pass": true
+    },
+    {
+     "route": "final/#plan",
+     "selector": ".stub-caption",
+     "sample": "Engels",
+     "min": 4.5,
+     "pixels": 187,
+     "contrast": 14.15,
+     "pass": true
+    },
+    {
+     "route": "final/#plan",
+     "selector": ".stub-caption",
+     "sample": "Pankoff Bakery",
+     "min": 4.5,
+     "pixels": 398,
+     "contrast": 8.5,
+     "pass": true
+    },
+    {
+     "route": "final/#place/sanduny-ural",
+     "selector": ".zoom-label span",
+     "sample": "1 / 10",
+     "min": 4.5,
+     "pixels": 106,
+     "contrast": 15.5,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/",
+     "selector": ".main-shot span",
+     "sample": "Фото · GUSSi",
+     "min": 4.5,
+     "pixels": 274,
+     "contrast": 7.09,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 15.75,
+     "pass": true
+    },
+    {
+     "route": "concepts/02/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 16.97,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 13.64,
+     "pass": true
+    },
+    {
+     "route": "concepts/04/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 14.95,
+     "pass": true
+    },
+    {
+     "route": "concepts/05/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 14.17,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Сандуны Урал",
+     "min": 3,
+     "pixels": 17123,
+     "contrast": 14.04,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c p",
+     "sample": "Банный отдых в центре Екатеринбурга.",
+     "min": 4.5,
+     "pixels": 1803,
+     "contrast": 16.53,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".theme a",
+     "sample": "Бани и термы",
+     "min": 3,
+     "pixels": 1582,
+     "contrast": 11.91,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 616,
+     "contrast": 10.5,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".key-descriptor",
+     "sample": "БАНИ И ТЕРМЫ",
+     "min": 4.5,
+     "pixels": 425,
+     "contrast": 11.24,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 6247,
+     "contrast": 12.37,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Engels",
+     "min": 3,
+     "pixels": 8839,
+     "contrast": 12.38,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c p",
+     "sample": "Кофе, вафли и время за любимым столиком.",
+     "min": 4.5,
+     "pixels": 2003,
+     "contrast": 14.98,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1966,
+     "contrast": 5.69,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 624,
+     "contrast": 16.12,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 527,
+     "contrast": 14.68,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 6225,
+     "contrast": 7.83,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c h1 a",
+     "sample": "DÜO",
+     "min": 3,
+     "pixels": 6268,
+     "contrast": 12.13,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c p",
+     "sample": "Кофе, десерты и коллекции напитков.",
+     "min": 4.5,
+     "pixels": 1674,
+     "contrast": 14.63,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1999,
+     "contrast": 15.54,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 613,
+     "contrast": 9.56,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 525,
+     "contrast": 10.48,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 6246,
+     "contrast": 14.54,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c h1 a",
+     "sample": "Кофейня Ü",
+     "min": 3,
+     "pixels": 13827,
+     "contrast": 14.35,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c p",
+     "sample": "Кофе и необычные сезонные напитки.",
+     "min": 4.5,
+     "pixels": 1691,
+     "contrast": 16.03,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1984,
+     "contrast": 6.61,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 622,
+     "contrast": 11.77,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 527,
+     "contrast": 12.68,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 6233,
+     "contrast": 7.72,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c h1 a",
+     "sample": "GUSSi",
+     "min": 3,
+     "pixels": 8331,
+     "contrast": 12.16,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c p",
+     "sample": "Кофейня на Академика Сахарова, 83.",
+     "min": 4.5,
+     "pixels": 1761,
+     "contrast": 17.16,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1988,
+     "contrast": 6.34,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".mobile-signature .profile",
+     "sample": "Гид Тани Стрельчук",
+     "min": 4.5,
+     "pixels": 626,
+     "contrast": 16.08,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".key-descriptor",
+     "sample": "КАФЕ И КОФЕЙНИ",
+     "min": 4.5,
+     "pixels": 525,
+     "contrast": 10.77,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".top-mobile .brand",
+     "sample": "amazing\nekb",
+     "min": 3,
+     "pixels": 6249,
+     "contrast": 15.24,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "width": 1280,
+   "height": 720,
+   "results": [
+    {
+     "route": "final/#home?issue=utro-bez-speshki",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Завтрак в GUSSi",
+     "min": 4.5,
+     "pixels": 414,
+     "contrast": 10.56,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=den-dlya-sebya",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Sky Infinity Pool",
+     "min": 4.5,
+     "pixels": 399,
+     "contrast": 11.33,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=vecher-vdvoem",
+     "selector": ".folio-pic figcaption a",
+     "sample": "За столиком в Breadway",
+     "min": 4.5,
+     "pixels": 592,
+     "contrast": 4.82,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=za-gorod",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Бани в Седельниках",
+     "min": 4.5,
+     "pixels": 490,
+     "contrast": 10.9,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=poprobovat-novoe",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Мастерская «Огни»",
+     "min": 4.5,
+     "pixels": 438,
+     "contrast": 4.09,
+     "pass": false
+    },
+    {
+     "route": "final/#plan",
+     "selector": ".stub-caption",
+     "sample": "Engels",
+     "min": 4.5,
+     "pixels": 256,
+     "contrast": 9.03,
+     "pass": true
+    },
+    {
+     "route": "final/#plan",
+     "selector": ".stub-caption",
+     "sample": "Pankoff Bakery",
+     "min": 4.5,
+     "pixels": 539,
+     "contrast": 8.86,
+     "pass": true
+    },
+    {
+     "route": "final/#place/sanduny-ural",
+     "selector": ".zoom-label span",
+     "sample": "1 / 10",
+     "min": 4.5,
+     "pixels": 104,
+     "contrast": 14.92,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/",
+     "selector": ".main-shot span",
+     "sample": "Фото · GUSSi",
+     "min": 4.5,
+     "pixels": 263,
+     "contrast": 7.97,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 16.97,
+     "pass": true
+    },
+    {
+     "route": "concepts/02/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 16.93,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 67,
+     "contrast": 16.93,
+     "pass": true
+    },
+    {
+     "route": "concepts/04/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 15.36,
+     "pass": true
+    },
+    {
+     "route": "concepts/05/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 17.1,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Сандуны Урал",
+     "min": 3,
+     "pixels": 20187,
+     "contrast": 7.38,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c p",
+     "sample": "Банный отдых в центре Екатеринбурга.",
+     "min": 4.5,
+     "pixels": 2111,
+     "contrast": 13.18,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".theme a",
+     "sample": "Бани и термы",
+     "min": 3,
+     "pixels": 1382,
+     "contrast": 11.42,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".theme>span",
+     "sample": "01 / 04",
+     "min": 4.5,
+     "pixels": 188,
+     "contrast": 11.16,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".reel .types>a",
+     "sample": "Бани и термы",
+     "min": 4.5,
+     "pixels": 628,
+     "contrast": 3.68,
+     "pass": false
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Engels",
+     "min": 3,
+     "pixels": 10456,
+     "contrast": 7.58,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c p",
+     "sample": "Кофе, вафли и время за любимым столиком.",
+     "min": 4.5,
+     "pixels": 2302,
+     "contrast": 12.21,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1763,
+     "contrast": 5.68,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".theme>span",
+     "sample": "01 / 11",
+     "min": 4.5,
+     "pixels": 162,
+     "contrast": 7.36,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 792,
+     "contrast": 4.13,
+     "pass": false
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c h1 a",
+     "sample": "DÜO",
+     "min": 3,
+     "pixels": 7383,
+     "contrast": 6.43,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c p",
+     "sample": "Кофе, десерты и коллекции напитков.",
+     "min": 4.5,
+     "pixels": 1965,
+     "contrast": 11.74,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1782,
+     "contrast": 9.78,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".theme>span",
+     "sample": "02 / 11",
+     "min": 4.5,
+     "pixels": 175,
+     "contrast": 12.02,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 804,
+     "contrast": 6.28,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c h1 a",
+     "sample": "Кофейня Ü",
+     "min": 3,
+     "pixels": 16363,
+     "contrast": 6.18,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c p",
+     "sample": "Кофе и необычные сезонные напитки.",
+     "min": 4.5,
+     "pixels": 1919,
+     "contrast": 13.67,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1779,
+     "contrast": 12.14,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".theme>span",
+     "sample": "03 / 11",
+     "min": 4.5,
+     "pixels": 169,
+     "contrast": 11.45,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 799,
+     "contrast": 4.33,
+     "pass": false
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c h1 a",
+     "sample": "GUSSi",
+     "min": 3,
+     "pixels": 9960,
+     "contrast": 9.52,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c p",
+     "sample": "Кофейня на Академика Сахарова, 83.",
+     "min": 4.5,
+     "pixels": 2068,
+     "contrast": 12.63,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 1767,
+     "contrast": 4.74,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".theme>span",
+     "sample": "08 / 11",
+     "min": 4.5,
+     "pixels": 185,
+     "contrast": 12.64,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 811,
+     "contrast": 13.47,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "width": 1440,
+   "height": 960,
+   "results": [
+    {
+     "route": "final/#home?issue=utro-bez-speshki",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Завтрак в GUSSi",
+     "min": 4.5,
+     "pixels": 446,
+     "contrast": 10.52,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=den-dlya-sebya",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Sky Infinity Pool",
+     "min": 4.5,
+     "pixels": 417,
+     "contrast": 11.53,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=vecher-vdvoem",
+     "selector": ".folio-pic figcaption a",
+     "sample": "За столиком в Breadway",
+     "min": 4.5,
+     "pixels": 610,
+     "contrast": 4.46,
+     "pass": false
+    },
+    {
+     "route": "final/#home?issue=za-gorod",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Бани в Седельниках",
+     "min": 4.5,
+     "pixels": 550,
+     "contrast": 10.79,
+     "pass": true
+    },
+    {
+     "route": "final/#home?issue=poprobovat-novoe",
+     "selector": ".folio-pic figcaption a",
+     "sample": "Мастерская «Огни»",
+     "min": 4.5,
+     "pixels": 485,
+     "contrast": 4.17,
+     "pass": false
+    },
+    {
+     "route": "final/#plan",
+     "selector": ".stub-caption",
+     "sample": "Engels",
+     "min": 4.5,
+     "pixels": 261,
+     "contrast": 8.51,
+     "pass": true
+    },
+    {
+     "route": "final/#plan",
+     "selector": ".stub-caption",
+     "sample": "Pankoff Bakery",
+     "min": 4.5,
+     "pixels": 567,
+     "contrast": 7.89,
+     "pass": true
+    },
+    {
+     "route": "final/#place/sanduny-ural",
+     "selector": ".zoom-label span",
+     "sample": "1 / 10",
+     "min": 4.5,
+     "pixels": 110,
+     "contrast": 15.32,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/",
+     "selector": ".main-shot span",
+     "sample": "Фото · GUSSi",
+     "min": 4.5,
+     "pixels": 251,
+     "contrast": 7.43,
+     "pass": true
+    },
+    {
+     "route": "concepts/01/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 16.93,
+     "pass": true
+    },
+    {
+     "route": "concepts/02/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 16.97,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 67,
+     "contrast": 16.54,
+     "pass": true
+    },
+    {
+     "route": "concepts/04/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 66,
+     "contrast": 15.36,
+     "pass": true
+    },
+    {
+     "route": "concepts/05/#place/sanduny-ural",
+     "selector": ".shot-count",
+     "sample": "10",
+     "min": 4.5,
+     "pixels": 65,
+     "contrast": 16.92,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Сандуны Урал",
+     "min": 3,
+     "pixels": 25660,
+     "contrast": 7.75,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".details-c p",
+     "sample": "Банный отдых в центре Екатеринбурга.",
+     "min": 4.5,
+     "pixels": 2512,
+     "contrast": 13.19,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".theme a",
+     "sample": "Бани и термы",
+     "min": 3,
+     "pixels": 1810,
+     "contrast": 12.1,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".theme>span",
+     "sample": "01 / 04",
+     "min": 4.5,
+     "pixels": 184,
+     "contrast": 11.81,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=baths&n=0",
+     "selector": ".reel .types>a",
+     "sample": "Бани и термы",
+     "min": 4.5,
+     "pixels": 773,
+     "contrast": 6.37,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c h1 a",
+     "sample": "Engels",
+     "min": 3,
+     "pixels": 13061,
+     "contrast": 9.43,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".details-c p",
+     "sample": "Кофе, вафли и время за любимым столиком.",
+     "min": 4.5,
+     "pixels": 2815,
+     "contrast": 12.6,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 2262,
+     "contrast": 5.95,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".theme>span",
+     "sample": "01 / 11",
+     "min": 4.5,
+     "pixels": 155,
+     "contrast": 7.67,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=0",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1006,
+     "contrast": 5.42,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c h1 a",
+     "sample": "DÜO",
+     "min": 3,
+     "pixels": 9300,
+     "contrast": 7.39,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".details-c p",
+     "sample": "Кофе, десерты и коллекции напитков.",
+     "min": 4.5,
+     "pixels": 2396,
+     "contrast": 11.94,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 2284,
+     "contrast": 15.6,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".theme>span",
+     "sample": "02 / 11",
+     "min": 4.5,
+     "pixels": 169,
+     "contrast": 16.74,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=1",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1018,
+     "contrast": 6.32,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c h1 a",
+     "sample": "Кофейня Ü",
+     "min": 3,
+     "pixels": 20537,
+     "contrast": 9.6,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".details-c p",
+     "sample": "Кофе и необычные сезонные напитки.",
+     "min": 4.5,
+     "pixels": 2351,
+     "contrast": 12.26,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 2284,
+     "contrast": 16.89,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".theme>span",
+     "sample": "03 / 11",
+     "min": 4.5,
+     "pixels": 163,
+     "contrast": 9.53,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=2",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1002,
+     "contrast": 5.06,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c h1 a",
+     "sample": "GUSSi",
+     "min": 3,
+     "pixels": 12470,
+     "contrast": 8.88,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".details-c p",
+     "sample": "Кофейня на Академика Сахарова, 83.",
+     "min": 4.5,
+     "pixels": 2471,
+     "contrast": 11.44,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".theme a",
+     "sample": "Кафе и кофейни",
+     "min": 3,
+     "pixels": 2280,
+     "contrast": 7.72,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".theme>span",
+     "sample": "08 / 11",
+     "min": 4.5,
+     "pixels": 172,
+     "contrast": 8.25,
+     "pass": true
+    },
+    {
+     "route": "concepts/03/#home?theme=coffee&n=7",
+     "selector": ".reel .types>a",
+     "sample": "Кафе и кофейни",
+     "min": 4.5,
+     "pixels": 1031,
+     "contrast": 13.09,
+     "pass": true
+    }
+   ]
+  }
+ ]
+}

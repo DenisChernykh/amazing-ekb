@@ -1,0 +1,1181 @@
+{
+ "engine": "firefox",
+ "version": "157.0",
+ "tests": [
+  {
+   "key": "01",
+   "width": 390,
+   "log": [
+    "Утро → 4 публикации → подборка",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [
+    {
+     "screen": "home",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "collection/utro-bez-speshki",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1920,
+     "overflow": 0
+    }
+   ],
+   "errors": []
+  },
+  {
+   "key": "01",
+   "width": 1440,
+   "log": [
+    "Утро → 4 публикации → подборка",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [],
+   "errors": []
+  },
+  {
+   "key": "02",
+   "width": 390,
+   "log": [
+    "Нет в категории → глобальная выдача",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [
+    {
+     "screen": "home",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "category/baths",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1920,
+     "overflow": 0
+    }
+   ],
+   "errors": []
+  },
+  {
+   "key": "02",
+   "width": 1440,
+   "log": [
+    "Нет в категории → глобальная выдача",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [],
+   "errors": []
+  },
+  {
+   "key": "03",
+   "width": 390,
+   "log": [
+    "Смена идей, возврат к третьей, стрелки",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [
+    {
+     "screen": "home",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1920,
+     "overflow": 0
+    }
+   ],
+   "errors": []
+  },
+  {
+   "key": "03",
+   "width": 1440,
+   "log": [
+    "Смена идей, возврат к третьей, стрелки",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [],
+   "errors": []
+  },
+  {
+   "key": "04",
+   "width": 390,
+   "log": [
+    "Рубрика + подсказка + тексты",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [
+    {
+     "screen": "home",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "results?q=пихта",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1920,
+     "overflow": 0
+    }
+   ],
+   "errors": []
+  },
+  {
+   "key": "04",
+   "width": 1440,
+   "log": [
+    "Рубрика + подсказка + тексты",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [],
+   "errors": []
+  },
+  {
+   "key": "05",
+   "width": 390,
+   "log": [
+    "Стабильность строки, замена четвёртым, приглашение и ответ без отправки",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [
+    {
+     "screen": "home",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "home",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "explore",
+     "width": 1920,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 320,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 360,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 390,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 430,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 540,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 700,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 768,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 851,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 900,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1024,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1160,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1280,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1440,
+     "overflow": 0
+    },
+    {
+     "screen": "place/sanduny-ural",
+     "width": 1920,
+     "overflow": 0
+    }
+   ],
+   "errors": []
+  },
+  {
+   "key": "05",
+   "width": 1440,
+   "log": [
+    "Стабильность строки, замена четвёртым, приглашение и ответ без отправки",
+    "Пустой поиск → доставка вафель → Engels без карты → точный обзор 791 → два возврата",
+    "Закладка, перезагрузка, удаление",
+    "Галерея, клавиатура, Back, Escape, обзор и ссылка на карту"
+   ],
+   "size": [],
+   "errors": []
+  }
+ ]
+}

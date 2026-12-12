@@ -1,0 +1,1509 @@
+{
+  "sources": {
+    "src/content/catalogue/provenance.json": "e965a46153abe05729e4391bf086ef2b32762a946025c025872c1b01ad10890d",
+    "src/content/catalogue/places.json": "46591d7d517581e9da8aad306c679bfd21578772b48300fbf1a25e1b2fc8113a",
+    "src/content/catalogue/categories.json": "90264c3f5049941c9714690ba7f1f66d85ea9946a8a7ea94e4a59bc1cab0a76b",
+    "src/content/catalogue/collections.json": "8555d3944e9d063895a483863da7749321fcefdfb5f15ca89b95e8b1a4d5da19",
+    "src/content/catalogue/publications.json": "64c35e26879ab1ba73c989ad0dc6a4fa36196af4b0881e8fea5e732598409929",
+    "src/content/catalogue/assets.json": "ba6d84a73a78f1da2527942d17b20139e5aae2b79dadb288bb50a65346486d50",
+    "output/playwright/telegram/posts.json": "139e9645e7dc82a21c2d61e2a309506af0781a78bd3702f46463fffd9dc78f87",
+    "src/app/quiz/data.json": "396e445935c85959f657740b4ebb0a55461ad8bf9a6f152a91f97f4fe384d896"
+  },
+  "images": {
+    "/guide/engels.jpg": {
+      "name": "engels-b24d48.webp",
+      "sha256": "b24d4844896aab12959ef3aa4432863f3b3a3beb7a859ce97fe14a03b55a7355",
+      "sourceWidth": 1680,
+      "sourceHeight": 1260,
+      "width": 1480,
+      "height": 1110,
+      "publication": null
+    },
+    "/guide/sanduny.jpg": {
+      "name": "sanduny-3a8c9b.webp",
+      "sha256": "3a8c9b17090a40f1916028db8cf5a1f1a7b34b3e2087a20a266067c88f3ca327",
+      "sourceWidth": 1680,
+      "sourceHeight": 1120,
+      "width": 1480,
+      "height": 987,
+      "publication": null
+    },
+    "/images/post-133-0.jpg": {
+      "name": "post-133-0-6ce337.webp",
+      "sha256": "6ce3378803ee699ae2f806d94e72facc0b8c520b3d86755df91cede76575aad1",
+      "sourceWidth": 959,
+      "sourceHeight": 1280,
+      "width": 959,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/five-elements.jpg": {
+      "name": "five-elements-53816c.webp",
+      "sha256": "53816cb4ab9eea554ecec4d06855f8268432e5cc3dfcf45b14e839b1534e7e93",
+      "sourceWidth": 639,
+      "sourceHeight": 800,
+      "width": 639,
+      "height": 800,
+      "publication": "telegram-838"
+    },
+    "/guide/places/ogni-cover.jpg": {
+      "name": "ogni-cover-fb6c1f.webp",
+      "sha256": "fb6c1f4d425236b01c726ec60a17bb75d30de778b94689f43ae8b40b5b8a8adb",
+      "sourceWidth": 640,
+      "sourceHeight": 800,
+      "width": 640,
+      "height": 800,
+      "publication": "telegram-440"
+    },
+    "/images/post-270-0.jpg": {
+      "name": "post-270-0-66143d.webp",
+      "sha256": "66143d52b207c90a6d68d4ff3d57850ad21834c04e452eec83b281dec469cf1a",
+      "sourceWidth": 828,
+      "sourceHeight": 1280,
+      "width": 828,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-1.jpg": {
+      "name": "post-270-1-c926c3.webp",
+      "sha256": "c926c3bc00ac12268954df3208227dc0ee120f6f6f8e18d1a5fa7ed27f0cd49a",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-2.jpg": {
+      "name": "post-270-2-65949c.webp",
+      "sha256": "65949c25e2183a76414115900f0dc4ea37cf24dcd80d3de0196fb9c7a364fc9d",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-3.jpg": {
+      "name": "post-270-3-cfb89a.webp",
+      "sha256": "cfb89aaa1daacabcbafa536d3fc4819220e6ddf31194442999eb5f330bd29ec8",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-4.jpg": {
+      "name": "post-270-4-c7bb3a.webp",
+      "sha256": "c7bb3ae5372a1da0a6279ca433aefd28b7fd1bf51cbecce7e5b89099301daf63",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-5.jpg": {
+      "name": "post-270-5-5b77ab.webp",
+      "sha256": "5b77abe74bc352366d250ad0de23673a457da156a51d44741e7a6dcc7b602da8",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-6.jpg": {
+      "name": "post-270-6-ab1d4b.webp",
+      "sha256": "ab1d4b83e6d3e1f733c471673f842197731b9542ea3f381e1ca58cd4e1aaa2e2",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-7.jpg": {
+      "name": "post-270-7-0ef91a.webp",
+      "sha256": "0ef91a1f8f54c1f7307a9a1243ce9729cb483802e4a8c53defe8c4f7fcca69a3",
+      "sourceWidth": 932,
+      "sourceHeight": 1280,
+      "width": 932,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-270-8.jpg": {
+      "name": "post-270-8-487f3b.webp",
+      "sha256": "487f3b905928a9da80d916f44cdb167a1fca199011b06c1c55444f94b84aeedd",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/duo.jpg": {
+      "name": "duo-ac72de.webp",
+      "sha256": "ac72de233303d317eea28a1f5d181d0fe48cbdae645c23199d912ffcaedd9572",
+      "sourceWidth": 640,
+      "sourceHeight": 800,
+      "width": 640,
+      "height": 800,
+      "publication": "telegram-772"
+    },
+    "/guide/places/u-coffee.jpg": {
+      "name": "u-coffee-c2fc48.webp",
+      "sha256": "c2fc489d2e3a10e8cda4bdf23e65bd9236aa67c99b292e239124dc8545bfffd7",
+      "sourceWidth": 599,
+      "sourceHeight": 800,
+      "width": 599,
+      "height": 800,
+      "publication": "telegram-822"
+    },
+    "/guide/places/comunale.jpg": {
+      "name": "comunale-6e47b0.webp",
+      "sha256": "6e47b09aba5c3347582cc5b04d9539a4b54de2debd4ec8c180ae75026e18ce35",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-847"
+    },
+    "/guide/places/la-maison.jpg": {
+      "name": "la-maison-52f1d4.webp",
+      "sha256": "52f1d4fa53d233a01f13d8a54cff1d210e4feec3340fc6a425117e7fdc459959",
+      "sourceWidth": 533,
+      "sourceHeight": 800,
+      "width": 533,
+      "height": 800,
+      "publication": "telegram-816"
+    },
+    "/guide/places/simple-coffee.jpg": {
+      "name": "simple-coffee-acbedc.webp",
+      "sha256": "acbedcdcfa381a55df00569ca49bdc0f3a2da555d96a85da7bf63db81045dfdd",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-476"
+    },
+    "/images/post-223-0.jpg": {
+      "name": "post-223-0-8ed534.webp",
+      "sha256": "8ed5344c95b0566f90cea28f0f3b50a6ecc5b64c9bb20f407fc737a797893f92",
+      "sourceWidth": 959,
+      "sourceHeight": 1280,
+      "width": 959,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-223-1.jpg": {
+      "name": "post-223-1-a18877.webp",
+      "sha256": "a1887790dab07948ff00450ac318478644ae5de67ff1ba466cf6c3c656777f9d",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-223-2.jpg": {
+      "name": "post-223-2-1e1de1.webp",
+      "sha256": "1e1de18d58d600e04982cf6b1e58758d98c9ae484529e4f90b6c40d2b5b76ba6",
+      "sourceWidth": 837,
+      "sourceHeight": 1280,
+      "width": 837,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-223-3.jpg": {
+      "name": "post-223-3-c75693.webp",
+      "sha256": "c756936466f0227e35a54f3ed7284d1d3e3351186dbf9231e5980fad46ec038f",
+      "sourceWidth": 700,
+      "sourceHeight": 1280,
+      "width": 700,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-223-4.jpg": {
+      "name": "post-223-4-f8f12a.webp",
+      "sha256": "f8f12aba42e2eadd383825a89d2cbb18321c385f7906f7371d211b730566d17c",
+      "sourceWidth": 895,
+      "sourceHeight": 1280,
+      "width": 895,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-223-5.jpg": {
+      "name": "post-223-5-841345.webp",
+      "sha256": "841345a0e596383df6ebde846b9be738734183f0af05e34cd426b0390ba612ee",
+      "sourceWidth": 1042,
+      "sourceHeight": 1280,
+      "width": 1042,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-0.jpg": {
+      "name": "post-320-0-f95d27.webp",
+      "sha256": "f95d27defa59928ab9ebcdf8abb752e47bdc53b837241ae73fdeebe04a7f5b83",
+      "sourceWidth": 959,
+      "sourceHeight": 1280,
+      "width": 959,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-1.jpg": {
+      "name": "post-320-1-930dc8.webp",
+      "sha256": "930dc8da8456995c51c2df727a92794b2010ef9eec20254a6de9956101a50052",
+      "sourceWidth": 1012,
+      "sourceHeight": 1280,
+      "width": 1012,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-2.jpg": {
+      "name": "post-320-2-e7228c.webp",
+      "sha256": "e7228c2c3e2969aed8015ca5e14e7fa1f670317317c5a778380c80f0f740bf05",
+      "sourceWidth": 1029,
+      "sourceHeight": 1280,
+      "width": 1029,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-3.jpg": {
+      "name": "post-320-3-9738c3.webp",
+      "sha256": "9738c30b8d2b3dea38ea182efc169c9f443bfbbf7b4a52a755effa9f7f60883d",
+      "sourceWidth": 975,
+      "sourceHeight": 1280,
+      "width": 975,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-4.jpg": {
+      "name": "post-320-4-c5774a.webp",
+      "sha256": "c5774ac458d2e6ae2de447b0a1b15bef5ec36ca863763f8651e2ca34910076e7",
+      "sourceWidth": 1021,
+      "sourceHeight": 1280,
+      "width": 1021,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-5.jpg": {
+      "name": "post-320-5-8d6588.webp",
+      "sha256": "8d6588d5f14b0a563562e8cfc71d4553eb4ded9d88f8a9002ab793035cd23496",
+      "sourceWidth": 1050,
+      "sourceHeight": 1280,
+      "width": 1050,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-6.jpg": {
+      "name": "post-320-6-4cc28d.webp",
+      "sha256": "4cc28d341eca17a949f3615eab96928c600895b1db8663d5d50be68258e142e7",
+      "sourceWidth": 855,
+      "sourceHeight": 1280,
+      "width": 855,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-7.jpg": {
+      "name": "post-320-7-515d9b.webp",
+      "sha256": "515d9b7b3bfc8212f5e968f7b57851afe12a9f0914e022437f05ae1c1533ce94",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-320-8.jpg": {
+      "name": "post-320-8-b6cd0c.webp",
+      "sha256": "b6cd0c3a37dbaf59fb023f7c4f88bd827a8cb30d82496ede5a2501f1319bf532",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-0.jpg": {
+      "name": "post-288-0-4cf3de.webp",
+      "sha256": "4cf3de5b7a71c5764c4d9e1969fcdf2bc22f2f7da08195e6f67ee24c20693115",
+      "sourceWidth": 959,
+      "sourceHeight": 1280,
+      "width": 959,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-1.jpg": {
+      "name": "post-288-1-e22e9f.webp",
+      "sha256": "e22e9f582bed85dc0507ab93d9250160272ff3194fb22f82df9fedb48d294d47",
+      "sourceWidth": 1093,
+      "sourceHeight": 1280,
+      "width": 1093,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-2.jpg": {
+      "name": "post-288-2-428a8b.webp",
+      "sha256": "428a8bff649cf3704c48d7ab98f4ec11dacbcdc2f75623e3c9c48b64a2f2ca5c",
+      "sourceWidth": 1061,
+      "sourceHeight": 1280,
+      "width": 1061,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-3.jpg": {
+      "name": "post-288-3-625e58.webp",
+      "sha256": "625e5848854b8ec27bf5914dde55f7bcf71b7bee357714168c94179ade5813de",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-4.jpg": {
+      "name": "post-288-4-53613d.webp",
+      "sha256": "53613d749da553e149485d7fe894e84c07fa1265a695c1387f9e5212de69a8f6",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-5.jpg": {
+      "name": "post-288-5-827aa0.webp",
+      "sha256": "827aa0bd589147f30c03e97b3736ec6eb843ba5688f403fcdb78c3102eb43915",
+      "sourceWidth": 944,
+      "sourceHeight": 1280,
+      "width": 944,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-6.jpg": {
+      "name": "post-288-6-726a03.webp",
+      "sha256": "726a030aa79d2cfa49384646a09ca4c5c4e5d4ce7b5c212cbc830f6ba4aad102",
+      "sourceWidth": 896,
+      "sourceHeight": 1280,
+      "width": 896,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-7.jpg": {
+      "name": "post-288-7-4199ce.webp",
+      "sha256": "4199ce308b966dd6e0b685816213c2dec5056020b26fd9ba7d14dd95463670b9",
+      "sourceWidth": 1121,
+      "sourceHeight": 1280,
+      "width": 1121,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-288-8.jpg": {
+      "name": "post-288-8-1c4506.webp",
+      "sha256": "1c4506b9298fbb579ee1daed02270417ea3f2da52826691a72faa6a13627b9ba",
+      "sourceWidth": 1054,
+      "sourceHeight": 1280,
+      "width": 1054,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/kstati.jpg": {
+      "name": "kstati-96e975.webp",
+      "sha256": "96e97590a58262bdfc393b64fb1e4736eda3656b0e148615884c447487d86dcd",
+      "sourceWidth": 639,
+      "sourceHeight": 800,
+      "width": 639,
+      "height": 800,
+      "publication": "telegram-587"
+    },
+    "/guide/places/viva.jpg": {
+      "name": "viva-2cd49c.webp",
+      "sha256": "2cd49c1ee266d5e8ca6adbfee6992100d8332cee57d967d4b684f11ed854a88d",
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "width": 600,
+      "height": 800,
+      "publication": "telegram-633"
+    },
+    "/guide/places/khinkalny-tsekh-cover.jpg": {
+      "name": "khinkalny-tsekh-cover-233ad8.webp",
+      "sha256": "233ad8d2dfc874376b8f49df86ddaf646f201f4ae2823e4d3b60fdab0a38a734",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-526"
+    },
+    "/guide/places/khinkalny-tsekh.jpg": {
+      "name": "khinkalny-tsekh-2b2ceb.webp",
+      "sha256": "2b2ceb29242ef538711ddfecf61d593caab294e980e3c2e4df4941caf03e8772",
+      "sourceWidth": 449,
+      "sourceHeight": 800,
+      "width": 449,
+      "height": 800,
+      "publication": "telegram-526"
+    },
+    "/guide/places/katso-cover.jpg": {
+      "name": "katso-cover-47171b.webp",
+      "sha256": "47171b5890074dee6246796dbbd6a0c65c6b3be4b27f3f45019edab05aed4488",
+      "sourceWidth": 449,
+      "sourceHeight": 800,
+      "width": 449,
+      "height": 800,
+      "publication": "telegram-506"
+    },
+    "/guide/places/katso.jpg": {
+      "name": "katso-af9f8e.webp",
+      "sha256": "af9f8ecb8aa87adbf10ae69b9f71bc7c091dce1daa6aa1575f705898f9989b21",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-506"
+    },
+    "/guide/places/kishmish.jpg": {
+      "name": "kishmish-63f919.webp",
+      "sha256": "63f919e606ed06ac74f10995ec19f48ea4b16d9b50c225cc666592b5e6d9c68c",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-482"
+    },
+    "/guide/places/tribu.jpg": {
+      "name": "tribu-05bf50.webp",
+      "sha256": "05bf50bd18a9808b044bf3390df882a5d31ad343ff371593a0d729f51b413e6e",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-421"
+    },
+    "/images/post-303-0.jpg": {
+      "name": "post-303-0-e24c81.webp",
+      "sha256": "e24c8151c2d34018d62ce0d0d70f95739a3645f0799d002562bdbfad969cb3ab",
+      "sourceWidth": 921,
+      "sourceHeight": 1280,
+      "width": 921,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-303-1.jpg": {
+      "name": "post-303-1-372c07.webp",
+      "sha256": "372c07dabab1474ea43db6352cc5b4db0fcc814d1be3470ed8da3b480ec15b37",
+      "sourceWidth": 926,
+      "sourceHeight": 1280,
+      "width": 926,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-303-2.jpg": {
+      "name": "post-303-2-e4214f.webp",
+      "sha256": "e4214fc2f15969afb378b567232113825a244810e265412ff74e18e5f6909922",
+      "sourceWidth": 1029,
+      "sourceHeight": 1280,
+      "width": 1029,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-303-3.jpg": {
+      "name": "post-303-3-325a79.webp",
+      "sha256": "325a79f63342f8b567345e73d24361404914413660f487f360a97866d3317a42",
+      "sourceWidth": 912,
+      "sourceHeight": 1280,
+      "width": 912,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-303-4.jpg": {
+      "name": "post-303-4-bc5c23.webp",
+      "sha256": "bc5c23cbda0bec6ab1e4c66f1eac3c45b8855c84367892fcfae8de5956862a6b",
+      "sourceWidth": 945,
+      "sourceHeight": 1280,
+      "width": 945,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-303-5.jpg": {
+      "name": "post-303-5-c13825.webp",
+      "sha256": "c1382543f4e1f39a3e9921ea8212031428f8f08b3a4d5825ff800b5e5edca390",
+      "sourceWidth": 950,
+      "sourceHeight": 1206,
+      "width": 950,
+      "height": 1206,
+      "publication": null
+    },
+    "/images/post-303-6.jpg": {
+      "name": "post-303-6-26f13c.webp",
+      "sha256": "26f13c710d4014987da94d8803c943506ff76e9e71c7cc64c3bf78fcdba39884",
+      "sourceWidth": 985,
+      "sourceHeight": 1280,
+      "width": 985,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-303-7.jpg": {
+      "name": "post-303-7-cd802e.webp",
+      "sha256": "cd802ef6a4f0e8ce4b2ff37c3751c2b0af9977dfd30ba93cc142e323c3e24165",
+      "sourceWidth": 1006,
+      "sourceHeight": 1280,
+      "width": 1006,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-303-8.jpg": {
+      "name": "post-303-8-2e0bfd.webp",
+      "sha256": "2e0bfd83ab79b286802d3e06db6a61d632fc600e292bce16de8101d257770cd0",
+      "sourceWidth": 1077,
+      "sourceHeight": 1280,
+      "width": 1077,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-133-1.jpg": {
+      "name": "post-133-1-9e762c.webp",
+      "sha256": "9e762c1986cc82fb141672ec28d16122193f7afd682dbc2efb95dbb82889986a",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-133-2.jpg": {
+      "name": "post-133-2-6b9607.webp",
+      "sha256": "6b9607cb8fab7bdf8e6fb95e4997e46220a6435509d0337ef5fa22d49643a377",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-133-3.jpg": {
+      "name": "post-133-3-0ba9df.webp",
+      "sha256": "0ba9df546f426b13b6bb1b31c57dc129daac6e5b7260b1b8453ef5e3db006461",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-133-4.jpg": {
+      "name": "post-133-4-9e2a12.webp",
+      "sha256": "9e2a12c176dc9974e4219f6995ec19be5a87c82ac7db6b1952dbd5dab45f639e",
+      "sourceWidth": 959,
+      "sourceHeight": 1280,
+      "width": 959,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-133-5.jpg": {
+      "name": "post-133-5-f07971.webp",
+      "sha256": "f07971dc139a3bc81ffeb9069e422b66a9284b883ee1593977285819e43ac87c",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-128-0.jpg": {
+      "name": "post-128-0-69d6d1.webp",
+      "sha256": "69d6d17b803e1496cfeb3b12b85db46de961e030393714091d97ec73e70f9bf5",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-128-1.jpg": {
+      "name": "post-128-1-797631.webp",
+      "sha256": "7976316d32f12ac3214f3eaca67aff4cc5bcad79c48a7aa210d3609e924c21be",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-128-2.jpg": {
+      "name": "post-128-2-005ea0.webp",
+      "sha256": "005ea0e0ae961daf5c0703ebd8a0ca60fd6678b1cdff8f854cda0a1704362cbc",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-128-3.jpg": {
+      "name": "post-128-3-82de2a.webp",
+      "sha256": "82de2aea742fa54076d58dfea8767da8b05480f4a26c84e3f25d0dd000e565c7",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-128-4.jpg": {
+      "name": "post-128-4-d116d5.webp",
+      "sha256": "d116d5c0a48e335504560926ca92a0cd67241fd355ea67e9357bcae1038cc7cf",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/bani-sedelniki-cover.jpg": {
+      "name": "bani-sedelniki-cover-97e499.webp",
+      "sha256": "97e499f52223f0928da37a7885da8ba4f66419fc741ebec2eede29520ba3d042",
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "width": 600,
+      "height": 800,
+      "publication": "telegram-312"
+    },
+    "/images/post-312-0.jpg": {
+      "name": "post-312-0-e30ddc.webp",
+      "sha256": "e30ddc764782c7a6a2d475592a0b1a024dd2525c0e0072a9d98b260c1f33eb2e",
+      "sourceWidth": 876,
+      "sourceHeight": 1280,
+      "width": 876,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-312-1.jpg": {
+      "name": "post-312-1-c1def8.webp",
+      "sha256": "c1def8b42e4dcdef229636f6c5b6fd6b933148a461cc98199d4b226a209849e0",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-312-2.jpg": {
+      "name": "post-312-2-590792.webp",
+      "sha256": "59079222cf1c73fc01f4b95697a8fbcf04d57052866293d9df5deefcd96a7150",
+      "sourceWidth": 981,
+      "sourceHeight": 1280,
+      "width": 981,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-312-3.jpg": {
+      "name": "post-312-3-aeb60e.webp",
+      "sha256": "aeb60e97db055c2c61cc60bab18b921fbd4abea8b7442d1c922361927b777a28",
+      "sourceWidth": 854,
+      "sourceHeight": 1280,
+      "width": 854,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-312-4.jpg": {
+      "name": "post-312-4-727a12.webp",
+      "sha256": "727a12fb49182e4aea686eda135f8b841fa9bbff69b86bd5b2820ecc5a38c47c",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-312-5.jpg": {
+      "name": "post-312-5-243989.webp",
+      "sha256": "24398980e094c0d12e6857595e2172785111c7f888b54f29ec2414d37f7f28f0",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/belaya-loshad.jpg": {
+      "name": "belaya-loshad-0e013f.webp",
+      "sha256": "0e013fd8f958fecddcdc4ba2f804abc1f2d9fd0f4805c03028c76bc126a8884d",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-623"
+    },
+    "/images/post-180-0.jpg": {
+      "name": "post-180-0-7b7617.webp",
+      "sha256": "7b761725f7b5515e9c5c1594d6a6b1f535743eec9825492d1b7a134911263310",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-180-1.jpg": {
+      "name": "post-180-1-a2c3a9.webp",
+      "sha256": "a2c3a92b5ff108995275ab2f62c7f63958e75c65ab80fba410d32fbaacd7f55d",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-180-2.jpg": {
+      "name": "post-180-2-05a4af.webp",
+      "sha256": "05a4af39c442907fe48aa2e3f3e03c2a1939f05cb553029a8c474b8363e776c4",
+      "sourceWidth": 719,
+      "sourceHeight": 1280,
+      "width": 719,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-180-3.jpg": {
+      "name": "post-180-3-0d3a15.webp",
+      "sha256": "0d3a154168de6c33ca8b34b8a5ce22222895f150792ecc15c8856ae4a7a1d6f4",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-180-4.jpg": {
+      "name": "post-180-4-b9cffc.webp",
+      "sha256": "b9cffce1112b7eaa311c6874ce3b468c43550ed6084d0f42d02accdf56e115b4",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-180-5.jpg": {
+      "name": "post-180-5-8c6007.webp",
+      "sha256": "8c6007f7c4de08ff4a8258b78661617d6ebe3b58ac79db9fbabeb8eeffa3a42f",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/eco-float.jpg": {
+      "name": "eco-float-b3c55f.webp",
+      "sha256": "b3c55f4475c9583c5979e35de50cca22fe56c4596532f21996f722308a2478fb",
+      "sourceWidth": 453,
+      "sourceHeight": 800,
+      "width": 453,
+      "height": 800,
+      "publication": "telegram-648"
+    },
+    "/guide/places/tvoy-tai.jpg": {
+      "name": "tvoy-tai-6332d7.webp",
+      "sha256": "6332d7b6c78f8799cec2dabf39f27c8ce750a4916c72c4db3b87c3c6d7fc7f4e",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-610"
+    },
+    "/images/post-214-0.jpg": {
+      "name": "post-214-0-2c0ae4.webp",
+      "sha256": "2c0ae48d2fe24e5003cbf6d2e8c4b9ba476fd08bb3bdb630c7c6e66cb30b1a9d",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-1.jpg": {
+      "name": "post-214-1-b84f0d.webp",
+      "sha256": "b84f0d4957883f6f39c3dee441231163897b8c7205176f5ca562743ba97e2f44",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-2.jpg": {
+      "name": "post-214-2-397f60.webp",
+      "sha256": "397f60658c3387660a9b4fad7fdabb64d703611c976d111c70b6a4e7e078f3ec",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-3.jpg": {
+      "name": "post-214-3-eeb039.webp",
+      "sha256": "eeb0396e028d874c71d28c2f1c709fa65517b6aff0128009b7c07938aa931cf5",
+      "sourceWidth": 837,
+      "sourceHeight": 1280,
+      "width": 837,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-4.jpg": {
+      "name": "post-214-4-64a086.webp",
+      "sha256": "64a0867d6b1820f24206fe03b424911ca2f41f584828411e115b64cee66afa7c",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-5.jpg": {
+      "name": "post-214-5-c6b8bd.webp",
+      "sha256": "c6b8bdcec7efd8d42707ed5a2f2a93a7467c32b084a7ab95d430659b42dfbf0e",
+      "sourceWidth": 729,
+      "sourceHeight": 1280,
+      "width": 729,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-6.jpg": {
+      "name": "post-214-6-aa59b1.webp",
+      "sha256": "aa59b154894ca6f7914042e62c91eaed2605134d2d13283c3e6a7f4a2fae382e",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-7.jpg": {
+      "name": "post-214-7-577257.webp",
+      "sha256": "577257f05c2520422cc7e4652d779aab66c2a704763b8fa9f3f4cc7cc33e4b2e",
+      "sourceWidth": 1133,
+      "sourceHeight": 1280,
+      "width": 1133,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-214-8.jpg": {
+      "name": "post-214-8-02fe30.webp",
+      "sha256": "02fe302a3c6c8ad6a5c31b0d074a2d3e7f6d0fbe377a23f189ad717904a702fc",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-235-0.jpg": {
+      "name": "post-235-0-4916ee.webp",
+      "sha256": "4916ee3aeeaa24755b0afd6491614e847170206cb445c1a7973b6f6f1f48a4ee",
+      "sourceWidth": 876,
+      "sourceHeight": 1280,
+      "width": 876,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-235-1.jpg": {
+      "name": "post-235-1-c28dab.webp",
+      "sha256": "c28dab734efd80d3b2000493d861a2b9e60c8ebf6bfbaffc21f142ffcb60f213",
+      "sourceWidth": 782,
+      "sourceHeight": 1280,
+      "width": 782,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-235-2.jpg": {
+      "name": "post-235-2-2deb3e.webp",
+      "sha256": "2deb3ed7cac884f8230313efafd8922a6f23d3c10c9d20859d1ee7a48398b119",
+      "sourceWidth": 893,
+      "sourceHeight": 1280,
+      "width": 893,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-235-3.jpg": {
+      "name": "post-235-3-4989d5.webp",
+      "sha256": "4989d54248b512cdc4770b2f87abec0bf2c1261730aa56730036c497071f044d",
+      "sourceWidth": 881,
+      "sourceHeight": 1280,
+      "width": 881,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-235-4.jpg": {
+      "name": "post-235-4-bb42ec.webp",
+      "sha256": "bb42ec9692170d709192f2830289a67c87db3d546574eef6b00ca53e1934688a",
+      "sourceWidth": 901,
+      "sourceHeight": 1280,
+      "width": 901,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-235-5.jpg": {
+      "name": "post-235-5-bc7c0a.webp",
+      "sha256": "bc7c0a2099d97af92f9273610d7eaca8ef5ad3787c1c8fcfbf6d2ed6985d7069",
+      "sourceWidth": 856,
+      "sourceHeight": 1280,
+      "width": 856,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-0.jpg": {
+      "name": "post-150-0-fa4ad7.webp",
+      "sha256": "fa4ad763daa262e008c0828c2fa6c24cfabc3daa4dae5e1efb537a32670666ef",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-1.jpg": {
+      "name": "post-150-1-fb162f.webp",
+      "sha256": "fb162f7234b0b30a68d2648a0b2efc3e1a36d912bcf5938986ec80caf7de1323",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-2.jpg": {
+      "name": "post-150-2-7aea6a.webp",
+      "sha256": "7aea6ade5f4655705a386f150a054fd825dd76577f1208dccd45acc31c466476",
+      "sourceWidth": 1070,
+      "sourceHeight": 1280,
+      "width": 1070,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-3.jpg": {
+      "name": "post-150-3-67ef71.webp",
+      "sha256": "67ef71ac577a97e1ea0e4b3fcdc5040269227c2e2d1c097171e54769162078ab",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-4.jpg": {
+      "name": "post-150-4-9fb18c.webp",
+      "sha256": "9fb18c81b066cf707922c7451d3fa39873e534420393cc95c8d0120f7f17c44d",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-5.jpg": {
+      "name": "post-150-5-4ecbc3.webp",
+      "sha256": "4ecbc38d88f04e9e8ebd10ef2f2526037931fa357f458b2584ee2f41c4e87ade",
+      "sourceWidth": 1002,
+      "sourceHeight": 1280,
+      "width": 1002,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-6.jpg": {
+      "name": "post-150-6-57b167.webp",
+      "sha256": "57b1672fdc6076c56aa711e1afe867b00aed05025c526d1cf9ef12f001d103f6",
+      "sourceWidth": 959,
+      "sourceHeight": 1280,
+      "width": 959,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-7.jpg": {
+      "name": "post-150-7-25886c.webp",
+      "sha256": "25886c715822d52b9a191827a87851caaf388fdbdcdca564a4ea24112f79d1ec",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-150-8.jpg": {
+      "name": "post-150-8-479f13.webp",
+      "sha256": "479f132a07ffc67145d76789f9cd0b7ede553ed87c6fe50cf1848a2a1e230454",
+      "sourceWidth": 959,
+      "sourceHeight": 1280,
+      "width": 959,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/ogni.jpg": {
+      "name": "ogni-d2a0ce.webp",
+      "sha256": "d2a0cee790579f62c31d6714cba5493fe8bc69631303e4d670408d90853382a7",
+      "sourceWidth": 640,
+      "sourceHeight": 800,
+      "width": 640,
+      "height": 800,
+      "publication": "telegram-440"
+    },
+    "/images/post-174-0.jpg": {
+      "name": "post-174-0-4414a4.webp",
+      "sha256": "4414a4a47ebd8f70a1fe4eaeba749cc31a58fca09ce15657f98b89ce4dda2d9b",
+      "sourceWidth": 818,
+      "sourceHeight": 1280,
+      "width": 818,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-174-1.jpg": {
+      "name": "post-174-1-5c9b45.webp",
+      "sha256": "5c9b453ad0a1e0bc17be326da31a305d532b134ee1434a5b78cd82879eb77886",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-174-2.jpg": {
+      "name": "post-174-2-565317.webp",
+      "sha256": "5653174da7d1b7f0f5d78c9805297daa0a368d46c9223d82df95ef3d57f5a618",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-174-3.jpg": {
+      "name": "post-174-3-09cd05.webp",
+      "sha256": "09cd05ebae745d5217a2eab6c0535cfa8451116eb039a6f79d4f03c035785996",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-174-4.jpg": {
+      "name": "post-174-4-e00233.webp",
+      "sha256": "e00233e043bb7682fcc11bd4f38bc3ef821c7d96a1db064f65f8ae6a990e8b3c",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-174-5.jpg": {
+      "name": "post-174-5-a36f16.webp",
+      "sha256": "a36f16d8d59a80265b65c0d9ba617ace4e9f803048d8073ef331a9d67f67bbdd",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/v-svoey-atmosfere.jpg": {
+      "name": "v-svoey-atmosfere-24dbf5.webp",
+      "sha256": "24dbf50915be97fd15c942e43c6776db0a30176ac617e88c2eb1341389f5f9b6",
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "width": 600,
+      "height": 800,
+      "publication": "telegram-541"
+    },
+    "/guide/places/simba.jpg": {
+      "name": "simba-05e50b.webp",
+      "sha256": "05e50b15da98fa2552814200377f36a5c91735cfc928ad0c633c2d897aa878d7",
+      "sourceWidth": 449,
+      "sourceHeight": 800,
+      "width": 449,
+      "height": 800,
+      "publication": "telegram-733"
+    },
+    "/guide/places/teikaboom.jpg": {
+      "name": "teikaboom-9ed2a5.webp",
+      "sha256": "9ed2a553fc208d6138808a0247b2eca9ba877a6257a26a48229723d921f44a8d",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-517"
+    },
+    "/images/post-186-0.jpg": {
+      "name": "post-186-0-9120d7.webp",
+      "sha256": "9120d73c07edaa223b8fbd08c8d55ea3cabd821eb55a15178fc03f70161b17e9",
+      "sourceWidth": 719,
+      "sourceHeight": 1280,
+      "width": 719,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-186-1.jpg": {
+      "name": "post-186-1-cec6ef.webp",
+      "sha256": "cec6ef88f473ed81e453e06d30b8031ed30be4b23e764a573cb7822926be3f38",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-186-2.jpg": {
+      "name": "post-186-2-853b36.webp",
+      "sha256": "853b3658f54f314e005fe6d1f35e4bf76ec6b8d49f3ea759b2b476f96e80c6df",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-186-3.jpg": {
+      "name": "post-186-3-e190d6.webp",
+      "sha256": "e190d6b26e933ba4f041f8c42c4077860ba1a1a5cdfd37539efb1bbb21a91eaf",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-186-4.jpg": {
+      "name": "post-186-4-6c2ae1.webp",
+      "sha256": "6c2ae1a34b725098fd8e2f91356fcd45f74e6b870318c31a3f3a6a20cf6395ed",
+      "sourceWidth": 950,
+      "sourceHeight": 1280,
+      "width": 950,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-186-5.jpg": {
+      "name": "post-186-5-a7184e.webp",
+      "sha256": "a7184eee39fbd5235772ebf13a14438579a9c49ad090dd252157d83511b9ed08",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/turba-karting-cover.jpg": {
+      "name": "turba-karting-cover-b7f392.webp",
+      "sha256": "b7f392cac984eab835f822fd5568224c731123d0bf7eed6b3e77c1f8c3650030",
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "width": 600,
+      "height": 800,
+      "publication": "telegram-619"
+    },
+    "/guide/places/turba-karting.jpg": {
+      "name": "turba-karting-e23f63.webp",
+      "sha256": "e23f63daf627e8795bde933a21544861bd93a85db8018b3e1099ef7cbf3d9f6e",
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "width": 600,
+      "height": 800,
+      "publication": "telegram-619"
+    },
+    "/images/post-330-0.jpg": {
+      "name": "post-330-0-fcda94.webp",
+      "sha256": "fcda94cdd48ebba7e051f68150f2f1d8b5c7f08907318d91637dd82cefbab6f7",
+      "sourceWidth": 726,
+      "sourceHeight": 1280,
+      "width": 726,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-1.jpg": {
+      "name": "post-330-1-3b0e7d.webp",
+      "sha256": "3b0e7d947d975e8d83b84fa967bbb5cb1b1640988f8ecfdbe4879925f27c9c91",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-2.jpg": {
+      "name": "post-330-2-ba127b.webp",
+      "sha256": "ba127b2b5868325e15f3afebff94b75863a786e1f83740b7cc50d24803928422",
+      "sourceWidth": 719,
+      "sourceHeight": 1280,
+      "width": 719,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-3.jpg": {
+      "name": "post-330-3-e830bf.webp",
+      "sha256": "e830bf3775fd2afe1fc7f6032354c2448bab3f38646b25873005bb689a17dd7a",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-4.jpg": {
+      "name": "post-330-4-e6185a.webp",
+      "sha256": "e6185af13fbc31c24d478f65ecb6cf92bf620b29b56a6606c87107268fe634dd",
+      "sourceWidth": 719,
+      "sourceHeight": 1280,
+      "width": 719,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-5.jpg": {
+      "name": "post-330-5-ebf9b5.webp",
+      "sha256": "ebf9b52d029f8ab4e959d8114168cfa8aecd3b9e49d9775539e1abbb2170d46a",
+      "sourceWidth": 811,
+      "sourceHeight": 1280,
+      "width": 811,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-6.jpg": {
+      "name": "post-330-6-e3d36f.webp",
+      "sha256": "e3d36f3bf9536a210cf40969bc4fce360be75589cd15f6267ce3acfad8f4b5da",
+      "sourceWidth": 719,
+      "sourceHeight": 1280,
+      "width": 719,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-7.jpg": {
+      "name": "post-330-7-d8fcff.webp",
+      "sha256": "d8fcff949da877388cbf595eb993a6c970e3c1673ad31a9ae67cefefc753db99",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-330-8.jpg": {
+      "name": "post-330-8-68fa87.webp",
+      "sha256": "68fa876c05b0afea172189b8cb827139b55e8a99cd670c8227dfabe6532b54eb",
+      "sourceWidth": 836,
+      "sourceHeight": 1280,
+      "width": 836,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/sinara-cover.jpg": {
+      "name": "sinara-cover-1b46d7.webp",
+      "sha256": "1b46d7597e4656a4a3f4375731f9eb3d3f0e29a27082f2ff7f550bcd54973420",
+      "sourceWidth": 449,
+      "sourceHeight": 800,
+      "width": 449,
+      "height": 800,
+      "publication": "telegram-673"
+    },
+    "/guide/places/sinara.jpg": {
+      "name": "sinara-bef9bd.webp",
+      "sha256": "bef9bdf1471015fcd194982705127d64b366c562e33579ce02462078e6fb5375",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-673"
+    },
+    "/guide/places/leto-na-zavode.jpg": {
+      "name": "leto-na-zavode-042677.webp",
+      "sha256": "042677f840e790b235d95f15c54216aa59d208da0632c0d715b58075dcac93d9",
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "width": 600,
+      "height": 800,
+      "publication": "telegram-401"
+    },
+    "/guide/places/vishnevy-sad.jpg": {
+      "name": "vishnevy-sad-2996ec.webp",
+      "sha256": "2996ec74e2eea86e8514a32e1389a6b8c14fd07bf4b38fff6c00b8253e14a7ba",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-376"
+    },
+    "/guide/places/novo-tikhvinsky.jpg": {
+      "name": "novo-tikhvinsky-23cf85.webp",
+      "sha256": "23cf856cefd53ca5844ae6c67a58896a848bac83e3690582dd151d7f672a037a",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-865"
+    },
+    "/guide/places/babkin-tort.jpg": {
+      "name": "babkin-tort-33fe3f.webp",
+      "sha256": "33fe3fd2fca5c454c86c6e957b5c6fa1d6d37a9dcd9c11a3ca7da90a60fdb017",
+      "sourceWidth": 599,
+      "sourceHeight": 800,
+      "width": 599,
+      "height": 800,
+      "publication": "telegram-491"
+    },
+    "/guide/places/konditoriya.jpg": {
+      "name": "konditoriya-92c1be.webp",
+      "sha256": "92c1be1fb215ea097993603a77af39e57f99bffdffa4bcfcb6b3396e968a928f",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-385"
+    },
+    "/guide/places/sm-take-it.jpg": {
+      "name": "sm-take-it-9ec633.webp",
+      "sha256": "9ec633d07cb4de0c4fdf7b2041cb1be024d397f92409aec80c53cb31f55a0a2e",
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "width": 600,
+      "height": 800,
+      "publication": "telegram-556"
+    },
+    "/guide/places/makume.jpg": {
+      "name": "makume-d42e5b.webp",
+      "sha256": "d42e5b0d217caf583cc92eb31c7d1c27743b2cf7a5d258f954a810f2c157daba",
+      "sourceWidth": 491,
+      "sourceHeight": 800,
+      "width": 491,
+      "height": 800,
+      "publication": "telegram-450"
+    },
+    "/images/post-241-0.jpg": {
+      "name": "post-241-0-c9dd4b.webp",
+      "sha256": "c9dd4bd031f1ad4a72bbf2e4e82cf7e211400f23f764c4d77a36be93b112f697",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-241-1.jpg": {
+      "name": "post-241-1-8d3299.webp",
+      "sha256": "8d3299d017aab115d84a708e7a3a8cb3fce84686aedb0a6be8d285579932c0cb",
+      "sourceWidth": 935,
+      "sourceHeight": 1280,
+      "width": 935,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-241-2.jpg": {
+      "name": "post-241-2-3053e2.webp",
+      "sha256": "3053e2b2d88bcb0feeb9e9f49d10cc16962956094a94207c66dc32f5da8813c4",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-241-3.jpg": {
+      "name": "post-241-3-05f3e8.webp",
+      "sha256": "05f3e8a6f7068e0fc06f56ad67abf332d86be7bd354e4224f03027e54b38253f",
+      "sourceWidth": 642,
+      "sourceHeight": 1280,
+      "width": 642,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-241-4.jpg": {
+      "name": "post-241-4-c8dd5c.webp",
+      "sha256": "c8dd5c6638c898995235adf62369137b0fc3781cce967e1ee8246958c1e48472",
+      "sourceWidth": 720,
+      "sourceHeight": 1280,
+      "width": 720,
+      "height": 1280,
+      "publication": null
+    },
+    "/images/post-241-5.jpg": {
+      "name": "post-241-5-79cad4.webp",
+      "sha256": "79cad4b7f02080de728f24b8106b86759901b96fdcd83ceee47f379fed8d2f15",
+      "sourceWidth": 960,
+      "sourceHeight": 1280,
+      "width": 960,
+      "height": 1280,
+      "publication": null
+    },
+    "/guide/places/world-class-cover.jpg": {
+      "name": "world-class-cover-099101.webp",
+      "sha256": "09910111a22b2cf42f5409d033ac0fc6c314801ef5b097ca9ea30b4a3695f3c4",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-658"
+    },
+    "/guide/places/world-class.jpg": {
+      "name": "world-class-451e15.webp",
+      "sha256": "451e1501ff2933d9735c5288046e29e1e14f8d77dae3dac311c62113fb3bba56",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-658"
+    },
+    "/guide/places/powerhouse.jpg": {
+      "name": "powerhouse-4f97ba.webp",
+      "sha256": "4f97ba008da64aba7ce140144bbc0a6a4665b1a550bdb93db27f80dc63a8ff4e",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-782"
+    },
+    "/guide/places/masterlika.jpg": {
+      "name": "masterlika-5926c6.webp",
+      "sha256": "5926c6e886af774e16c15956a52d7465612b51e3fb54812eed9072ddee3565f6",
+      "sourceWidth": 640,
+      "sourceHeight": 800,
+      "width": 640,
+      "height": 800,
+      "publication": "telegram-856"
+    },
+    "/guide/places/prizma.jpg": {
+      "name": "prizma-763da9.webp",
+      "sha256": "763da94da41ff14b530c507f41bf2fa5c9a5c4222f0e73cb454174c8c5d4d7af",
+      "sourceWidth": 449,
+      "sourceHeight": 800,
+      "width": 449,
+      "height": 800,
+      "publication": "telegram-751"
+    },
+    "/guide/places/ton.jpg": {
+      "name": "ton-c62790.webp",
+      "sha256": "c62790dc4e55265834fb6cfeb04a4bda94f05ddf95aae624607bc80eff69becc",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-706"
+    },
+    "/guide/places/the-more-flowers.jpg": {
+      "name": "the-more-flowers-46cc09.webp",
+      "sha256": "46cc09b82c484d6100972737c74a3e7cbc9248bbf68ea57518b8b6329d5567fa",
+      "sourceWidth": 607,
+      "sourceHeight": 800,
+      "width": 607,
+      "height": 800,
+      "publication": "telegram-715"
+    },
+    "/guide/places/gabbiano.jpg": {
+      "name": "gabbiano-fac180.webp",
+      "sha256": "fac18023d99bdf0fd1efd2aff1c3bda998061cdf3da9385c2314a086f2aa4843",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-760"
+    },
+    "/guide/places/941.jpg": {
+      "name": "941-b78bd5.webp",
+      "sha256": "b78bd5cf542d78724085785bfcf4a1911146cc9932f5f55d1bc0d415aae68a23",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-724"
+    },
+    "/guide/places/level-mens.jpg": {
+      "name": "level-mens-2d6f34.webp",
+      "sha256": "2d6f3480dc4628fc077b61eea48c3b530035f9120227efe0ed70103206f1decf",
+      "sourceWidth": 640,
+      "sourceHeight": 800,
+      "width": 640,
+      "height": 800,
+      "publication": "telegram-694"
+    },
+    "/guide/places/taboo-lounge-cover.jpg": {
+      "name": "taboo-lounge-cover-21b20b.webp",
+      "sha256": "21b20bc927a37988743dc98ebb5c5978c195dc64932551b03bbe55ef1229521c",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-824"
+    },
+    "/guide/places/taboo-lounge.jpg": {
+      "name": "taboo-lounge-8fa81b.webp",
+      "sha256": "8fa81b3a9eeb1e1113a1a3b71689d91538d74b356475d6549e846cd74d564916",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-824"
+    },
+    "/guide/places/glavny.jpg": {
+      "name": "glavny-c15f03.webp",
+      "sha256": "c15f03c4780db2c86967541b2d0314ccdad3b1d3f25b286972871d6b58cbe3fa",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-394"
+    },
+    "/guide/places/art-banket.jpg": {
+      "name": "art-banket-833dd1.webp",
+      "sha256": "833dd198b3b3e6b9de946c54de5630ef15122984c784317c76028cd43306e38f",
+      "sourceWidth": 450,
+      "sourceHeight": 800,
+      "width": 450,
+      "height": 800,
+      "publication": "telegram-800"
+    }
+  },
+  "method": "Точное совпадение URL, проверка ID Telegram. Без подстановки по названию или картинке."
+}

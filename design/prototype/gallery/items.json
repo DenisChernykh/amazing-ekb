@@ -1,0 +1,329 @@
+[
+  {
+    "group": "journal",
+    "id": "home",
+    "title": "Обложка журнала",
+    "path": "home"
+  },
+  {
+    "group": "journal",
+    "id": "issue",
+    "title": "Другой выпуск",
+    "path": "home?issue=den-dlya-sebya"
+  },
+  {
+    "group": "journal",
+    "id": "collections",
+    "title": "Подборки",
+    "path": "collections"
+  },
+  {
+    "group": "journal",
+    "id": "morning",
+    "title": "Утро без спешки",
+    "path": "collection/utro-bez-speshki"
+  },
+  {
+    "group": "journal",
+    "id": "ideas",
+    "title": "Идея наугад",
+    "path": "ideas?theme=za-gorod"
+  },
+  {
+    "group": "journal",
+    "id": "about",
+    "title": "Об авторе",
+    "path": "about"
+  },
+  {
+    "group": "journal",
+    "id": "quiz",
+    "title": "Викторина",
+    "path": "quiz?a=1&reveal=1"
+  },
+  {
+    "group": "catalog",
+    "id": "catalog",
+    "title": "Каталог",
+    "path": "catalog"
+  },
+  {
+    "group": "catalog",
+    "id": "baths",
+    "title": "Бани и термы",
+    "path": "category/baths"
+  },
+  {
+    "group": "catalog",
+    "id": "photos",
+    "title": "Список в фотографиях",
+    "path": "catalog/all?view=frames&sort=newest"
+  },
+  {
+    "group": "catalog",
+    "id": "filters",
+    "title": "Выбор фильтров",
+    "path": "catalog/all?f=map,text&sort=many",
+    "example": "empty",
+    "show": "filters"
+  },
+  {
+    "group": "catalog",
+    "id": "remember",
+    "title": "Поиск по детали",
+    "path": "search?q=пихта"
+  },
+  {
+    "group": "catalog",
+    "id": "waffles",
+    "title": "Найденный обзор",
+    "path": "search?q=доставка+вафель&part=posts"
+  },
+  {
+    "group": "catalog",
+    "id": "miss",
+    "title": "Нет совпадений",
+    "path": "search?q=пряничная+башня"
+  },
+  {
+    "group": "catalog",
+    "id": "archive",
+    "title": "Архив Тани",
+    "path": "archive"
+  },
+  {
+    "group": "catalog",
+    "id": "video",
+    "title": "Публикации с видео",
+    "path": "archive?format=video"
+  },
+  {
+    "group": "reader",
+    "id": "place",
+    "title": "Сандуны Урал",
+    "path": "place/sanduny-ural"
+  },
+  {
+    "group": "reader",
+    "id": "lightbox",
+    "title": "Просмотр фотографий",
+    "path": "place/sanduny-ural?frame=3",
+    "example": "empty",
+    "show": "gallery"
+  },
+  {
+    "group": "reader",
+    "id": "story",
+    "title": "Обзор Тани",
+    "path": "post/telegram-270"
+  },
+  {
+    "group": "reader",
+    "id": "reading",
+    "title": "Размер и шрифт",
+    "path": "post/telegram-270",
+    "example": "empty",
+    "show": "reading"
+  },
+  {
+    "group": "reader",
+    "id": "standalone",
+    "title": "Видео без подписи",
+    "path": "post/telegram-823"
+  },
+  {
+    "group": "reader",
+    "id": "elsewhere",
+    "title": "Статья на Дзене",
+    "path": "post/dzen-aSm65JjKb2jWhxpF"
+  },
+  {
+    "group": "reader",
+    "id": "engels",
+    "title": "Место без карты",
+    "path": "place/engels"
+  },
+  {
+    "group": "reader",
+    "id": "donna",
+    "title": "Место без фотографии",
+    "path": "place/donna-olivia"
+  },
+  {
+    "group": "reader",
+    "id": "pen",
+    "title": "Выбор цитаты",
+    "path": "post/telegram-791?pen=1&line=1"
+  },
+  {
+    "group": "notebook",
+    "id": "clean",
+    "title": "Первая закладка",
+    "path": "my",
+    "example": "empty"
+  },
+  {
+    "group": "notebook",
+    "id": "my",
+    "title": "Мои места",
+    "path": "my",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "later",
+    "title": "Отложенные публикации",
+    "path": "archive?format=later",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "lists",
+    "title": "Личные списки",
+    "path": "my/lists",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "list",
+    "title": "Субботний завтрак",
+    "path": "list/ex-slow",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "order",
+    "title": "Порядок мест",
+    "path": "list/ex-slow?edit=1",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "edit",
+    "title": "Состав списка",
+    "path": "list/ex-slow",
+    "example": "diary",
+    "show": "add-places"
+  },
+  {
+    "group": "notebook",
+    "id": "quotes",
+    "title": "Мои цитаты",
+    "path": "my/quotes",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "notes",
+    "title": "Личные заметки",
+    "path": "my/notes",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "memo",
+    "title": "Запись о месте",
+    "path": "place/engels",
+    "example": "diary",
+    "show": "memo"
+  },
+  {
+    "group": "notebook",
+    "id": "been",
+    "title": "Посещённые места",
+    "path": "my/been",
+    "example": "diary"
+  },
+  {
+    "group": "notebook",
+    "id": "recent",
+    "title": "История",
+    "path": "my/recent",
+    "example": "diary"
+  },
+  {
+    "group": "friends",
+    "id": "shared",
+    "title": "Полученный список",
+    "path": "shared/sky,engels,gussi"
+  },
+  {
+    "group": "friends",
+    "id": "plan",
+    "title": "Выбор для встречи",
+    "path": "plan",
+    "example": "diary"
+  },
+  {
+    "group": "friends",
+    "id": "compose",
+    "title": "Перед отправкой",
+    "path": "invite/engels,sky,gussi?preview=1&refs=telegram-791",
+    "example": "invite"
+  },
+  {
+    "group": "friends",
+    "id": "phrase",
+    "title": "Цитата для друзей",
+    "path": "invite/engels,sky,gussi?preview=1&refs=telegram-791",
+    "example": "invite",
+    "show": "choose-quote"
+  },
+  {
+    "group": "friends",
+    "id": "picked-phrase",
+    "title": "С выбранной цитатой",
+    "path": "invite/engels?refs=telegram-791.2"
+  },
+  {
+    "group": "friends",
+    "id": "merge",
+    "title": "Другой план на встречу",
+    "path": "invite/sanduny-ural?preview=1&refs=telegram-270.9",
+    "example": "diary"
+  },
+  {
+    "group": "friends",
+    "id": "invite",
+    "title": "Приглашение",
+    "path": "invite/engels,sky,gussi?refs=telegram-791"
+  },
+  {
+    "group": "friends",
+    "id": "answer",
+    "title": "Мой ответ",
+    "path": "invite/engels,sky,gussi?refs=telegram-791&pick=sky",
+    "example": "empty",
+    "show": "answer"
+  },
+  {
+    "group": "trial",
+    "id": "map",
+    "title": "Макет карты",
+    "path": "map?point=t3"
+  },
+  {
+    "group": "trial",
+    "id": "nogeo",
+    "title": "Геопозиция выключена",
+    "path": "map?point=t5&geo=off"
+  },
+  {
+    "group": "page",
+    "id": "home-full",
+    "title": "Журнал целиком",
+    "path": "home"
+  },
+  {
+    "group": "page",
+    "id": "place-full",
+    "title": "Место целиком",
+    "path": "place/sanduny-ural"
+  },
+  {
+    "group": "page",
+    "id": "story-full",
+    "title": "Статья целиком",
+    "path": "post/telegram-270"
+  }
+]
