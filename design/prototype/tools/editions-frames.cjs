@@ -7,7 +7,7 @@ const options=new Set(process.argv.slice(2));
 const dest=process.env.ED_FRAMES||'editions/frames';
 const host=base+'__local_frame_studio__';
 const {address}=require('../editions/scene.mjs');
-function link(ver,step){return base+'editions/'+address(ver,step,true)}
+function link(ver,step){return base+(ver.id==='guide'?'':'editions/')+address(ver,step,true)}
 async function studio(b,w,h){
  const p=await localPage(b,w,h,{hasTouch:w<600});
  p.setDefaultTimeout(7500);
@@ -23,7 +23,7 @@ async function studio(b,w,h){
   await p.locator('iframe').evaluate((f,url)=>f.src=url,url);
   await frame.locator('main h1').first().waitFor({state:'attached'});
   await frame.locator('#app[data-page]').waitFor({state:'visible'});
-  if(step.show)await frame.locator('dialog[open]').waitFor({state:'visible'});
+  if(step.show&&step.show!=='suggestions')await frame.locator('dialog[open]').waitFor({state:'visible'});
   if(step.show==='postcard')await frame.locator('.paper-art[data-ready=true] canvas').waitFor({state:'visible'});
   const f=p.frames().find(f=>f.url()===url)||p.frames().at(-1);
   await f.evaluate(async()=>{

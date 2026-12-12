@@ -2,7 +2,7 @@ import {read,write,locationOf,listFrom,place,post,distinct,texts,terms,contains}
 
 // A concept is a standalone app. Never migrate or modify data from a different version.
 const id=document.body.dataset.edition;
-export const edition=/^0[1-5]$/.test(id)?id:'';
+export const edition=id==='guide'||/^0[1-5]$/.test(id)?id:'';
 export const key=edition?'amazing-ekb.edition.'+edition+'.v1':'amazing-ekb.journal.v1';
 export const readingPrefs=p=>({
  face:p?.face==='book'?'book':'plain',
@@ -109,7 +109,7 @@ export function inviteFields(ids,r,origin){
  return query;
 }
 export const adoptInvite=(r,ids)=>extension.adoptInvite?.(r,ids);
-export const formatInvite=(sheet,guest,art)=>editionContext.delivery?.(sheet,guest,extension,art);
+export const formatInvite=(sheet,guest,art)=>(extension.delivery||editionContext.delivery)?.(sheet,guest,extension,art);
 export const invitationText=(d,text)=>extension.outgoing?.(d,text,locationOf())??text;
 export function invitation(ids,reviewIds=Object.values(lib.planRefs),preview=false,source){
  const selected=listFrom(ids,3);

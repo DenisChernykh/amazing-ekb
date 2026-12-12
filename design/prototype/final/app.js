@@ -243,7 +243,7 @@ function statusLine(){
  const n=el('#status-line');
  const showExample=example&&!(edition&&window!==window.top&&new URLSearchParams(location.search).get('inside')==='1');
  n.hidden=!offline&&!temporary&&!showExample;
- n.innerHTML=(showExample?'<div class="example-hint"><span>Пример · Изменения до перезагрузки</span><a href="'+(edition?'../':'../gallery/')+'">К экранам</a><a href="./">Мой гид</a></div>':'')+(offline?'<span>'+icon('WifiOff',17)+' Нет сети. Внешние ссылки и новые фотографии могут быть недоступны.</span>':'')+(temporary?'<span>'+icon('CloudOff',17)+' Хранилище недоступно. Изменения останутся до перезагрузки.</span>':'');
+ n.innerHTML=(showExample?'<div class="example-hint"><span>Пример · Изменения до перезагрузки</span><a href="'+(edition==='guide'?'./review.html':edition?'../':'../gallery/')+'">К экранам</a><a href="./">Мой гид</a></div>':'')+(offline?'<span>'+icon('WifiOff',17)+' Нет сети. Внешние ссылки и новые фотографии могут быть недоступны.</span>':'')+(temporary?'<span>'+icon('CloudOff',17)+' Хранилище недоступно. Изменения останутся до перезагрузки.</span>':'');
 }
 function action(act,b){
  if(b.closest('#sheet')||version.action?.(act,b,context)||layerAction(act,b))return;
@@ -293,7 +293,7 @@ function keydown(e){
  if(dir&&locationOf().page==='ideas'&&within('#idea-stage')){e.preventDefault();moveIdea(dir)}
 }
 async function start(){
- try{await load();await restore();if(edition)[version,editionContext]=await Promise.all([import('../editions/'+edition+'/view.js'),import('../editions/context.js')])}catch(e){el('#content').innerHTML=`<div class="boot"><h1>${edition?'Гид':'Журнал'} не открылся</h1><p>Проверь подключение и локальный сервер.</p>${btn('retry','Попробовать снова','primary')}</div>`;el('[data-act=retry]').onclick=()=>location.reload();return}
+ try{await load();await restore();if(edition)[version,editionContext]=await Promise.all([edition==='guide'?import('../guide/view.js'):import('../editions/'+edition+'/view.js'),import('../editions/context.js')])}catch(e){el('#content').innerHTML=`<div class="boot"><h1>${edition?'Гид':'Журнал'} не открылся</h1><p>Проверь подключение и локальный сервер.</p>${btn('retry','Попробовать снова','primary')}</div>`;el('[data-act=retry]').onclick=()=>location.reload();return}
  const first=!history.state?.guide;
  // A modal consumes its own history entry first. Chromium can otherwise
  // redraw the underlying page on Escape and undo the focus scroll.

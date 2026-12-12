@@ -18,6 +18,6 @@ export function address(v,s,embedded=false){
  const query=new URLSearchParams();
  if(embedded)query.set('inside','1');
  if(embedded||example||show)query.set('example',example||'empty');
- if(show)query.set('show',show);
+ if(show)query.set(v.id==='guide'&&['message','signature','proof','suggestions'].includes(show)?'sample':'show',show);
  return v.id+'/'+(query.size?'?'+query:'')+(hash==='home'&&!embedded?'':'#'+hash);
 }

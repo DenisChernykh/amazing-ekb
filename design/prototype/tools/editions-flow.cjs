@@ -9,12 +9,12 @@ const kinds=['common','features'];
 const include=(collection,x)=>!collection.some(y=>args.includes(String(y)))||args.includes(String(x));
 const dimensions={320:568,390:844,901:720,1280:720,1440:960};
 const sizes=Object.keys(dimensions).filter(w=>include(Object.keys(dimensions),w)).map(Number);
-const selected=versions.map(v=>v.id).filter(id=>include(versions.map(v=>v.id),id));
+const selected=args.includes('guide')?['guide']:versions.map(v=>v.id).filter(id=>include(versions.map(v=>v.id),id));
 const isMobile=w=>w<700;
 async function harness(browser,id,w,kind){
  const p=await localPage(browser,w,dimensions[w],{reducedMotion:'reduce',hasTouch:isMobile(w)});
  p.setDefaultTimeout(4500);
- const checks=[],errors=[],root=base+'editions/'+id+'/',key='amazing-ekb.edition.'+id+'.v1';
+ const checks=[],errors=[],root=base+(id==='guide'?'guide/':'editions/'+id+'/'),key='amazing-ekb.edition.'+id+'.v1';
  p.on('pageerror',e=>errors.push(String(e)));
  p.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
  p.on('request',r=>{if(!r.url().startsWith(base)&&! /^(data|blob):/.test(r.url()))errors.push('external '+r.url())});
@@ -45,6 +45,7 @@ async function harness(browser,id,w,kind){
  const test={p,one,visible,ready,go,state,route,wait,click,act,fill,submit,closed,close,press,back,copied,mark,root,key,id,w};
  try{
   if(kind==='common')await common(test);
+  else if(id==='guide')await require('./guide-flow.cjs')(test);
   else await features[id](test);
  }catch(e){
   errors.push(decodeURI(p.url())+' · '+e.stack.slice(0,740));
@@ -92,8 +93,14 @@ async function common({p,one,visible,ready,go,state,route,wait,click,act,fill,su
  assert.deepEqual((await state()).planRefs,own.planRefs);
  await act('edit-plan');await visible('#sheet.mode-change-plan');await close();
  await mark('Другое приглашение и отмена замены своего плана');
- await act('share-invite');await visible('#share-text');await act('copy-text');
- const text=await copied(),url=text.trim().split('\n').at(-1);
+ await act('share-invite');
+ let text,url;
+ if(id==='guide'){
+  await act('as-message');await act('copy-plain');text=await copied();
+  await act('copy-url');url=await copied();
+ }else{
+  await visible('#share-text');await act('copy-text');text=await copied();url=text.trim().split('\n').at(-1);
+ }
  assert.ok(url.startsWith(root+'#invite/'));assert.match(text,/круассан/iu);
  assert.doesNotMatch(text,/Секретный|Сюрприз|Список|личное|preview|example|telegram-214|#plan/iu);
  assert.match(url,/telegram-791.6/);await close();
@@ -104,7 +111,9 @@ async function common({p,one,visible,ready,go,state,route,wait,click,act,fill,su
  await go('plan');assert.deepEqual((await state()).plan,own.plan);assert.deepEqual((await state()).planRefs,own.planRefs);
  await mark('Ответ гостя без перезаписи черновика');
  await go();
- if(id==='02'&&await p.locator('#d-query:visible').count()){
+ if(id==='guide'){
+  await fill('#clue','пихта');await press('Enter');await visible('#query');
+ }else if(id==='02'&&await p.locator('#d-query:visible').count()){
   await fill('#d-query','пихта');await press('Enter');await visible('#query');
  }else{
   await click('a[href="#search"]:visible,button[data-act=search]:visible');
@@ -259,7 +268,7 @@ const features={
 async function run(){
  const b=await launch(engine);
  const report={engine,release:b.version(),results:[]};
- const path=process.env.ED_LOG||'.lab/flows-editions-'+engine+'.json';
+ const path=process.env.ED_LOG||'.lab/flows-'+(args.includes('guide')?'guide':'editions')+'-'+engine+'.json';
  try{
   for(const w of sizes){
    for(const kind of kinds.filter(k=>include(kinds,k))){

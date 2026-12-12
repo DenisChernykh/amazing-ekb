@@ -12,6 +12,7 @@ const scenes=[
 const urlOf=([id,,,path])=>'final/'+(id==='lists'?'?example=diary':'')+(path?'#'+path:'');
 const shots=scene=>[1440,390].map(w=>({title:scenes[scene][1]+' · '+w+' px',src:'screenshots/final/'+scenes[scene][0]+'-'+w+'.jpg',link:urlOf(scenes[scene])}));
 const guides=[
+ ['guide/review.html','Новый авторский гид','От выбора места до своей открытки. Телефон и компьютер рядом в 65 примерах.'],
  ['editions/report.html','Как сравнивать гиды','Общие возможности, различия и результаты проверок пяти версий.'],
  ['research/','Как изменился гид','Путь к месту, состав архива, 22 продукта и 12 ситуаций выбора.'],
  ['references/','Визуальные ориентиры','Городская фотография, печатные издания и кириллица. Десять разборов и пять набросков.'],
@@ -33,7 +34,7 @@ mount('',`<section id="five" aria-label="Пять самостоятельных
  </div>
  <div class="invitation-lead">
   <p>В каждом гиде 58 мест и 244 публикации Тани Стрельчук. Выбери место, сохрани цитату и позови друзей.</p>
-  <div class="launches">${at('editions/','Сравнить пять гидов '+icon('ArrowUpRight',20),'launch')+more('editions/?step=invite','Как выглядят приглашения')}</div>
+  <div class="launches">${at('editions/','Сравнить пять гидов '+icon('ArrowUpRight',20),'launch')+more('guide/','Новый авторский гид')+more('editions/?step=invite','Приглашения')}</div>
  </div>
  </div>
  <div class="shelf">${versions.map(v=>at('editions/'+v.id+'/',`<div class="concept-name"><span>${v.id}</span>${esc(v.name)}${icon('ArrowUpRight',19)}</div>

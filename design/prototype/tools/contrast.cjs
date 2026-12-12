@@ -83,7 +83,8 @@ async function check(b,[width,height]){
  console.log(width,results.length,failures.length,Object.fromEntries([...new Set(results.map(r=>r.selector))].map(s=>[s,Math.min(...results.filter(r=>r.selector===s).map(r=>r.contrast))])));
  return {width,height,results};
 }
-(async()=>{
+module.exports={measure};
+if(require.main===module)(async()=>{
  const browser=await launch();
  try{
   const data=[];
