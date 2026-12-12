@@ -4,7 +4,31 @@
 #sheet.mode-share-invite .sheet-top{padding-block:13px 10px;border:none}
 #sheet.mode-share-invite .delivery-tabs{margin-top:0}
 #sheet.mode-share-invite .sheet-foot{padding-block:14px}
-#sheet.mode-share-invite .primary{width:100%;flex-grow:1}
+#sheet.mode-share-invite .sheet-foot{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sheet.mode-share-invite .sheet-foot :is(.primary,.secondary){display:grid;gap:3px;width:100%;min-width:0;justify-items:center;padding:10px 3px;border-radius:18px;line-height:1.2;min-height:62px}
+#sheet.mode-share-invite .sheet-foot span{display:flex;align-items:center;gap:7px;font-size:16px;font-weight:650}
+#sheet.mode-share-invite .sheet-foot small{font-size:13px;font-weight:470;letter-spacing:-.012em}
+#sheet.mode-share-invite .secondary small{color:var(--muted)}
+#sheet.mode-share-invite .sheet-foot:not(:has(.secondary:not([hidden]))) .to-telegram{grid-column:1/-1}
+#sheet.mode-share-invite .sheet-top .art-save{margin-right:-9px}
+#sheet.mode-share-invite.proof .art-save,.mode-share-invite .art-caption:empty{display:none}
+#sheet.mode-share-invite .sheet-page{padding-bottom:10px}
+#sheet.mode-share-invite .sign-card{margin-bottom:0}
+#sheet.mode-share-invite :is(.letter-link,.art-caption:not(:empty)){margin-top:8px}
+@media(max-width:370px){
+ #sheet.mode-share-invite .sheet-foot{gap:7px}
+ #sheet.mode-share-invite .sheet-foot span{font-size:14px;gap:5px}
+ #sheet.mode-share-invite .sheet-foot small{font-size:12px}
+ #sheet.mode-share-invite .sheet-top{gap:6px}
+ #sheet.mode-share-invite .sheet-top h2{font-size:21px}
+ #sheet.mode-share-invite .sheet-top [data-act=enlarge],#sheet.mode-share-invite .sheet-top .art-save{margin-right:-4px}
+}
+@media(max-height:510px){
+ #sheet.mode-share-invite .sheet-foot :is(.primary,.secondary){padding:5px 2px;min-height:46px}
+ #sheet.mode-share-invite .sheet-foot{padding-block:6px}
+ #sheet.mode-share-invite .sheet-top{padding-block:2px}
+ #sheet.mode-share-invite .delivery-tabs button{min-height:36px}
+}
 #sheet.mode-share-invite .art-frame{width:min(100%,max(180px,calc((95dvh - 348px)*.8)));overflow:hidden;border-radius:6px;box-shadow:0 6px 16px #112e491c,0 0 0 1px #112e4921}
 .paper-art{padding-top:4px}
 .paper-art[data-ready] canvas{display:block}
@@ -16,16 +40,16 @@
 .sign-card .mini{margin-right:-8px}
 .sign-card>.ico{color:var(--accent)}
 .letter-link{display:flex;gap:8px 14px;align-items:center;color:var(--muted);font-size:14px;flex-wrap:wrap}
-.letter-link p{flex:1;min-width:165px}
+.letter-link p{flex:1;min-width:145px}
 .letter-link .paper-link{font-size:14px}
 #manual-url{display:block;width:100%;padding:10px;border:var(--edge);border-radius:9px;font-size:16px}
-.mode-share-invite .delivery-text textarea{height:clamp(180px,35svh,360px)}
+.mode-share-invite .delivery-text textarea{height:clamp(165px,36svh,370px);overflow-wrap:anywhere}
 #sheet .art-save[aria-disabled=true]{opacity:.55;pointer-events:none}
 @media(max-width:530px){
  #sheet.mode-share-invite{max-width:100%;width:100%;border-radius:21px 21px 0 0}
  #sheet.mode-share-invite .sheet-top{padding-block:10px 2px}
  #sheet.mode-share-invite .art-frame{width:min(100%,max(200px,calc((95dvh - 312px - var(--safeT) - var(--safeB)) * .8)))}
- #sheet.mode-share-invite .sheet-foot{padding-block:11px calc(12px + var(--safeB))}
+ #sheet.mode-share-invite .sheet-foot{padding-block:10px 12px}
 }
 
 /* Interior spreads use the same type hierarchy as the cover. */

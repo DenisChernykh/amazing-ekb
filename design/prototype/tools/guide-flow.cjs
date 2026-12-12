@@ -2,6 +2,7 @@
 // No post, message, geolocation, real clipboard or external map request.
 const assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto');
 const {places}=require('../data/catalogue.json');
+const publicGuide='https://denischernykh.github.io/amazing-ekb/guide/';
 const sanduny=places.find(p=>p.slug==='sanduny-ural');
 const digest=data=>crypto.createHash('sha256').update(data).digest('hex');
 module.exports=async function guide({p,go,one,mark,act,visible,fill,wait,click,route,back,close,press,state,submit,closed,ready,copied,w,root}){
@@ -76,17 +77,49 @@ module.exports=async function guide({p,go,one,mark,act,visible,fill,wait,click,r
  await tap('.spot-ctas .send-here');await openCard();
  const alt=()=>one('.paper-art canvas').getAttribute('aria-label');
  assert.match(await alt(),/пихтой/u);const noNote=await png();
- const note='Маш, в субботу в 11?';
+ const note='Маш, в субботу в 11? Чай + кофе & торт #1 🍰';
+ // Capture the browser handoff at the source. No external navigation or OS dialog.
+ await p.evaluate(()=>{
+  window.fileCalls=[];
+  Object.defineProperty(navigator,'canShare',{configurable:true,value:({files})=>files?.length===1&&files[0].type==='image/png'});
+  Object.defineProperty(navigator,'share',{configurable:true,value:async({files,text})=>{
+   window.fileCalls.push({files,text});
+   throw new DOMException('cancel','AbortError');
+  }});
+  document.addEventListener('click',e=>{
+   const a=e.target.closest('.to-telegram');if(!a)return;
+   e.preventDefault(); window.lastDraft=a.href;
+  },true);
+ });
  await act('enlarge');await visible('#sheet.proof');
  await press('Escape');await visible('#sheet[open] #sign');
  await fill('#sign',note);await openCard();assert.ok((await alt()).includes(note));
- assert.notEqual(await png(),noNote);
+ const signed=await png();
+ assert.notEqual(signed,noNote);
+ const expected=publicGuide+'#invite/sanduny-ural?refs=telegram-270';
+ await tap('.to-telegram');
+ const draft=new URL(await p.evaluate(()=>window.lastDraft));
+ assert.equal(draft.origin+draft.pathname,'https://t.me/share/url');
+ assert.equal(draft.searchParams.get('url'),expected);
+ assert.ok(draft.searchParams.get('text').includes(note));
+ assert.doesNotMatch(draft.searchParams.get('text'),/123456|127\.0\.0\.1/u);
+ await act('share-card');
+ const call=await p.evaluate(async()=>{
+  const [{files:[file],text}]=window.fileCalls;
+  const bytes=await crypto.subtle.digest('SHA-256',await file.arrayBuffer());
+  return {text,name:file.name,hash:Array.from(new Uint8Array(bytes),v=>v.toString(16).padStart(2,'0')).join('')};
+ });
+ assert.deepEqual(call,{text:note+'\n'+expected,name:'Amazing-EKB.png',hash:signed});
+ assert.equal(await one('#copy-result').textContent(),'');
+ assert.equal(await one('#sign').inputValue(),note);
+ assert.equal(await one('[data-act=share-card]').isEnabled(),true);
+ await mark('Telegram и системная отправка из открытки, актуальная подпись и отмена без отправки');
  assert.ok(!(await alt()).includes('123456'));
  assert.ok(!JSON.stringify(await state()).includes(note));
  await act('as-message');await act('copy-plain');
  const plain=await copied();assert.ok(plain.includes(note));assert.doesNotMatch(plain,/123456|127\.0\.0\.1/u);
  await act('copy-url');const link=await copied();
- assert.equal(link,root+'#invite/sanduny-ural?refs=telegram-270');
+ assert.equal(link,expected);assert.ok(plain.endsWith(link));
  await act('unsign');await act('as-print');await openCard();
  assert.equal(await png(),noNote);
  await close();await back();route('home');
@@ -96,7 +129,7 @@ module.exports=async function guide({p,go,one,mark,act,visible,fill,wait,click,r
  await fill('#clue','пармезан');await tap('.suggestion[href*="engels"]');await tap('.spot-ctas .send-here');
  await openCard();assert.match(await alt(),/пармезаном/u);
  assert.match(await alt(),/доставке/u);await act('as-message');await act('copy-url');
- assert.equal(await copied(),root+'#invite/engels?refs=telegram-791.2');await close();
+ assert.equal(await copied(),publicGuide+'#invite/engels?refs=telegram-791');await close();
  await mark('Цитата из обзора доставки совпадает с запросом и ссылкой');
  await go();await fill('#clue','пряничная башня');
  await visible('#quick-results p');await press('Enter');await visible('#dynamic .empty');
@@ -131,8 +164,8 @@ module.exports=async function guide({p,go,one,mark,act,visible,fill,wait,click,r
  await act('share-invite');await fill('#sign','Сохранить фразу только здесь');
  await close();await act('share-invite');await openCard();assert.equal(await one('#sign').inputValue(),'');
  await act('as-message');await act('copy-url');const to=await copied();
- assert.equal(to,root+'#invite/sky,engels,gussi');await close();
- await p.goto(to);await ready();await act('vote','[data-slug=engels]');await act('answer');await act('copy-text');
+ assert.equal(to,publicGuide+'#invite/sky,engels,gussi');await close();
+ await p.goto(root+new URL(to).hash);await ready();await act('vote','[data-slug=engels]');await act('answer');await act('copy-text');
  assert.match(await copied(),/Engels/iu);await close();
  await mark('Личная строка не сохраняется после закрытия. Получатель может подготовить ответ');
 };

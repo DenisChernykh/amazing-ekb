@@ -101,11 +101,17 @@ async function common({p,one,visible,ready,go,state,route,wait,click,act,fill,su
  }else{
   await visible('#share-text');await act('copy-text');text=await copied();url=text.trim().split('\n').at(-1);
  }
- assert.ok(url.startsWith(root+'#invite/'));assert.match(text,/круассан/iu);
+ if(id==='guide'){
+  assert.equal(url,'https://denischernykh.github.io/amazing-ekb/guide/#invite/engels,gussi?refs=telegram-791');
+  assert.ok(text.endsWith(url));
+ }else{
+  assert.ok(url.startsWith(root+'#invite/'));assert.match(url,/telegram-791\.6/);
+ }
+ assert.match(text,/круассан/iu);
  assert.doesNotMatch(text,/Секретный|Сюрприз|Список|личное|preview|example|telegram-214|#plan/iu);
- assert.match(url,/telegram-791.6/);await close();
+ await close();
  await mark('В сообщении только выбранная цитата и гостевая ссылка');
- await p.goto(url);await ready();await act('vote','[data-slug=gussi]');await act('answer');
+ await p.goto(id==='guide'?root+new URL(url).hash:url);await ready();await act('vote','[data-slug=gussi]');await act('answer');
  const answer=await one('#share-text').inputValue();
  assert.match(answer,/GUSSi/iu);assert.doesNotMatch(answer,/Секретный|Сюрприз|личное/iu);await close();
  await go('plan');assert.deepEqual((await state()).plan,own.plan);assert.deepEqual((await state()).planRefs,own.planRefs);
