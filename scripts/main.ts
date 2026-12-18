@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import { telegramChannel } from '@/shared/telegram-channel';
 import { z } from 'zod';
 import { spawnSync } from 'node:child_process';
 import { writeFile } from 'node:fs/promises';
@@ -10,7 +11,7 @@ async function main() {
   const config = z.object({
     CLOUDFLARE_API_URL: z.string().url(), CLOUDFLARE_IMPORT_TOKEN: z.string().min(32),
     TG_API_ID: z.coerce.number().int().positive(), TG_API_HASH: z.string().min(1),
-    TG_CHANNEL: z.string().default('tanya_strelchuk_blog'),
+    TG_CHANNEL: z.string().default(telegramChannel),
     TG_IMPORT_LIMIT: z.coerce.number().int().min(1).max(5000).default(500),
     TG_SESSION_NAME: z.string().default('.telegram-session'),
   }).parse(process.env);

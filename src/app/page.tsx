@@ -1,3 +1,4 @@
+import { telegramChannelUrl } from "@/shared/telegram-channel";
 import { getCatalogue } from "@/lib/catalogue/server";
 import {
   CardGrid,
@@ -80,7 +81,7 @@ export default async function Home() {
             и сохранить идею на потом.
           </p>
           <a
-            href="https://t.me/tanya_strelchuk_blog"
+            href={telegramChannelUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="text-guide-link mt-7 block text-lg"

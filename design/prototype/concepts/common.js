@@ -101,7 +101,7 @@ function action(e){
  case 'gallery':showPhoto(place[id],Number(no)||0);break;
  case 'prev':case 'next':showPhoto(current,slide+(act==='prev'?-1:1));break;
  case 'read':readPub(posts.find(a=>a.id===id));break;
- case 'author':modal(`<div class="author-pop">${portrait()}<h2 id="modal-title">Таня Стрельчук</h2><p>В проекте «Стрельчук в Екатеринбурге» Таня рассказывает о своих поездках, встречах, кафе и любимых уголках города. Здесь собраны публикации из Telegram и Дзена. Подборки составлены редакцией гида.</p>${external('https://t.me/tanya_strelchuk_blog','Открыть канал '+icon('ArrowUpRight',18),'maplink')}</div>`);break;
+ case 'author':modal(`<div class="author-pop">${portrait()}<h2 id="modal-title">Таня Стрельчук</h2><p>В проекте «Стрельчук в Екатеринбурге» Таня рассказывает о своих поездках, встречах, кафе и любимых уголках города. Здесь собраны публикации из Telegram и Дзена. Подборки составлены редакцией гида.</p>${external('https://t.me/tanya_strelchuk_blog_ekb','Открыть канал '+icon('ArrowUpRight',18),'maplink')}</div>`);break;
  default:opts.action?.(act,b,e);
  }
 }

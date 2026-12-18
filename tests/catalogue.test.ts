@@ -8,6 +8,8 @@ import {
   placeCount,
   safeExternalUrl,
 } from "../src/lib/catalogue/model";
+import { telegramPostSchema } from "../src/shared/data-contracts";
+import { telegramChannelUrl } from "../src/shared/telegram-channel";
 import type { Post } from "../src/utils/types";
 
 test("five editorial selections only reference confirmed places and source publications", () => {
@@ -82,7 +84,7 @@ function post(overrides: Partial<Post> = {}): Post {
     category: { id: "baths", name: "Баня" },
     telegramPost: {
       id: "270",
-      postLink: "https://t.me/tanya_strelchuk_blog/270",
+      postLink: `${telegramChannelUrl}/270`,
       date: new Date("2026-01-01"),
       text: "Обзор",
       images: [
@@ -121,7 +123,7 @@ test("matching venue names do not merge unrelated publications; new API records 
     telegramPost: {
       ...post().telegramPost,
       id: "99999",
-      postLink: "https://t.me/tanya_strelchuk_blog/99999",
+      postLink: `${telegramChannelUrl}/99999`,
     },
   });
   const catalogue = buildCatalogue([newPost]);
@@ -140,7 +142,7 @@ test("an outdated API map cannot restore a venue link rejected by the registry a
     telegramPost: {
       ...post().telegramPost,
       id: "174",
-      postLink: "https://t.me/tanya_strelchuk_blog/174",
+      postLink: `${telegramChannelUrl}/174`,
       images: [],
     },
   });
@@ -200,4 +202,52 @@ test("missing or unsafe map links stay absent; Russian place counts agree", () =
     "21 место",
     "22 места",
   ]);
+});
+
+test("Telegram originals keep their message numbers on the current channel", () => {
+  const { publications } = buildCatalogue();
+  const telegram = publications.filter((item) => item.platform === "Telegram");
+  assert.ok(telegram.length);
+  for (const item of telegram) {
+    assert.equal(
+      item.url,
+      `${telegramChannelUrl}/${item.id.replace(/^telegram-/, "")}`,
+    );
+  }
+});
+
+test("stored Telegram links match the renamed channel before catalogue merging", () => {
+  const source = post();
+  const readLink = (postLink: string) =>
+    telegramPostSchema.parse({
+      ...source.telegramPost,
+      date: source.telegramPost.date.toISOString(),
+      postLink,
+    }).postLink;
+  const previous = "https://t.me/tanya_strelchuk_blog";
+  const postLink = readLink(`${previous}/270`);
+  assert.equal(postLink, `${telegramChannelUrl}/270`);
+  assert.equal(
+    readLink(`${previous}/270?single#media`),
+    `${postLink}?single#media`,
+  );
+  for (const url of [
+    postLink,
+    `${previous}_other/270`,
+    "https://dzen.ru/tanya_strelchuk_blog",
+    "https://t.me/another/270",
+  ]) {
+    assert.equal(readLink(url), url);
+  }
+  const merged = buildCatalogue([
+    {
+      ...source,
+      telegramPost: { ...source.telegramPost, postLink },
+    },
+  ]);
+  assert.equal(merged.places.length, buildCatalogue().places.length);
+  assert.equal(
+    merged.publications.filter((item) => item.url === postLink).length,
+    1,
+  );
 });

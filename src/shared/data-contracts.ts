@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { currentTelegramPostLink } from './telegram-channel';
 
 export const idSchema = z.string().min(1).max(200);
 export const assetPathSchema = z.string().regex(/^\/images\/[a-zA-Z0-9_./-]+$/)
@@ -8,7 +9,7 @@ export const imageSchema = z.object({
 });
 export const categorySchema = z.object({ id: idSchema, name: z.string() });
 export const telegramPostSchema = z.object({
-  id: idSchema, text: z.string(), date: z.string().datetime(), postLink: z.string(),
+  id: idSchema, text: z.string(), date: z.string().datetime(), postLink: z.string().transform(currentTelegramPostLink),
   images: z.array(imageSchema),
 });
 export const postSchema = z.object({

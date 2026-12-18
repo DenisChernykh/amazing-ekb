@@ -3,7 +3,7 @@ import {eyebrow,avatar,heading,markCity,textLink,primary,control,small,tag,compa
 import {lines} from './reader.js';
 import {shell,patchLink} from './library.js';
 
-const channel='https://t.me/tanya_strelchuk_blog';
+const channel='https://t.me/tanya_strelchuk_blog_ekb';
 export function about(){
  const source=post['telegram-288'];
  const quote=lines(source).find(t=>t.includes('подругой Надей'));

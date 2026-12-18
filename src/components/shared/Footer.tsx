@@ -1,3 +1,4 @@
+import { telegramChannelUrl } from "@/shared/telegram-channel";
 import Link from "next/link";
 import { containerClass } from "@/components/catalogue/primitives";
 import { cn } from "@/lib/utils";
@@ -33,7 +34,7 @@ export default function Footer() {
           </Link>
         </nav>
         <a
-          href="https://t.me/tanya_strelchuk_blog"
+          href={telegramChannelUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="text-muted-foreground hover:text-guide-link text-xs"

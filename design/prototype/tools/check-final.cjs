@@ -369,7 +369,7 @@ async function exercise(browser,w,h){
   assert.equal(await p.locator('.reading-bar,.at-place').count(),0);
   assert.match(await content('main h1'),/823/);assert.match(await content('.original'),/0:59/);
   assert.doesNotMatch(await content('main'),/требуется прослушивание/);
-  await next('.original');assert.equal((await p.evaluate(()=>window.handoff)).url,'https://t.me/tanya_strelchuk_blog/823');
+  await next('.original');assert.equal((await p.evaluate(()=>window.handoff)).url,'https://t.me/tanya_strelchuk_blog_ekb/823');
   const verifyCount=async()=>{const s=await state(),n=s.later.length+s.saved.length;
    assert.deepEqual(await p.locator('.main-nav .saved-count').evaluateAll(xs=>xs.map(e=>e.hidden?'':e.textContent)),[0,1].map(()=>n?String(n):''));
   };
