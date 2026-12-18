@@ -117,6 +117,8 @@ export const type=p=>cat[p.categorySlugs[0]].title;
 export const imageAt=(p,n)=>p?.images?.[n]||p?.cover||null;
 export const asset=source=>url('assets/brand/'+source+'.webp');
 const publicBase="https://raw.githubusercontent.com/DenisChernykh/amazing-ekb/463713328ef5b1f823c8b32dbe2381ed4dcd5d67/";
+const telegramName='tanya_strelchuk_blog_ekb';
+export const channel='https://t.me/'+telegramName;
 export const src=source=>typeof source==='string'&&/^\/(guide|images)\/[\w./-]+$/i.test(source)?publicBase+"public"+source:"";
 const readPublished=async key=>{
  const response=await fetch(publicBase+'src/'+key+'.json',{credentials:'omit'});
@@ -143,6 +145,11 @@ export async function load(){
  const [published,categories,collections,publications,quiz]=await Promise.all([
   ...['places','categories','collections','publications'].map(name=>readPublished('content/catalogue/'+name)),readPublished('app/quiz/data')
  ]);
+ // The pinned catalogue predates the channel rename. Keep its post numbers and other platforms.
+ for(const item of publications){
+  if(item.platform==='Telegram')item.url=item.url.replace(/^https:\/\/t\.me\/tanya_strelchuk_blog\/(?=\d+$)/,channel+'/');
+  item.title=item.title.replace(/@tanya_strelchuk_blog\b/g,'@'+telegramName);
+ }
  db={places:published.map(({slug,title,categorySlugs,description,publicationIds,images,cover,mapsUrl})=>({slug,title,categorySlugs,description,publicationIds,images,cover,mapsUrl})),categories,collections,publications,quiz:quiz.questions};
  texts=Object.create(null);
  ({places,categories:cats,collections:sets,publications:posts}=db);

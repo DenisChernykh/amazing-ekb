@@ -1,9 +1,8 @@
-import {db,esc,btn,el,link,icon,asset,external,post,places,place,posts,photo,imageAt,hrefFor,locationOf,two,count,pubCount,nums,cat} from '../assets/core.js';
+import {db,esc,btn,el,link,icon,asset,external,post,places,place,posts,photo,imageAt,hrefFor,locationOf,two,count,pubCount,nums,cat,channel} from '../assets/core.js';
 import {eyebrow,avatar,heading,markCity,textLink,primary,control,small,tag,compactPlace,meta} from './ui.js';
 import {lines} from './reader.js';
 import {shell,patchLink} from './library.js';
 
-const channel='https://t.me/tanya_strelchuk_blog';
 export function about(){
  const source=post['telegram-288'];
  const quote=lines(source).find(t=>t.includes('подругой Надей'));
