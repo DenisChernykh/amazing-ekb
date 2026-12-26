@@ -1,0 +1,72 @@
+#board{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:min(9.7vw,194px);gap:9px;padding:9px;background:#252525}
+.pin{display:block;min-height:0;position:relative;overflow:hidden;grid-area:span 2/span 3}
+.pin.p1,.pin.p5{grid-column:span 5}.pin.p6{grid-column:span 6}
+.pin.p4,.pin.p3{grid-column:span 4}
+.pin.p2,.pin.p9{grid-column:span 2}
+.pin.p0{grid-column:span 3}
+.pin.p7{grid-column:span 3}
+.pin.p8{grid-column:span 2}
+.pin img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .36s var(--ease)}
+.pin span{position:absolute;left:8px;top:8px;background:var(--paper);font:580 13px/31px var(--mono);width:36px;text-align:center}
+.pin:hover img{transform:scale(1.035)}
+.pin:hover span{background:var(--accent);color:white}
+.pin:focus-visible{outline-color:white;z-index:2}
+.key{margin:14px 0 22px;display:grid;grid-template-columns:repeat(5,1fr);column-gap:18px}
+.key a{display:flex;gap:12px;align-items:baseline;padding:11px 0;font-weight:540;min-height:44px;line-height:1.3;border-bottom:1px solid var(--rule);font-size:clamp(15px,1.16vw,20px)}
+.key a:hover,.case summary:hover{color:var(--accent)}
+.key span{color:var(--accent);font:500 13px var(--mono)}
+.d-actions{gap:4px 32px}
+.case{display:grid;grid-template-columns:1fr 1.94fr;gap:24px clamp(24px,3.4vw,68px);margin-bottom:var(--space);padding-top:24px;border-top:1px solid var(--rule)}
+.intro h3{font-size:clamp(34px,4vw,68px);letter-spacing:-.057em;line-height:1.02;margin:18px 0;font-weight:550}
+.intro .d-actions{margin-top:15px}
+.case figure{min-width:0;align-self:start;grid-column:2;grid-row:1/3;display:grid;align-items:center;gap:clamp(14px,2vw,36px);background:#e7e7de;padding:clamp(18px,2.5vw,52px);position:sticky;top:18px}
+.case .pair{grid-template-columns:minmax(0,3fr) minmax(0,1fr)}
+.case .duet,.case .phones{grid-template-columns:1fr 1fr}
+.case .phones{padding-inline:11%}
+.case figcaption{grid-column:1/-1;color:var(--slate);font-size:14px;text-align:right}
+.art{width:100%;position:relative;cursor:zoom-in}
+.art img{width:100%;height:auto}
+.art i{position:absolute;bottom:7px;right:7px;background:var(--ink);color:white;display:grid;place-items:center;height:38px;width:38px;border-radius:50%}
+.art:hover i{background:var(--accent)}
+.notes{display:grid;align-content:start;gap:24px;max-width:64ch;letter-spacing:-.016em;font-size:clamp(16px,1.24vw,23px)}
+.notes h4{font-weight:640;letter-spacing:-.03em}
+.art-result h4{color:var(--accent)}
+.notes p{margin-top:7px}
+.notes .doc-link{margin-top:8px}
+.notes details{border-top:1px solid var(--rule)}
+.notes summary{padding-block:12px;min-height:44px;font-size:.92em;font-weight:560}
+.notes details p{font-size:.92em;color:#444}
+.sketches,.artwork{display:grid;gap:var(--d-gap);grid-template-columns:repeat(5,1fr);align-items:start;margin-bottom:28px}
+.sketch{display:block;width:100%;cursor:zoom-in}
+.sketch img{width:100%;aspect-ratio:9/18;object-fit:contain;background:#eeeee7}
+.artwork{grid-template-columns:2fr 1fr 1fr}
+.artwork img{height:min(19vw,340px);background:#f2ecdd;padding:6%;width:100%;object-fit:contain}
+.sketches figcaption,.artwork figcaption{margin-top:9px}
+@media(max-width:950px){
+ .key{grid-template-columns:repeat(3,1fr)}
+ .case{grid-template-columns:1fr 1.65fr}
+ .case figure{grid-row:1;position:static}
+ .notes{grid-column:1/-1;grid-template-columns:1fr 1fr;max-width:100%}
+ .notes details{grid-column:1/-1}
+ .sketches{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:680px){
+ #board{padding:5px;gap:5px;grid-template-columns:repeat(6,1fr);grid-auto-rows:18vw}
+ #board .pin{grid-column:span 3}
+ #board .p1,#board .p4,#board .p6,#board .p3{grid-column:span 4}
+ #board .p2,#board .p0,#board .p8,#board .p9{grid-column:span 2}
+ .pin span{font-size:12px;width:27px;line-height:24px;left:2px;top:2px}
+ .key,.sketches,.artwork{grid-template-columns:1fr 1fr}
+ .key a{font-size:14px;gap:6px}
+ .case{display:flex;flex-direction:column;gap:16px;padding-top:16px}
+ .case figure{width:100%;padding:14px;gap:9px}
+ .case figcaption{font-size:13px}
+ .case .phones{padding-inline:14%}
+ .art i{width:30px;height:30px}
+ .intro h3{margin:10px 0}
+ .intro .d-actions{margin-top:4px}
+ .notes{grid-template-columns:1fr;gap:20px}
+ .artwork figure:first-child{grid-column:1/-1}
+ .artwork img{height:38vw}
+ .sketches .doc-link,.artwork .doc-link{font-size:14px;gap:5px}
+}

@@ -1,0 +1,70 @@
+/* Shared touch and contrast rules for the five independent builds. */
+.guide button,.guide a{touch-action:manipulation}
+.guide button:focus-visible,.guide a:focus-visible{outline-color:var(--focus)}
+@media(max-width:900px){.typing .bottom{display:none}}
+@media(forced-colors:active){.guide [aria-pressed=true]{border:2px solid Highlight}}
+.pick-index{display:flex;align-items:center;gap:5px clamp(16px,2.8vw,42px);flex-wrap:wrap;min-height:44px;margin:-7px 0 var(--gutter)}
+.pick-index button{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:575;color:var(--accent);font-size:var(--medium);text-align:left}
+.pick-index i{font:500 var(--small) var(--mono);letter-spacing:-.055em;color:var(--muted)}
+.pick-index button:hover{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:901px){
+ .letter-title:has(+.pick-index){margin-bottom:14px}
+ .letter-title+.pick-index{margin-bottom:16px}
+}
+@media(max-width:900px){
+ .pick-index{margin:-4px 0 14px;gap:0 20px}
+ .pick-index button{font-size:14px;gap:5px}
+ .pick-index i{font-size:12px}
+ .letter-title:has(+.pick-index){margin-bottom:5px}
+ .letter-title+.pick-index{margin:1px 0 10px}
+}
+@media(max-width:570px){
+ .pick-index{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px}
+ .pick-index button{display:grid;align-content:start;gap:4px;padding-block:6px;font-size:14px;letter-spacing:-.022em;line-height:1.18}
+ .pick-index i{min-height:16px}
+}
+.guide .saved-quote blockquote{white-space:pre-line}
+.guide .price-context{display:block;color:inherit;font:560 var(--small)/1.36 var(--body);letter-spacing:-.012em;margin-block:9px 8px}
+.guide .source-strip{order:-1;flex:1 0 100%;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;font:490 max(12px,var(--small))/1.35 var(--body);letter-spacing:-.015em;min-height:24px;margin:0;padding:3px 0}
+.guide .source-strip span{white-space:nowrap}
+.guide .source-strip a{min-width:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.guide .reading-bar:has(.source-strip){display:flex;flex-wrap:wrap;row-gap:0}
+@media(max-height:495px){.guide .reading-bar:has(.source-strip){position:static}}
+
+/* The export sheet lives inside the existing, history-aware dialog. */
+.guide .mode-share-invite .delivery-tabs{display:grid;grid-template-columns:1fr 1fr;flex:none;margin:6px var(--inset) 0;border-bottom:1px solid var(--rule)}
+.delivery-tabs button,.delivery-tip .paper-link{display:flex;align-items:center;gap:7px;min-height:44px;font:550 15px/1.18 var(--body);letter-spacing:-.019em}
+.delivery-tabs button{justify-content:center;color:var(--muted);border-bottom:3px solid transparent;min-height:48px}
+.delivery-tabs button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.guide .mode-share-invite .sheet-page{padding-block:15px}
+.mode-share-invite .sheet-page:focus-visible{outline-offset:-4px}
+.delivery-text .sheet-label{margin:0}
+.delivery-tip{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:11px}
+.delivery-tip p,.art-caption{font:480 14px/1.31 var(--body);color:var(--muted);letter-spacing:-.012em}
+.delivery-tip .paper-link{flex:none;font-size:14px;gap:5px;min-height:44px}
+.mode-share-invite .delivery-text textarea{height:clamp(114px,24svh,260px);min-height:96px;resize:vertical}
+.guide .mode-share-invite .sheet-foot{gap:10px;justify-content:center}
+.guide .mode-share-invite .sheet-foot :is(.primary,.secondary){flex:1 0 auto;justify-content:center;gap:7px}
+.guide .mode-share-invite .sheet-foot .art-save{flex:auto}
+.art-frame{position:relative;width:min(100%,max(212px,calc((95dvh - 300px) * .8)));aspect-ratio:4/5;margin:0 auto 11px;background:var(--surface);box-shadow:0 0 0 1px #31252022,0 3px 10px #20120e1f}
+.art-frame canvas{display:block;width:100%;height:auto}
+.art-frame p{position:absolute;inset:20px;display:grid;align-items:center;justify-items:center;color:var(--ink)}
+.art-caption{text-align:center}
+@media(max-width:460px){
+ .guide .mode-share-invite .sheet-page{padding-block:11px}
+ .delivery-tabs button{font-size:14px;min-height:45px;gap:5px}
+ .delivery-tip{display:block}
+ .delivery-tip p,.art-caption{font-size:13px}
+ .guide .mode-share-invite .sheet-foot :is(.primary,.secondary){font-size:15px;padding-inline:9px}
+ .art-frame{width:min(100%,max(192px,calc((100dvh - 278px) * .8)))}
+}
+@media(max-width:360px){
+ .guide .mode-share-invite .sheet-foot :is(.primary,.secondary){font-size:14px;padding-inline:8px}
+ .delivery-tabs button{font-size:13px}
+ .delivery-tip p,.art-caption{font-size:12px}
+}
+@media(max-height:470px){
+ .guide .mode-share-invite .delivery-tabs{margin-top:0}
+ .delivery-tabs button{min-height:37px}
+ .guide .mode-share-invite .sheet-foot{padding-block:4px}
+}

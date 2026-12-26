@@ -1,0 +1,117 @@
+{
+  "date": "2026-10-23",
+  "screens": [
+    {
+      "id": "iLf1d",
+      "file": "design/exports/01-home-desktop.png",
+      "width": 1440,
+      "height": 3660,
+      "bytes": 2452921
+    },
+    {
+      "id": "U76QEV",
+      "file": "design/exports/01-home-mobile.png",
+      "width": 390,
+      "height": 5000,
+      "bytes": 1464900
+    },
+    {
+      "id": "eIg7x",
+      "file": "design/exports/02-categories-desktop.png",
+      "width": 1440,
+      "height": 2933,
+      "bytes": 1139637
+    },
+    {
+      "id": "yB4eI",
+      "file": "design/exports/02-categories-mobile.png",
+      "width": 390,
+      "height": 3726,
+      "bytes": 690958
+    },
+    {
+      "id": "xfnWA",
+      "file": "design/exports/03-category-desktop.png",
+      "width": 1440,
+      "height": 2131,
+      "bytes": 1470652
+    },
+    {
+      "id": "JiO1J",
+      "file": "design/exports/03-category-mobile.png",
+      "width": 390,
+      "height": 2600,
+      "bytes": 758599
+    },
+    {
+      "id": "V4NbI6",
+      "file": "design/exports/04-collections-desktop.png",
+      "width": 1440,
+      "height": 1937,
+      "bytes": 1397005
+    },
+    {
+      "id": "N4hCQi",
+      "file": "design/exports/04-collections-mobile.png",
+      "width": 390,
+      "height": 2440,
+      "bytes": 774530
+    },
+    {
+      "id": "q15nFY",
+      "file": "design/exports/05-collection-desktop.png",
+      "width": 1440,
+      "height": 1910,
+      "bytes": 1513196
+    },
+    {
+      "id": "i1kuz",
+      "file": "design/exports/05-collection-mobile.png",
+      "width": 390,
+      "height": 2567,
+      "bytes": 796241
+    },
+    {
+      "id": "MPEnK",
+      "file": "design/exports/06-place-desktop.png",
+      "width": 1440,
+      "height": 2809,
+      "bytes": 1276633
+    },
+    {
+      "id": "c8pgJ",
+      "file": "design/exports/06-place-mobile.png",
+      "width": 390,
+      "height": 2975,
+      "bytes": 554046
+    },
+    {
+      "id": "c4IcKZ",
+      "file": "design/exports/07-typography.png",
+      "width": 1440,
+      "height": 561,
+      "bytes": 53075
+    },
+    {
+      "id": "lcWop",
+      "file": "design/exports/08-states.png",
+      "width": 1440,
+      "height": 786,
+      "bytes": 63833
+    },
+    {
+      "id": "iFKgf",
+      "file": "design/exports/09-preview.png",
+      "width": 1440,
+      "height": 706,
+      "bytes": 613837
+    }
+  ],
+  "penLayoutProblems": [],
+  "font": {
+    "family": "Didact Gothic",
+    "russianLetterCount": 66,
+    "missingLetters": []
+  },
+  "applicationCodeChanged": false
+}

@@ -1,0 +1,1753 @@
+[
+ {
+  "width": 390,
+  "height": 844,
+  "taggedRules": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "axe": "4.10.3",
+  "engine": "156.0.8078.4",
+  "errors": [],
+  "report": [
+   {
+    "page": "",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 7,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shelf > a:nth-child(1) > p"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       },
+       {
+        "target": [
+         ".shelf > a:nth-child(2) > p"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       },
+       {
+        "target": [
+         "a:nth-child(3) > .concept-name > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/",
+    "passRules": 27,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 5,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "a[aria-label=\"Открыть «Городской журнал»\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       },
+       {
+        "target": [
+         "a[aria-label=\"Открыть «Указатель»\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       },
+       {
+        "target": [
+         "a[aria-label=\"Открыть «Ещё идея»\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "design-system/",
+    "passRules": 27,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 4,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "span[aria-live=\"polite\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       },
+       {
+        "target": [
+         ".seal-caption > small"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         ".seal-caption > strong"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "references/",
+    "passRules": 24,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "research/",
+    "passRules": 34,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "gallery/",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "verification/",
+    "passRules": 30,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "concepts/01/",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".main-shot > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/01/#place/sanduny-ural",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/02/",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 2,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".brand"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+       },
+       {
+        "target": [
+         ".brand > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/02/#place/sanduny-ural",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".mobile-pic > .shot[aria-label=\"Открыть фото Сандуны Урал\"][title=\"Открыть фото Сандуны Урал\"] > .shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/03/",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 2,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-mobile > header > .brand[href$=\"#home\"][aria-label=\"Amazing EKB — главная\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       },
+       {
+        "target": [
+         ".top-mobile > header > .brand[href$=\"#home\"][aria-label=\"Amazing EKB — главная\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/03/#place/sanduny-ural",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/04/",
+    "passRules": 27,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "button[data-word=\"люстра\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/04/#place/sanduny-ural",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/05/",
+    "passRules": 21,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "concepts/05/#place/sanduny-ural",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#home",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "a[href$=\"#place/gussi\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#catalog",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#catalog/all",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#category/baths",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#collections",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#collection/utro-bez-speshki",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#place/sanduny-ural",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "span[aria-live=\"polite\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#place/donna-olivia",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-823",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 3,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".seal-caption > small"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         "strong"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         ".platform"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#post/dzen-aSm65JjKb2jWhxpF",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 3,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".seal-caption > small"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         "strong"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         ".platform"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#archive?format=later",
+    "passRules": 26,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-270",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".type-control"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-270!reading",
+    "passRules": 15,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-270?q=пихта!jump",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".type-control"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-791?pen=1",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 2,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".type-control"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         "button[data-act=\"pen\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#search",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#search?q=пихта",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#search?q=вафли&part=posts",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#search?q=нигденет",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#archive",
+    "passRules": 26,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#ideas",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#plan",
+    "passRules": 25,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/sanduny-ural?preview=1&refs=telegram-270.9",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/engels?refs=telegram-791.2",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/engels,sky,gussi?pick=sky",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#map",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".pin-caption > div:nth-child(1) > .eyebrow"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my/quotes",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my/lists",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my/recent",
+    "passRules": 25,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#list/ex-slow?edit=1",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".bottom > a[href$=\"#my\"][aria-current=\"page\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#about",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#quiz",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#place/engels!memo",
+    "passRules": 16,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 2,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "#memo"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+       },
+       {
+        "target": [
+         ".sheet-hint"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#place/sanduny-ural!gallery",
+    "passRules": 18,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/engels,sky,gussi?preview=1&refs=telegram-791!choose-quote",
+    "passRules": 20,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".phrase-tools > p"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/sanduny-ural?preview=1&refs=telegram-270.9!choose-quote!whole",
+    "passRules": 20,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".phrase-tools > p"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#catalog/all!filters",
+    "passRules": 16,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#list/ex-slow!add-places",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   }
+  ]
+ },
+ {
+  "width": 1440,
+  "height": 960,
+  "taggedRules": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "axe": "4.10.3",
+  "engine": "156.0.8078.4",
+  "errors": [],
+  "report": [
+   {
+    "page": "",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "concepts/",
+    "passRules": 27,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "design-system/",
+    "passRules": 28,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 4,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "span[aria-live=\"polite\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       },
+       {
+        "target": [
+         ".seal-caption > small"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         ".seal-caption > strong"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "references/",
+    "passRules": 24,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "research/",
+    "passRules": 33,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "gallery/",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "verification/",
+    "passRules": 30,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "concepts/01/",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".main-shot > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/01/#place/sanduny-ural",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/02/",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 2,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".brand"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+       },
+       {
+        "target": [
+         ".brand > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/02/#place/sanduny-ural",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".desktop-pic > .shot[aria-label=\"Открыть фото Сандуны Урал\"][title=\"Открыть фото Сандуны Урал\"] > .shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/03/",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "concepts/03/#place/sanduny-ural",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/04/",
+    "passRules": 26,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "concepts/04/#place/sanduny-ural",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "concepts/05/",
+    "passRules": 21,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "concepts/05/#place/sanduny-ural",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".shot-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#home",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "a[href$=\"#place/gussi\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#catalog",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#catalog/all",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#category/baths",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#collections",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#collection/utro-bez-speshki",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#place/sanduny-ural",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "span[aria-live=\"polite\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#place/donna-olivia",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-823",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 3,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".seal-caption > small"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         "strong"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         ".platform"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#post/dzen-aSm65JjKb2jWhxpF",
+    "passRules": 23,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 3,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".seal-caption > small"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         "strong"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         ".platform"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#archive?format=later",
+    "passRules": 26,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-270",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".type-control"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-270!reading",
+    "passRules": 15,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".read-preview > .prose[data-size=\"normal\"][data-face=\"plain\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-270?q=пихта!jump",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 2,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".type-control"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         "button[data-act=\"jump\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#post/telegram-791?pen=1",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 2,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".type-control"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         "button[data-act=\"pen\"]"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#search",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#search?q=пихта",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#search?q=вафли&part=posts",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#search?q=нигденет",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#archive",
+    "passRules": 26,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#ideas",
+    "passRules": 25,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#plan",
+    "passRules": 25,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 3,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       },
+       {
+        "target": [
+         ".stub[aria-label=\"Убрать из приглашения · Engels\"][title=\"Убрать из приглашения · Engels\"] > .stub-caption"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+       },
+       {
+        "target": [
+         ".stub[data-slug=\"pankoff-bakery\"][data-act=\"propose\"] > .stub-caption"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/sanduny-ural?preview=1&refs=telegram-270.9",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/engels?refs=telegram-791.2",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/engels,sky,gussi?pick=sky",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#map",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 7,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "button[data-key=\"t1\"][data-act=\"at-point\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       },
+       {
+        "target": [
+         "button[data-key=\"t2\"][data-act=\"at-point\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       },
+       {
+        "target": [
+         "button[data-key=\"t3\"][data-act=\"at-point\"] > span"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my/quotes",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my/lists",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#my/recent",
+    "passRules": 25,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#list/ex-slow?edit=1",
+    "passRules": 22,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         ".top-nav > a[href$=\"#my\"][aria-current=\"page\"] > .saved-count"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#about",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#quiz",
+    "passRules": 23,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#place/engels!memo",
+    "passRules": 16,
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "count": 1,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "samples": [
+       {
+        "target": [
+         "#memo"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+       }
+      ]
+     }
+    ],
+    "violations": []
+   },
+   {
+    "page": "final/#place/sanduny-ural!gallery",
+    "passRules": 17,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/engels,sky,gussi?preview=1&refs=telegram-791!choose-quote",
+    "passRules": 20,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#invite/sanduny-ural?preview=1&refs=telegram-270.9!choose-quote!whole",
+    "passRules": 20,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#catalog/all!filters",
+    "passRules": 16,
+    "incomplete": [],
+    "violations": []
+   },
+   {
+    "page": "final/#list/ex-slow!add-places",
+    "passRules": 22,
+    "incomplete": [],
+    "violations": []
+   }
+  ]
+ }
+]

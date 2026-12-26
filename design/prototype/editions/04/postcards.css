@@ -1,0 +1,195 @@
+/* Фотоприглашения */
+.guide .plan-page,.guide .invite-page{margin:var(--neg-fold) auto 0;max-width:1550px}
+.guide .invite-grid{max-width:none;grid-template-columns:minmax(0,1fr) minmax(0,1.03fr);gap:32px clamp(42px,6.1vw,120px)}
+.invite-title .eyebrow,.letter-title .eyebrow{font-size:var(--small);color:var(--accent)}
+.guide .invite-title h1,.guide .letter-title h1{font:660 clamp(55px,5.65vw,104px)/1 var(--hand);letter-spacing:-.045em;transform:rotate(-1.8deg);margin:15px 0 20px;max-width:100%;width:fit-content}
+.guide :is(.letter-title,.invite-title) h1 em{font:inherit;letter-spacing:inherit}
+.neg-plane{display:block;color:var(--accent);pointer-events:none;width:clamp(84px,11vw,220px)}
+.invite-title .neg-plane{position:absolute;right:0;top:2%;width:27%;max-width:182px}
+.letter-title>div:first-child{position:relative}
+.letter-title .neg-plane{position:absolute;top:24px;left:min(70%,510px)}
+.invite-grid .ticket{padding:12px 25px 22px;border:none;background:var(--prints);box-shadow:var(--shadow)}
+.ticket>.ticket-roll{gap:10px}
+.ticket .ticket-top{margin-bottom:9px}
+.ticket .stub{aspect-ratio:.8}
+.ticket .vacant{background:var(--paper);border:1px dashed var(--binding)}
+.ticket .stub-caption{font-weight:510}
+.ticket .ticket-actions{margin-top:22px}
+.invite-grid .proposal-panel{display:flex;flex-direction:column;gap:0}
+.invite-grid .proposal-body{font-style:italic;font-size:clamp(23px,1.85vw,35px)}
+.invite-grid .proposal{padding-block:13px}
+.proposal .tiny-pic{background:#fff;border:4px solid white;box-shadow:0 2px 8px #2713430e}
+.invite-grid .proposal .mini[aria-pressed=true]{background:var(--ink);color:var(--prints)}
+.neg-pick-section{min-width:0;margin-bottom:25px}
+.neg-pick-title{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}
+.guide .neg-pick-title h2{font:600 clamp(24px,2.1vw,38px)/1.05 var(--hand)}
+.neg-pick-roll{display:flex;gap:14px;overflow-x:auto;scrollbar-width:thin;padding:4px 4px 15px}
+.neg-pick{flex:0 0 clamp(109px,9.2vw,178px);padding:6px 6px 8px;background:white;position:relative;align-self:flex-start}
+.neg-pick .photo{aspect-ratio:1.14;height:auto}
+.neg-pick span{display:block;margin-top:7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-style:italic;font-weight:570;font-family:var(--serif)}
+.neg-pick i{position:absolute;top:10px;right:10px;display:grid;place-items:center;background:var(--ink);color:white;border-radius:50%;width:26px;height:26px}
+.neg-pick[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px}
+.neg-pick[aria-pressed=true] i{background:var(--accent)}
+.guide .letter-title{grid-template-columns:minmax(0,1fr) auto;align-items:center;padding-bottom:clamp(22px,2.6vw,42px);border-bottom:var(--edge);margin:0 0 var(--neg-fold)}
+.guide .letter-title p{max-width:57ch}
+.guide .letter-buttons{gap:12px}
+.guide .letter-buttons .primary{padding-inline:32px}
+.guide .choices{gap:clamp(20px,2vw,48px);align-items:start}
+.guide .choice{background:var(--prints);box-shadow:var(--shadow);border:0;padding:clamp(14px,1.3vw,26px) clamp(14px,1.3vw,26px) 0;position:relative}
+.choice>.reply-buttons{padding:10px 0;margin:0 0 14px;border-bottom:var(--edge)}
+.choice>.answer-box{margin:0 0 14px}
+.choice>.answer-box .primary{color:var(--ink);background:var(--paper)}
+.choice.chosen{outline:2px solid var(--accent);outline-offset:2px}
+.choice .choice-art{aspect-ratio:1.22}
+.choice .choice-art .choice-number{font:540 16px/1 var(--mono);color:var(--ink);width:38px;height:38px;background:white;top:10px;left:10px}
+.guide .choice h2{font:italic 590 clamp(29px,2.6vw,48px)/1.13 var(--serif);letter-spacing:-.04em;margin:6px 0 0}
+.guide .choice .cap{margin:18px 0 4px}
+.neg-photo-detail,.neg-art-nav{display:flex;justify-content:space-between;align-items:center;gap:5px}
+.neg-photo-detail{padding:7px 0 0;flex-wrap:wrap}
+.neg-art-title{font:610 clamp(20px,1.65vw,31px)/1.12 var(--hand);color:var(--accent);letter-spacing:-.018em}
+.neg-numbered{font:500 var(--small)/1.2 var(--mono);color:var(--muted)}
+.neg-art-nav{margin-right:-6px;min-height:44px;color:var(--ink);font-size:var(--small);font-variant-numeric:tabular-nums}
+.neg-art-nav .mini{border:1px solid var(--rule)}
+.neg-art-nav span{margin:0 4px}
+.neg-art-nav .mini:hover{background:var(--paper)}
+.guide .choice p{font-size:var(--medium);color:var(--muted)}
+.choice .mini-review{margin-top:14px}
+.guide .choice blockquote{font:italic 495 clamp(20px,1.53vw,30px)/1.38 var(--serif);letter-spacing:-.018em}
+.guide .x1{grid-template-columns:minmax(0,870px)}
+.guide .x1 .choice-art{aspect-ratio:1.67}
+.guide .x2{grid-template-columns:repeat(2,minmax(0,620px))}
+.guide .letter-end{margin-top:var(--neg-fold)}
+@media(min-width:901px) and (max-width:1140px){
+ .guide .invite-grid{gap:22px 38px}
+ .guide .choice{padding:12px 12px 0}
+ .choice>.reply-buttons .paper-link{font-size:14px;gap:5px}
+ .neg-art-nav{margin:4px 0 0}
+ .letter-title .neg-plane{width:96px}
+}
+@media(max-width:900px){
+ .guide .letter-title h1,.guide .invite-title h1{font-size:clamp(43px,9.6vw,63px);margin:6px 0 10px}
+ .guide .plan-page,.guide .invite-page{margin-top:18px}
+ .invite-grid .invite-title{padding:0 4px}
+ .invite-grid .invite-title p,.guide .letter-title p{font-size:16px;max-width:100%}
+ .invite-grid .neg-plane,.guide .letter-title .neg-plane{right:0;left:auto;width:23%;top:4px}
+ .invite-grid .ticket{padding:0 10px 11px;margin-top:18px;gap:3px 10px;top:var(--safeT)}
+ .ticket .ticket-top,.ticket .ticket-actions{margin:0}
+ .ticket .stub{aspect-ratio:.97}
+ .ticket .ticket-roll{gap:6px}
+ .ticket .ticket-actions{gap:5px}
+ .ticket .ticket-actions .primary{font-size:14px;padding:10px}
+ .neg-pick-section{margin-bottom:13px}.neg-pick-title{margin-bottom:1px}
+ .neg-pick-title .paper-link{font-size:14px}
+ .neg-pick-roll{gap:10px;padding-bottom:9px}
+ .neg-pick{padding:4px 4px 6px}
+ .neg-pick span{margin-top:4px}
+ .guide .letter-title{display:block;padding:0 0 12px;margin-bottom:19px}
+ .guide .letter-buttons{display:flex;flex-direction:row;align-items:center;gap:17px;margin-top:14px}
+ .guide .letter-buttons:empty{display:none}
+ .guide .letter-buttons .primary{padding-inline:17px}
+ .guide .choices{display:grid;grid-template-columns:minmax(0,610px);gap:24px;max-width:609px;margin:auto}
+ .guide .choice{padding:12px 12px 0}
+ .choice .choice-art,.guide .x1 .choice-art{aspect-ratio:1.42}
+ .neg-art-title{font-size:22px}
+ .neg-photo-detail{padding:6px 0 0}
+ .neg-art-nav{gap:4px;font-size:13px;margin:0}
+ .neg-art-nav .mini{width:42px;min-width:42px;min-height:42px}
+ .choice>.reply-buttons{padding-block:9px;margin:0 0 13px}
+ .choice>.reply-buttons .paper-link{font-size:14px;gap:5px}
+ .guide .choice h2{font-size:clamp(29px,6.5vw,43px)}
+}
+@media(max-width:370px){
+ .guide .letter-title .neg-plane,.invite-grid .neg-plane{width:20%}
+ .guide .letter-buttons{gap:9px;flex-wrap:wrap}
+ .guide .letter-buttons .paper-link{font-size:13px}
+ .guide .letter-buttons .primary{padding-inline:13px;font-size:14px}
+ .invite-grid .ticket{padding-inline:8px}
+ .ticket .ticket-actions .primary{font-size:13px;padding-inline:8px}
+ .ticket .ticket-actions .primary .ico{display:none}
+}
+.guide .invite-grid .invite-title{display:block}
+.guide .app-shell[data-page=invite] .page-content,.guide .app-shell[data-page=plan] .page-content{margin-top:var(--neg-fold)}
+@media(min-width:901px){
+ .guide .x1{grid-template-columns:minmax(0,1200px)}
+ .guide .x1 .choice{padding:30px 30px 12px 51%;min-height:425px}
+ .guide .x1 .choice .choice-art{position:absolute;inset:18px auto 18px 18px;width:calc(48% - 18px);height:calc(100% - 36px);max-height:650px;aspect-ratio:auto}
+ .guide .x1 .choice .reply-buttons{margin-bottom:14px}
+}
+@media(max-width:900px){
+ .guide .app-shell:is([data-page=invite],[data-page=plan]) .page-content{margin-top:18px}
+ .invite-grid .invite-title h1,.guide .letter-title .neg-plane{max-width:none}
+ .guide .letter-title .neg-plane,.invite-grid .invite-title .neg-plane{top:11px}
+ .guide :is(.invite-title,.letter-title) .eyebrow{font-size:12px}
+}
+
+/* Имена видны до первого большого отпечатка. Индекс остаётся рядом,
+   пока гость листает длинные фразы и выбирает место. */
+.neg-post-index{position:sticky;top:var(--safeT);z-index:4;display:flex;align-items:stretch;justify-content:flex-start;gap:0 17px;padding:7px 0 11px;background:var(--paper)}
+.neg-card-tab{min-height:44px;min-width:0;display:flex;gap:9px;align-items:center;border-bottom:1px solid var(--binding);padding:2px 7px 2px 0;text-align:left;color:var(--accent);font:540 var(--medium)/1.22 var(--body)}
+.neg-card-tab b{flex-shrink:0;white-space:nowrap;font:490 .85em var(--mono);color:var(--muted)}
+.neg-card-tab span{overflow-wrap:anywhere}
+.neg-card-tab .ico{flex-shrink:0}
+.neg-card-tab:hover{border-color:currentColor;background:var(--leaf)}
+.guide .invite-page:has(.neg-post-index) .letter-title{margin-bottom:0;padding-bottom:10px;border-bottom:none}
+.guide .choices .choice{padding-bottom:clamp(14px,1.55vw,28px)}
+.guide .choices .choice .reply-buttons button{min-height:44px}
+.guide .choices .choice .answer-box{padding-block:9px}
+.guide .choices .choice .mini-review>span{margin-top:12px}
+.guide .choices .choice .mini-review{margin-bottom:0}
+.guide .choices .choice .mini-review blockquote{white-space:pre-line}
+.guide .invite-page .aside-plan{margin-block:12px}
+@media(min-width:901px){
+ .guide .app-shell[data-page=invite] .page-content{margin-top:clamp(20px,3svh,42px)}
+ .guide .invite-page .letter-title h1{font-size:clamp(52px,min(6vw,7.8svh),94px);margin:6px 0 11px}
+ .guide .invite-page .letter-title .neg-plane{width:clamp(84px,10vw,170px);top:2px;left:min(68%,500px)}
+ .guide .invite-page .letter-title .letter-buttons{flex-direction:row;gap:18px}
+ .guide .invite-page .letter-title .letter-buttons .primary{padding-inline:22px}
+ .guide .invite-page .choice .cap{margin-top:13px}
+ .guide .invite-page .choice .reply-buttons{gap:8px}
+ .guide .invite-page .choices:not(.x1) .choice-art{max-height:clamp(165px,26svh,385px)}
+ .guide .invite-page .choices:not(.x1) .choice h2{font-size:clamp(27px,min(2.65vw,4.45svh),46px)}
+ .guide .invite-page .choice .neg-art-nav{margin-bottom:-4px}
+}
+@media(max-width:900px){
+ .guide .invite-page .choice-art{aspect-ratio:1.68;max-height:min(335px,32svh)}
+ .guide .invite-page .choice .cap{margin-top:10px}
+ .guide .invite-page .choice{margin-bottom:0}
+ .guide .invite-page .choice .reply-buttons{margin-top:0;padding-block:6px 10px}
+ .neg-post-index{padding:5px 0 10px;justify-content:flex-start;gap:10px}
+ .neg-card-tab{flex:auto;padding:2px 0;gap:6px;font-size:15px;justify-content:center}
+ .neg-card-tab .ico{width:14px}
+ .neg-art-title{font-size:21px}
+ .guide .invite-page .letter-title h1{margin-bottom:4px}
+ .guide .invite-page .letter-title p{margin-top:5px}
+ .guide .invite-page:has(.neg-post-index) .letter-title{padding-bottom:0}
+ .guide .invite-page .letter-buttons{margin:8px 0 3px}
+}
+@media(max-width:490px){
+ .neg-post-index{gap:7px}
+ .neg-card-tab{font-size:14px}
+ .neg-card-tab b{font-size:12px}
+ .neg-post-index:has(>:nth-child(3)) .neg-card-tab :is(.ico,b){display:none}
+}
+@media(max-width:370px){
+ .neg-card-tab{font-size:13px}
+ .neg-card-tab b{font-size:11px}
+ .guide .invite-page .choice-art{aspect-ratio:1.83}
+ .guide .invite-page .choice .neg-art-title{font-size:19px}
+}
+@media(max-height:415px){.neg-post-index{position:static}}
+@media(min-width:901px){
+ .guide .invite-page .choices:has(.neg-art-nav) .neg-photo-detail{min-height:48px}
+}
+@media(max-width:600px) and (max-height:650px){
+ .guide .app-shell[data-page=invite] .page-content,.guide .invite-page{margin-top:9px}
+ .guide .invite-page .letter-title h1{font-size:36px;margin:3px 0}
+ .guide .invite-page .letter-title p{font-size:15px;margin:3px 0}
+ .guide .invite-page .letter-title .neg-plane{top:9px}
+ .neg-post-index{padding-block:0 6px}
+ .guide .invite-page .choice{padding:9px 9px 13px}
+ .guide .invite-page .choice .cap{margin-top:5px}
+ .guide .invite-page .choice h2{margin-top:3px;font-size:26px}
+ .guide .invite-page .choices:not(.x1) .choice-art{height:24svh;max-height:148px;aspect-ratio:auto}
+ .guide .invite-page .choice .neg-photo-detail{padding-top:2px}
+ .guide .invite-page .choice .reply-buttons{padding-top:3px}
+}

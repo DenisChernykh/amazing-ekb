@@ -1,71 +1,93 @@
-# Amazing EKB — места Екатеринбурга в одном каталоге
+# Amazing EKB — Telegram Mini App
 
-Веб-приложение помогает выбрать, куда сходить в Екатеринбурге. В нём собраны места с фотографиями, описаниями, категориями, информацией о стоимости и ссылками на карту и публикации в Telegram.
+[Открыть каталог](https://amazing-ekb.vercel.app) · [Интерактивный гид](https://denischernykh.github.io/amazing-ekb/) · [Макеты и прототип](design/README.md)
 
-Каталог можно открыть в браузере или внутри Telegram как Mini App. Читателю проще найти подходящее место по категории и посмотреть его карточку.
+Приложение помогает выбрать место в Екатеринбурге, посмотреть фотографии и перейти к авторскому обзору. Каталог доступен без регистрации. Вход через Telegram позволяет работать с профилем и открывает редакторам управление содержимым.
 
-[Открыть сайт](https://amazing-ekb.vercel.app/)
+| Каталог | Содержимое |
+| --- | --- |
+| [src](src) | Приложение Next.js, карточки мест, авторизация и переходы к публикациям |
+| [cloudflare](cloudflare) | API, миграции D1 и список фотографий с контрольными суммами |
+| [scripts](scripts) | Импорт из Telegram и проверка изображений |
+| [tests](tests) | Проверки каталога, входа через Telegram, API и ссылок |
+| [design](design) | Редактируемый макет Pencil, экспорт экранов и интерактивные прототипы |
 
-## Что можно делать
+Версия в `main` включает переход на Cloudflare. Публикация гида из `gh-pages` ведётся отдельно. Рабочие ключи, сессии Telegram и данные пользователей не входят в файлы текущей версии. Для локального запуска заполните переменные на основе примеров.
 
-- **Просматривать каталог:** выбирать категорию и открывать карточки мест.
-- **Смотреть фотографии:** листать галерею, читать описание и переходить к исходной публикации.
-- **Планировать посещение:** посмотреть указанную стоимость и открыть место на карте.
-- **Использовать Telegram:** открывать приложение внутри мессенджера; приложение получает данные входа через интеграцию с Telegram.
-- **Вести каталог:** администратор добавляет место, связывает его с публикацией, выбирает категорию и главную фотографию.
-- **Переносить контент из канала:** служебные сценарии загружают публикации и фотографии, объединяют сообщения альбома и сохраняют их для каталога.
+## Architecture
 
-## Что я разработал
+Next.js on Vercel serves the app. A Cloudflare Worker provides the private data API,
+Cloudflare D1 stores the catalogue and profiles, and Workers Static Assets serves photos.
+The deployed app does not connect to Supabase or PostgreSQL.
 
-- **Пользовательский интерфейс на React и Next.js:** сетку карточек, фильтр категорий, страницу места и галерею фотографий с адаптацией под экран телефона.
-- **Формы управления контентом:** добавление карточки, проверку данных, выбор категории и обложки.
-- **Серверную часть:** получение и сохранение мест, категорий, публикаций, изображений и профилей пользователей.
-- **Интеграцию с Telegram:** вход внутри Mini App, загрузку материалов канала и связь карточки с исходной публикацией.
-- **Работу с фотографиями:** подготовку изображений из публикаций, сохранение файлов и выбор главного изображения.
-- **Структуру приложения:** отделил интерфейс и серверные действия от правил работы с карточками и доступа к базе. Сценарии создания и получения места можно читать отдельно от деталей Next.js и Prisma.
+## Development
 
-## Как устроен каталог
-
-У карточки места есть собственные поля: название, категория, стоимость и ссылка на карту. Она связана с исходной Telegram-публикацией, её текстом и фотографиями.
-
-Такое разделение позволяет использовать материалы канала в каталоге и дополнять их структурированной информацией. Фильтрация работает по категориям, а ссылка на публикацию сохраняет путь к полному материалу.
-
-## Технологии и их задачи
-
-Технологии версии в этой ветке:
-
-| Технология                             | Для чего используется                                                       |
-| -------------------------------------- | --------------------------------------------------------------------------- |
-| **React и TypeScript**                 | Карточки, фильтры, формы и интерактивные элементы.                          |
-| **Next.js**                            | Страницы приложения, серверная загрузка данных, API и действия форм.        |
-| **Tailwind CSS и Radix UI**            | Стили, адаптивная раскладка и элементы интерфейса.                          |
-| **Swiper**                             | Листание фотографий в галерее.                                              |
-| **React Hook Form и Zod**              | Управление формами и проверка данных перед сохранением.                     |
-| **PostgreSQL и Prisma**                | Хранение мест, категорий, публикаций, фотографий и профилей; миграции базы. |
-| **Telegram Mini Apps SDK**             | Интеграция приложения с окружением Telegram.                                |
-| **Telegram API и библиотека telegram** | Загрузка публикаций и фотографий канала.                                    |
-| **Supabase Storage**                   | Хранение изображений и получение ссылок для показа в приложении.            |
-
-## Где смотреть реализацию
-
-- [Страницы](src/app/) — каталог, карточка места и добавление контента.
-- [Компоненты](src/components/features/) — карточки, галерея, формы и вход.
-- [Сценарии работы](src/use-cases/) — получение, создание и обновление данных.
-- [Импорт и работа с файлами](src/services/) — Telegram-публикации и изображения.
-- [Модель данных](prisma/schema.prisma) · [Сценарии загрузки контента](prisma/seeds/).
-- [Правила устройства приложения](ARCHITECTURE_GUIDELINES.md).
-
-## Локальная разработка
-
-Используется pnpm. Для запуска нужны PostgreSQL с переменной `DATABASE_URL` и настройки используемых интеграций Telegram и Supabase. Локальные значения и секреты не добавляются в Git.
+Use Node.js 22+ and the pnpm version in `package.json`.
 
 ```sh
 pnpm install
+cp .env.example .env
+cp cloudflare/.dev.vars.example cloudflare/.dev.vars
+pnpm assets:from-repo
+pnpm cf:migrate:local
+pnpm cf:dev
+# In another terminal:
 pnpm dev
 ```
 
+Set matching `CLOUDFLARE_APP_TOKEN` / `APP_API_TOKEN` values in the two private files.
+Tokens and `JWT_SECRET` must contain at least 32 characters. The catalogue is public;
+Telegram login verifies signed `initData`. Every administrative write checks the current
+profile's `ADMIN` role in D1. Never expose service tokens in `NEXT_PUBLIC_*` variables.
+
 ```sh
+pnpm test
+pnpm types
+pnpm cf:check
+pnpm lint
 pnpm build
 ```
 
-Схема базы находится в [prisma/schema.prisma](prisma/schema.prisma), команды генерации клиента, миграций и импорта — в [package.json](package.json).
+The tests run the bundled Worker against real local D1 in Miniflare. They cover migration,
+token separation, Telegram signatures, role preservation, atomic cover selection,
+repeat imports, missing assets, conflicting paths and transaction rollback.
+
+## Public catalogue caching
+
+Public post and category reads are cached for 60 seconds. Creating a post/category
+or changing its cover invalidates the shared catalogue tag immediately. Direct
+Telegram imports become visible after the next timed revalidation. Profile reads,
+authentication and administrative writes remain uncached. Category and place cards
+prefetch their destination so normal navigation can reuse the loaded page data.
+
+## Deployment and data operations
+
+See [the migration and rollback runbook](docs/cloudflare-migration.md).
+
+```sh
+pnpm assets:hydrate
+pnpm cf:deploy
+```
+
+Static Assets publishes a complete set of files on every deploy. Hydrate and verify the
+tracked `cloudflare/asset-manifest.json` before publishing from a new checkout. Do not
+publish just the new photographs. `public/images` is a historical bootstrap copy; the
+current inventory is the manifest. Photos are not uploaded to Vercel.
+
+## Manual Telegram import
+
+Configure the local `TG_API_ID`, `TG_API_HASH`, `TG_CHANNEL`, `CLOUDFLARE_API_URL`, and
+`CLOUDFLARE_IMPORT_TOKEN` from `.env.example`. Then run:
+
+```sh
+pnpm sync:telegram
+```
+
+The importer asks for Telegram login when needed, restores existing assets, downloads new
+ones, publishes the full asset set, and only then writes posts and image links to D1.
+Rerunning is safe. Existing hidden flags, selected cover images and admin metadata stay
+intact. Commit the updated asset manifest after a successful import. There is no cron.
+
+`prisma/schema.prisma` and its SQL migrations are retained as a record of the original
+PostgreSQL schema. The old Prisma adapters, seed commands and dual-write importer have
+been removed; Supabase tooling is used only by the one-time backup/export command.

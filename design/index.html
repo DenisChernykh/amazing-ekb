@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amazing EKB — макет редизайна</title>
+  <style>
+    @font-face{font-family:Didact;src:url('./assets/DidactGothic-Regular.ttf')}
+    *{box-sizing:border-box}body{margin:0;background:#edf0f6;color:#262626;font-family:Didact,Arial,sans-serif}
+    header{position:sticky;top:0;z-index:2;background:#fcfcfff5;backdrop-filter:blur(12px);padding:18px 28px 14px;border-bottom:1px solid #dfe5ee}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:22px;letter-spacing:-.5px}.sub{color:#626b7a;font-size:13px;margin-left:14px}
+    nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}button,a{font:inherit}button{border:0;background:transparent;color:#475369;border-radius:9px;padding:10px 14px;cursor:pointer;min-height:42px;font-size:15px}
+    button:hover{background:#e7edf7}button[aria-pressed=true]{background:#4475b6;color:white}button:focus-visible,a:focus-visible{outline:3px solid #4475b6;outline-offset:3px}
+    .views{display:flex;gap:4px;background:#eef2f8;border-radius:12px;padding:3px}.views button{font-size:14px}a{color:#416ea9;text-decoration:none}
+    main{padding:28px 24px 64px}.meta{max-width:1440px;margin:0 auto 18px;display:flex;justify-content:space-between;font-size:14px;color:#657083;gap:16px}
+    figure{margin:0 auto;width:1440px;max-width:100%;box-shadow:0 12px 48px #21324a0c;background:#fcfcff;transition:width .25s ease}figure.phone{width:390px}img{display:block;width:100%;height:auto}
+    .note{max-width:1440px;margin:26px auto 0;color:#687282;font-size:14px;line-height:1.5}
+    @media(max-width:800px){header{padding:14px 16px}.top{align-items:flex-start}.sub{display:block;margin:4px 0 0}nav{flex-wrap:nowrap;overflow:auto;padding-bottom:4px}nav button{white-space:nowrap}main{padding:18px 12px 40px}.views button{padding:9px}.brand{font-size:20px}}
+    @media(prefers-reduced-motion:reduce){figure{transition:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top"><div class="brand">amazing ekb <span class="sub">Макет редизайна · Mindify</span></div><div class="views" aria-label="Размер макета"><button data-view="desktop" aria-pressed="true">Компьютер</button><button data-view="mobile" aria-pressed="false">Телефон</button></div></div>
+    <nav aria-label="Страницы макета"></nav>
+  </header>
+  <main>
+    <div class="meta"><span id="caption"></span><a id="original" href="#" target="_blank" rel="noopener">Открыть PNG ↗</a></div>
+    <figure><img id="screen" alt="" width="1440" height="3660"></figure>
+    <p class="note">Шесть страниц в размерах 1440 и 390 px. Кириллица — Didact Gothic; латинский логотип — Apfel Grotezk. Названия подборок и публикаций — демонстрационный контент макета. Стрелки ← → переключают страницы.</p>
+  </main>
+  <script>
+    const pages=[
+      {key:'home',name:'Главная',route:'/',desktop:'01-home-desktop.png',mobile:'01-home-mobile.png',heights:[3660,5000]},
+      {key:'categories',name:'Категории',route:'/categories',desktop:'02-categories-desktop.png',mobile:'02-categories-mobile.png',heights:[2933,3726]},
+      {key:'category',name:'Места категории',route:'/categories/[categorySlug]',desktop:'03-category-desktop.png',mobile:'03-category-mobile.png',heights:[2131,2600]},
+      {key:'collections',name:'Подборки',route:'/collections',desktop:'04-collections-desktop.png',mobile:'04-collections-mobile.png',heights:[1937,2440]},
+      {key:'collection',name:'Подборка',route:'/collections/[collectionSlug]',desktop:'05-collection-desktop.png',mobile:'05-collection-mobile.png',heights:[1910,2567]},
+      {key:'place',name:'Место',route:'/places/[placeSlug]',desktop:'06-place-desktop.png',mobile:'06-place-mobile.png',heights:[2809,2975]},
+      {key:'type',name:'Шрифт',route:'Apfel Grotezk → Didact Gothic',desktop:'07-typography.png',heights:[600]},
+      {key:'states',name:'Состояния',route:'Меню · загрузка · ошибка · пустой список · пагинация',desktop:'08-states.png',heights:[800]}
+    ];
+    const params=new URLSearchParams(location.search);
+    let page=Math.max(0,pages.findIndex(p=>p.key===params.get('page'))),view=params.get('view')==='mobile'?'mobile':'desktop';
+    const nav=document.querySelector('nav');
+    pages.forEach((p,i)=>{const b=document.createElement('button');b.textContent=p.name;b.onclick=()=>{page=i;render();window.scrollTo(0,0)};nav.append(b)});
+    document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;render();window.scrollTo(0,0)});
+    function render(){
+      const p=pages[page],mobile=view==='mobile'&&Boolean(p.mobile),src='./exports/'+(mobile?p.mobile:p.desktop);
+      document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===page)));
+      document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+      document.querySelector('figure').classList.toggle('phone',mobile);
+      const img=document.querySelector('#screen');img.src=src;img.alt=p.name+' — '+(mobile?'мобильный':'десктопный')+' макет Amazing EKB';img.width=mobile?390:1440;img.height=p.heights[mobile?1:0];
+      document.querySelector('#caption').textContent=p.route+' · '+(mobile?'390':'1440')+' px';document.querySelector('#original').href=src;
+      history.replaceState(null,'','?page='+p.key+'&view='+view);
+    }
+    document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){page=(page+(e.key==='ArrowRight'?1:-1)+pages.length)%pages.length;render();window.scrollTo(0,0)}});
+    render();
+  </script>
+</body>
+</html>

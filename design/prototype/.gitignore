@@ -1,0 +1,5 @@
+.lab/
+.playwright-cli/
+*.log
+.DS_Store
+__pycache__/

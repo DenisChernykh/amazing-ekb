@@ -1,0 +1,187 @@
+{
+ "engine": "156.0.8078.4",
+ "requests": [
+  "ва",
+  "вафли",
+  "пихта",
+  "пармезан вафли",
+  "гусси",
+  "кофе",
+  "баня",
+  "дети",
+  "неттакогоместа",
+  "доставка вафель"
+ ],
+ "width": 390,
+ "height": 844,
+ "samples": [
+  {
+   "factor": 1,
+   "places": 58,
+   "posts": 244,
+   "textCount": 66,
+   "searchInputMs": {
+    "n": 40,
+    "median": 2.5,
+    "p95": 15.8,
+    "max": 19
+   },
+   "twoFramesMs": {
+    "n": 40,
+    "median": 33.3,
+    "p95": 34.1,
+    "max": 34.2
+   },
+   "hits": {
+    "ва": 0,
+    "вафли": 2,
+    "пихта": 3,
+    "пармезан вафли": 1,
+    "гусси": 1,
+    "кофе": 18,
+    "баня": 6,
+    "дети": 18,
+    "неттакогоместа": 0,
+    "доставка вафель": 1
+   },
+   "excess": 0,
+   "counts": {
+    "expected": 58,
+    "restored": 58,
+    "pass": true
+   },
+   "pages": [
+    {
+     "route": "catalog/all",
+     "requested": 18,
+     "total": 58,
+     "old": 18,
+     "now": 36,
+     "retained": false,
+     "focused": true,
+     "time": 16,
+     "pass": true
+    },
+    {
+     "route": "archive",
+     "requested": 18,
+     "total": 244,
+     "old": 18,
+     "now": 36,
+     "retained": false,
+     "focused": true,
+     "time": 13,
+     "pass": true
+    }
+   ],
+   "errors": [],
+   "pass": true
+  },
+  {
+   "factor": 10,
+   "places": 580,
+   "posts": 2440,
+   "textCount": 660,
+   "searchInputMs": {
+    "n": 40,
+    "median": 8.3,
+    "p95": 14.4,
+    "max": 14.7
+   },
+   "twoFramesMs": {
+    "n": 40,
+    "median": 33.3,
+    "p95": 34.3,
+    "max": 49.7
+   },
+   "hits": {
+    "ва": 0,
+    "вафли": 18,
+    "пихта": 18,
+    "пармезан вафли": 10,
+    "гусси": 1,
+    "кофе": 18,
+    "баня": 18,
+    "дети": 18,
+    "неттакогоместа": 0,
+    "доставка вафель": 10
+   },
+   "excess": 0,
+   "counts": {
+    "expected": 72,
+    "restored": 58,
+    "pass": false
+   },
+   "pages": [
+    {
+     "route": "catalog/all",
+     "requested": 18,
+     "total": 580,
+     "old": 18,
+     "now": 36,
+     "retained": false,
+     "focused": true,
+     "time": 16,
+     "pass": true
+    },
+    {
+     "route": "catalog/all",
+     "requested": 270,
+     "total": 580,
+     "old": 270,
+     "now": 270,
+     "retained": false,
+     "focused": false,
+     "time": 44,
+     "pass": false
+    },
+    {
+     "route": "catalog/all",
+     "requested": 568,
+     "total": 580,
+     "old": 270,
+     "now": 270,
+     "retained": false,
+     "focused": false,
+     "time": 42,
+     "pass": false
+    },
+    {
+     "route": "archive",
+     "requested": 18,
+     "total": 2440,
+     "old": 18,
+     "now": 36,
+     "retained": false,
+     "focused": true,
+     "time": 17,
+     "pass": true
+    },
+    {
+     "route": "archive",
+     "requested": 270,
+     "total": 2440,
+     "old": 270,
+     "now": 270,
+     "retained": false,
+     "focused": false,
+     "time": 48,
+     "pass": false
+    },
+    {
+     "route": "archive",
+     "requested": 2428,
+     "total": 2440,
+     "old": 270,
+     "now": 270,
+     "retained": false,
+     "focused": false,
+     "time": 48,
+     "pass": false
+    }
+   ],
+   "errors": [],
+   "pass": false
+  }
+ ]
+}
